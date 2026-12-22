@@ -374,7 +374,7 @@ button.danger{background:#58272e}
 }
 
 
-/* MUJAFAS BMW MINISPILL */
+/* DOGGIS BMW MINISPILL */
 body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 .bmw-lobby-hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;border-radius:16px;background:linear-gradient(125deg,rgba(36,121,199,.28),rgba(244,201,93,.14) 55%,#141c28);border:1px solid #3c5476;margin-bottom:14px}
 .bmw-lobby-cta{min-height:54px;padding:13px 26px;font-size:1.08rem;font-weight:900;letter-spacing:.03em;border-radius:14px;background:linear-gradient(180deg,#f6cf68,#d89b1f);color:#14120c;border:1px solid #ffe394;box-shadow:0 8px 24px rgba(244,201,93,.32);touch-action:manipulation}
@@ -394,20 +394,43 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 .bmw-rank-badge{font-weight:800;color:var(--gold);font-size:.95rem}
 .bmw-lifetime{font-size:.78rem;color:var(--muted)}
 .bmw-msg{margin:0 0 12px;padding:10px 12px;border-radius:11px;background:#141b26;border:1px solid #2b374a;font-size:.88rem;color:var(--text)}
+.bmw-showroom-card{background:linear-gradient(160deg,#121a28,#0b1019 60%,#131826);border:1px solid #354968;border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 12px 30px rgba(0,0,0,.38)}
+.bmw-showroom-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.bmw-showroom-title{font-weight:900;font-size:1rem;color:var(--gold);letter-spacing:.01em}
+.bmw-showroom-sub{font-size:.74rem;color:var(--muted);margin-top:2px}
+.bmw-paint-btn{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:6px 11px;border-radius:999px;background:#182234;border:1px solid #3c5170;color:#f8fafc;font-size:.78rem;font-weight:800;cursor:pointer;touch-action:manipulation;white-space:nowrap}
+.bmw-paint-btn:hover{border-color:#f4c95d}
+.bmw-paint-dot{width:13px;height:13px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);box-shadow:0 0 8px rgba(255,255,255,.25);flex:0 0 auto}
+.bmw-showroom-stage{position:relative;width:100%;aspect-ratio:360/210;max-height:240px;min-height:180px;border-radius:12px;overflow:hidden;border:1px solid rgba(148,163,184,.22);background:#070b14}
+#bmwShowroomCanvas{width:100%;height:100%;display:block}
+.bmw-showroom-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.bmw-mod-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;font-size:.7rem;font-weight:700;background:#141c2b;border:1px solid #28364c;color:#94a3b8}
+.bmw-mod-chip.active{background:rgba(244,201,93,.12);border-color:rgba(244,201,93,.42);color:#fde68a}
+.dame-box{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:linear-gradient(120deg,rgba(244,114,182,.13),rgba(244,201,93,.08) 55%,#141c2a);border:1px solid rgba(244,114,182,.35)}
+.dame-box.compact{margin:10px 0 0;padding:9px 11px}
+.dame-box-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.dame-badge{display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:.9rem}
+.dame-bonus-pill{font-size:.72rem;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(244,201,93,.15);border:1px solid rgba(244,201,93,.4);color:#fde047;white-space:nowrap}
+.dame-track{height:8px;border-radius:999px;background:#0b111d;border:1px solid rgba(148,163,184,.2);overflow:hidden}
+.dame-fill{height:100%;border-radius:999px;transition:width .35s ease}
+.dame-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px;font-size:.74rem;color:var(--muted)}
+.bmw-pill.dame{max-width:118px;overflow:hidden;text-overflow:ellipsis;font-size:.72rem;padding:4px 7px}
+.dame-summary-line{margin:8px 0 4px;padding:8px 10px;border-radius:10px;background:rgba(244,114,182,.13);border:1px solid rgba(244,114,182,.38);font-size:.82rem;font-weight:800;color:#fbcfe8;text-align:center}
+.dame-summary-line.levelup{background:linear-gradient(120deg,rgba(244,114,182,.28),rgba(250,204,21,.24));border-color:#fde047;color:#fef08a;box-shadow:0 0 18px rgba(250,204,21,.25)}
 
 /* FULLSCREEN DRIVING OVERLAY */
 #bmwFsOverlay{position:fixed;inset:0;z-index:9999;display:none;flex-direction:column;width:100vw;height:100dvh;height:100svh;height:100vh;background:#070b14;color:#f8fafc;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 @supports (height:100dvh){#bmwFsOverlay{height:100dvh}}
 #bmwFsOverlay.open{display:flex}
-.bmw-fs-top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:max(6px,env(safe-area-inset-top)) 10px 6px;background:rgba(10,15,26,.94);border-bottom:1px solid rgba(148,163,184,.16)}
+.bmw-fs-top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:max(6px,env(safe-area-inset-top)) 10px 6px;background:rgba(8,13,24,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.2)}
 .bmw-fs-pills{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;overflow:hidden;min-width:0}
-.bmw-pill{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:9px;background:#151f30;border:1px solid #2b3b54;font-size:.8rem;font-weight:800;white-space:nowrap;color:#f8fafc}
+.bmw-pill{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;background:rgba(21,31,48,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(148,163,184,.26);font-size:.78rem;font-weight:800;white-space:nowrap;color:#f8fafc;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .bmw-pill.gold{color:#fde047;border-color:#5c4a1e}
 .bmw-pill.pink{color:#f9a8d4;border-color:#5c2846}
 .bmw-fs-icons{display:flex;align-items:center;gap:5px;flex:0 0 auto}
 .bmw-icon-btn{min-width:36px;min-height:36px;padding:0 9px;border-radius:9px;background:#182336;border:1px solid #324460;color:#f8fafc;font-size:.9rem;font-weight:800;display:inline-flex;align-items:center;justify-content:center;touch-action:manipulation}
 .bmw-icon-btn.danger{background:#4c1d24;border-color:#7f2d38}
-.bmw-fs-meters{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 10px;background:rgba(10,15,26,.88);border-bottom:1px solid rgba(148,163,184,.12)}
+.bmw-fs-meters{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 10px;background:rgba(8,13,24,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(148,163,184,.14)}
 .bmw-m-row{display:flex;align-items:center;gap:6px}
 .bmw-m-lbl{font-size:.7rem;font-weight:800;color:#cbd5e1;white-space:nowrap}
 .bmw-m-track{flex:1;height:8px;border-radius:999px;background:#1e293b;overflow:hidden}
@@ -481,9 +504,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     <button class="tab active" data-tab="market">Marked</button>
     <button class="tab" data-tab="missions">Oppdrag <span id="missionTabBadge"></span></button>
     <button class="tab" data-tab="bank">Bank & gjeld</button>
-    <button class="tab" data-tab="casino">Kasino</button>
+    <button class="tab" data-tab="casino">🎰 Flues Casino</button>
     <button class="tab" data-tab="rank">Grader & prestasjoner</button>
-    <button class="tab" data-tab="bmw">🚘 Mujafas BMW</button>
+    <button class="tab" data-tab="bmw">🚘 Doggis BMW</button>
   </div>
 
   <div class="section active" id="tab-market">
@@ -636,15 +659,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       </div>
     </div>
     <div class="panel" style="margin-top:12px">
-      <h2>Kasino-notat</h2>
-      <p class="muted" style="margin:0;line-height:1.5">Kasinoet er en rask måte å fikse eller ødelegge en dag på. Gevinster gir litt varme i gata (heat), fordi folk snakker. Tap gir bare stillhet og dårlig humør.</p>
+      <h2>🎰 Flues Casino – Notat</h2>
+      <p class="muted" style="margin:0;line-height:1.5">Flues Casino er en rask måte å fikse eller ødelegge en dag på. Gevinster gir litt varme i gata (heat), fordi folk snakker. Tap gir bare stillhet og dårlig humør.</p>
     </div>
   </div>
 
 
   <div class="section" id="tab-bmw">
     <div class="panel">
-      <h2>🚘 Mujafas BMW – Oslo-runden <span class="hint">Mujafas Imperium · Mobil & PC</span></h2>
+      <h2>🚘 Doggis BMW – Oslo-runden <span class="hint">Doggis Imperium · Mobil & PC</span></h2>
       <div class="hub-tabs" id="hubTabs"><button type="button" class="hub-tab active" data-hub="kjor">🚘 Kjør</button><button type="button" class="hub-tab" data-hub="garasje">🔧 Garasje</button><button type="button" class="hub-tab" data-hub="hq">🏢 HQ</button><button type="button" class="hub-tab" data-hub="klubb">🥂 Klubbhus</button></div>
       <div class="hub-pane active" id="hub-kjor">
       <div class="emp-sum" id="empSummary"></div>
@@ -661,6 +684,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         <div class="card"><div class="muted">Passasjerer totalt</div><div class="num" id="bmwTotalPass">0</div></div>
         <div class="card"><div class="muted">Tjent til Brunost Wars</div><div class="num" id="bmwTotalCash">0 kr</div></div>
       </div>
+      <div class="dame-box" id="bmwLobbyDame"></div>
       <div id="bmwMessage" class="bmw-msg">Trykk «🚘 KJØR NÅ!» for fullskjerm kjøring. Hovedspillet ditt lagres trygt.</div>
       <div class="bmw-lobby-actions">
         <button type="button" id="bmwBackBtn" class="ghost">⬅️ Tilbake til Marked</button>
@@ -706,7 +730,24 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         </div>
       </div>
       </div>
-      <div class="hub-pane" id="hub-garasje"><div class="bmw-msg" id="empGarageMsg">Oppgrader BMW-en med kr og gullbarrer. Flere nivåer låses opp jo rikere du blir i Brunost Wars.</div><div class="emp-grid" id="empGarage"></div></div>
+      <div class="hub-pane" id="hub-garasje">
+        <div class="bmw-showroom-card" id="bmwShowroomCard">
+          <div class="bmw-showroom-head">
+            <div>
+              <div class="bmw-showroom-title">🚘 Doggis BMW – Garasje Showroom</div>
+              <div class="bmw-showroom-sub" id="bmwShowroomSub">Alle 8 oppgraderinger vises live på bilen</div>
+            </div>
+            <button type="button" class="bmw-paint-btn" id="bmwPaintBtn" data-emp="paint"><span class="bmw-paint-dot" id="bmwPaintDot"></span><span id="bmwPaintLabel">Lakk: Oslo Svart</span></button>
+          </div>
+          <div class="bmw-showroom-stage" id="bmwShowroomStage">
+            <canvas id="bmwShowroomCanvas" aria-label="Visuell Doggis BMW i garasjen"></canvas>
+          </div>
+          <div class="bmw-showroom-chips" id="bmwShowroomChips"></div>
+          <div class="dame-box compact" id="bmwGarageDame"></div>
+        </div>
+        <div class="bmw-msg" id="empGarageMsg">Oppgrader BMW-en med kr og gullbarrer. Flere nivåer låses opp jo rikere du blir i Brunost Wars.</div>
+        <div class="emp-grid" id="empGarage"></div>
+      </div>
       <div class="hub-pane" id="hub-hq"><div class="bmw-msg" id="empHqMsg">Hovedkvarteret gir lagerplass, daglig inntekt, lavere tollrisiko, bedre priser og flere BMW-turer.</div><div class="emp-grid" id="empHq"></div></div>
       <div class="hub-pane" id="hub-klubb"><div class="bmw-msg" id="empClubMsg">Klubbhuset gir klubbinntekt, flere damer i BMW-kjøringen og plass til gjengen din.</div><div class="emp-grid" id="empClub"></div><h3 style="margin:14px 0 6px">👥 Gjeng / Mannskap <span class="hint" id="empCrewSlots"></span></h3><div class="emp-grid" id="empCrew"></div><h3 style="margin:14px 0 6px">🤝 Vennegjeng</h3><div id="empGang"></div></div>
     </div>
@@ -742,13 +783,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   </div>
 </div>
 
-<div id="bmwFsOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mujafas BMW kjørespill">
+<div id="bmwFsOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Doggis BMW kjørespill">
   <div class="bmw-fs-top">
     <div class="bmw-fs-pills">
       <span class="bmw-pill">⭐ <span id="bmwScore">0</span></span>
       <span class="bmw-pill gold">🪙 <span id="bmwGold">0</span></span>
       <span class="bmw-pill pink">💃 <span id="bmwPassengers">0</span></span>
       <span class="bmw-pill" id="bmwLives">❤️</span>
+      <span class="bmw-pill dame" id="bmwHudDame">🕶️ Ukjent</span>
     </div>
     <div class="bmw-fs-icons">
       <button type="button" id="bmwMuteBtn" class="bmw-icon-btn" aria-label="Lyd av/på" title="Lyd av/på">🔊</button>
@@ -769,13 +811,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     </div>
   </div>
   <div class="bmw-fs-stage" id="bmwStage">
-    <canvas id="bmwCanvas" aria-label="Mujafas BMW kjørebane gjennom Oslo"></canvas>
+    <canvas id="bmwCanvas" aria-label="Doggis BMW kjørebane gjennom Oslo"></canvas>
     <div class="bmw-fs-modal" id="bmwFsModal">
       <div class="bmw-fs-card">
         <h3 id="bmwModalTitle">PAUSE</h3>
         <div class="big-score" id="bmwModalScore">0 poeng</div>
         <div class="summary-line" id="bmwModalDetails"></div>
         <div class="reward-line" id="bmwModalReward" style="display:none"></div>
+        <div class="dame-summary-line" id="bmwModalDame" style="display:none"></div>
         <div class="bmw-fs-card-btns">
           <button type="button" id="bmwResumeBtn" class="primary" style="display:none">▶️ FORTSETT KJØRING</button>
           <button type="button" id="bmwRestartBtn" class="primary">🚘 KJØR IGJEN</button>
@@ -893,7 +936,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       gameOver: false,
       lastPriceCity: null,
       garage: {motor:1,turbo:1,tires:1,armor:1,jammer:1,magnet:1,style:1,trunk:1},
-      hq: 0, clubhouse: 0, crew: {}, gang: null, playerName: 'Mujafa', fastTripsDay: 1, fastTripsUsed: 0,
+      hq: 0, clubhouse: 0, crew: {}, gang: null, playerName: 'Doggis', fastTripsDay: 1, fastTripsUsed: 0,
       bmw: {
         best: 0,
         goldBank: 0,
@@ -905,7 +948,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         totalGold: 0,
         totalPassengers: 0,
         totalEscapes: 0,
-        totalCashEarned: 0
+        totalCashEarned: 0,
+        paint: 'oslo_svart'
       }
     };
   }
@@ -977,7 +1021,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       totalGold: Math.max(0, Math.floor(Number(rawBmw.totalGold) || 0)),
       totalPassengers: Math.max(0, Math.floor(Number(rawBmw.totalPassengers) || 0)),
       totalEscapes: Math.max(0, Math.floor(Number(rawBmw.totalEscapes) || 0)),
-      totalCashEarned: Math.max(0, Math.floor(Number(rawBmw.totalCashEarned) || 0))
+      totalCashEarned: Math.max(0, Math.floor(Number(rawBmw.totalCashEarned) || 0)),
+      paint: (typeof rawBmw.paint === 'string' && BMW_PAINTS.some(p => p.id === rawBmw.paint)) ? rawBmw.paint : 'oslo_svart'
     };
     migrateEmpire(out, s);
     out.heat = Math.round(clamp(Number(out.heat) || 0, 0, 100));
@@ -1652,9 +1697,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
             state.reputation = clamp(state.reputation + 4, 0, 100);
             addLog(state, 'Du hentet medisiner til Bestemor Bergit. Hun kaller deg "en snill unge". (+4 rykte, -1 000 kr)', 'good');
           }},
-          {label:'Du har booket kasino (−1 rykte)', className:'ghost', effect: () => {
+          {label:'Du har booket Flues Casino (−1 rykte)', className:'ghost', effect: () => {
             state.reputation = clamp(state.reputation - 1, 0, 100);
-            addLog(state, 'Du prioriterte kasinoet. Bestemor Bergit husker alt. (-1 rykte)', 'bad');
+            addLog(state, 'Du prioriterte Flues Casino. Bestemor Bergit husker alt. (-1 rykte)', 'bad');
           }}
         ]
       }
@@ -2342,7 +2387,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     }
     setText('cargo', value ? 'Lasten gir ' + fmt(value) + ' her (' + (value >= cost ? '+' : '') + fmt(value - cost) + ')' : 'Frakken er tom. Kjøp noe billig!');
     const net = state.stats.casinoWon - state.stats.casinoLost;
-    setText('casinoNet', 'Kasinoregnskap totalt: ' + (net >= 0 ? '+' : '') + fmt(net));
+    setText('casinoNet', 'Flues Casino-regnskap totalt: ' + (net >= 0 ? '+' : '') + fmt(net));
   }
   function playSlots() {
     if (spinning || modalOpen || state.gameOver) return;
@@ -2408,7 +2453,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
     const panel = document.createElement('div');
     panel.className = 'panel'; panel.style.marginBottom = '12px';
-    panel.innerHTML = '<h2>🎰 Osteautomaten <span class="hint">Tre hjul</span></h2>' +
+    panel.innerHTML = '<h2>🎰 Flues Casino – Osteautomaten <span class="hint">Tre hjul</span></h2>' +
       '<p class="muted">To like: innsatsen tilbake +10 %. Tre like: ×8. Tre 💰: ×20.</p>' +
       '<div class="reels" id="reels"><span>🧀</span><span>🐟</span><span>💰</span></div>' +
       '<div class="field"><label for="slotBet">Innsats</label><input id="slotBet" type="number" inputmode="numeric" min="1" value="500"></div>' +
@@ -2422,7 +2467,59 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   }
 
   
-// ===================== MUJAFAS BMW SIDE GAME =====================
+  // ===================== DOGGIS BMW LAKK & DAME-STATUS =====================
+  const BMW_PAINTS = [
+    { id: 'oslo_svart',  name: 'Oslo Svart',   body: '#161d2b', hi: '#4b5a73', dark: '#090d16', trim: '#38bdf8', swatch: '#1c2433' },
+    { id: 'midnattsbla', name: 'Midnattsblå',  body: '#14499b', hi: '#5aa9ff', dark: '#081b3b', trim: '#93c5fd', swatch: '#1d62c4' },
+    { id: 'm_rod',       name: 'M-Rød',        body: '#b91c1c', hi: '#f87171', dark: '#450a0a', trim: '#fca5a5', swatch: '#dc2626' },
+    { id: 'perlehvit',   name: 'Perlehvit',    body: '#dce5f2', hi: '#ffffff', dark: '#64748b', trim: '#38bdf8', swatch: '#f1f5f9' },
+    { id: 'gull_edition',name: 'Gull-Edition', body: '#b47809', hi: '#fde047', dark: '#452404', trim: '#fef08a', swatch: '#eab308' }
+  ];
+
+  const DAME_TIERS = [
+    { min: 0,  name: 'Ukjent i gata',      short: 'Ukjent',      icon: '🕶️', color: '#94a3b8', bg: 'rgba(148,163,184,0.16)', bonusPct: 0,  magnetPx: 0 },
+    { min: 3,  name: 'Løkkas Nye Fjes',    short: 'Løkka',       icon: '🥉', color: '#d97706', bg: 'rgba(217,119,6,0.18)',   bonusPct: 5,  magnetPx: 6 },
+    { min: 8,  name: 'Karl Johan-Sjarmør', short: 'Sjarmør',     icon: '🥈', color: '#e2e8f0', bg: 'rgba(203,213,225,0.2)',  bonusPct: 10, magnetPx: 12 },
+    { min: 15, name: 'Oslo VIP',           short: 'Oslo VIP',    icon: '🥇', color: '#fbbf24', bg: 'rgba(251,191,36,0.2)',   bonusPct: 15, magnetPx: 18 },
+    { min: 25, name: 'Aker Brygge-Magnet', short: 'Magnet',      icon: '💖', color: '#f472b6', bg: 'rgba(244,114,182,0.22)', bonusPct: 22, magnetPx: 24 },
+    { min: 40, name: 'Nattens Konge',      short: 'Nattkonge',   icon: '💎', color: '#c084fc', bg: 'rgba(192,132,252,0.22)', bonusPct: 28, magnetPx: 30 },
+    { min: 60, name: 'Doggis-Legende',     short: 'Legende',     icon: '👑', color: '#fde047', bg: 'rgba(253,224,71,0.24)',  bonusPct: 35, magnetPx: 38 }
+  ];
+
+  function getCarPaint() {
+    const id = state && state.bmw && state.bmw.paint ? state.bmw.paint : 'oslo_svart';
+    return BMW_PAINTS.find(p => p.id === id) || BMW_PAINTS[0];
+  }
+
+  function getDameStatus(total) {
+    const n = Math.max(0, Math.floor(Number(total) || 0));
+    let idx = 0;
+    for (let i = 0; i < DAME_TIERS.length; i++) {
+      if (n >= DAME_TIERS[i].min) idx = i;
+    }
+    const tier = DAME_TIERS[idx];
+    const next = idx < DAME_TIERS.length - 1 ? DAME_TIERS[idx + 1] : null;
+    const pct = next ? clamp(((n - tier.min) / Math.max(1, next.min - tier.min)) * 100, 0, 100) : 100;
+    return { level: idx + 1, tier, next, total: n, pct, toNext: next ? Math.max(0, next.min - n) : 0 };
+  }
+
+  function renderDameBoxHtml(total) {
+    const dm = getDameStatus(total);
+    const bonusTxt = dm.tier.bonusPct > 0
+      ? ('+' + dm.tier.bonusPct + ' % dame/gull · +' + dm.tier.magnetPx + 'px magnet')
+      : 'Plukk opp 3 damer for første bonus';
+    const progressTxt = dm.next
+      ? (dm.total + ' / ' + dm.next.min + ' damer til ' + dm.next.icon + ' ' + dm.next.name)
+      : ('👑 MAKS DAME-STATUS! (' + dm.total + ' damer totalt)');
+    return '<div class="dame-box-top">' +
+      '<span class="dame-badge" style="color:' + dm.tier.color + '">' + dm.tier.icon + ' Dame-status: ' + dm.tier.name + '</span>' +
+      '<span class="dame-bonus-pill">' + bonusTxt + '</span>' +
+      '</div>' +
+      '<div class="dame-track"><div class="dame-fill" style="width:' + dm.pct.toFixed(1) + '%;background:linear-gradient(90deg,' + dm.tier.color + ',#f472b6)"></div></div>' +
+      '<div class="dame-meta"><span>💃 ' + progressTxt + '</span><span>Nivå ' + dm.level + '/' + DAME_TIERS.length + '</span></div>';
+  }
+
+// ===================== DOGGIS BMW SIDE GAME =====================
   const bmwGame = (function () {
     const overlay = el('bmwFsOverlay');
     const stage = el('bmwStage');
@@ -2464,17 +2561,18 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       armor: [12, 28, 44]
     };
 
-    const LADY_QUOTES = ['KJØR MEG!', 'HEI MUJAFA!', 'TA MEG MED!', 'OSLO-TUR?'];
+    const LADY_QUOTES = ['KJØR MEG!', 'HEI DOGGIS!', 'TA MEG MED!', 'OSLO-TUR?'];
     const LADY_DRESSES = ['#f43f5e', '#ec4899', '#a855f7', '#f59e0b', '#14b8a6'];
     const LADY_HAIR = ['#2e150c', '#18181b', '#b45309', '#78350f'];
 
     let isOpen = false, running = false, paused = false, raf = 0, lastTs = 0;
     let lane = 1, carX = LANES[1], carVelX = 0, carTilt = 0;
     let inputQueue = [];
-    let objects = [], popups = [], sparks = [], speedLines = [];
+    let objects = [], popups = [], sparks = [], speedLines = [], tireTrails = [];
+    let lastDistrictIdx = 0, districtBannerTimer = 0;
     let score = 0, runGold = 0, runPassengers = 0, runEscapes = 0, runNearMiss = 0, combo = 1, comboTimer = 0;
-    let distance = 0, speed = 320, roadOffset = 0, spawnTimer = 0, ladyTimer = 0;
-    let lives = 1, maxLives = 1, invuln = 0, shakeTimer = 0, shakeAmp = 0, hitStop = 0;
+    let distance = 0, speed = 215, roadOffset = 0, spawnTimer = 0, ladyTimer = 0;
+    let lives = 3, maxLives = 3, invuln = 0, shakeTimer = 0, shakeAmp = 0, hitStop = 0;
     let nitro = 100, turboTimer = 0;
     let wanted = 0, chaseActive = false, chaseTimer = 0, chaseDuration = 0, sirenTimer = 0;
     let policeX = LANES[1], policeY = 860;
@@ -2482,10 +2580,11 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     let express = null;
 
     function getBmw() {
-      if (!state) return { best: 0, goldBank: 0, motor: 1, turbo: 1, style: 1, armor: 1, totalRuns: 0, totalGold: 0, totalPassengers: 0, totalEscapes: 0, totalCashEarned: 0 };
+      if (!state) return { best: 0, goldBank: 0, motor: 1, turbo: 1, style: 1, armor: 1, totalRuns: 0, totalGold: 0, totalPassengers: 0, totalEscapes: 0, totalCashEarned: 0, paint: 'oslo_svart' };
       if (!state.bmw) {
-        state.bmw = { best: 0, goldBank: 0, motor: 1, turbo: 1, style: 1, armor: 1, totalRuns: 0, totalGold: 0, totalPassengers: 0, totalEscapes: 0, totalCashEarned: 0 };
+        state.bmw = { best: 0, goldBank: 0, motor: 1, turbo: 1, style: 1, armor: 1, totalRuns: 0, totalGold: 0, totalPassengers: 0, totalEscapes: 0, totalCashEarned: 0, paint: 'oslo_svart' };
       }
+      if (!state.bmw.paint) state.bmw.paint = 'oslo_svart';
       return state.bmw;
     }
 
@@ -2609,12 +2708,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const restartBtn = el('bmwRestartBtn');
       const cashBtn = el('bmwFsCashOutBtn');
       const rewardEl = el('bmwModalReward');
+      const dameEl = el('bmwModalDame');
 
       if (mode === 'pause') {
         setText('bmwModalTitle', '⏸️ PAUSE');
         setText('bmwModalScore', fmtNum(Math.floor(score)) + ' poeng');
         setText('bmwModalDetails', '🪙 ' + runGold + ' gullbarrer  ·  💃 ' + runPassengers + ' passasjerer  ·  🚨 ' + runEscapes + ' flukt');
         rewardEl.style.display = 'none';
+        if (dameEl) dameEl.style.display = 'none';
         resumeBtn.style.display = '';
         restartBtn.style.display = 'none';
         cashBtn.style.display = '';
@@ -2624,6 +2725,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         setText('bmwModalDetails', '🪙 +' + lastSummary.gold + ' gull  ·  💃 ' + lastSummary.passengers + ' passasjerer  ·  ⚡ ' + lastSummary.nearMiss + ' nærpassering  ·  🚨 ' + lastSummary.escapes + ' flukt');
         rewardEl.style.display = '';
         rewardEl.textContent = '💰 Belønning til Brunost Wars: +' + fmt(lastSummary.cashReward) + (lastSummary.express ? (lastSummary.express.ok ? ' · ✅ Fremme i ' + lastSummary.express.to + ' – du sparte 1 dag!' : ' · ❌ Krasjet – kom fram til ' + lastSummary.express.to + ', men det kostet 1 dag.') : '');
+        if (dameEl && lastSummary.dame) {
+          const dm = lastSummary.dame;
+          dameEl.style.display = '';
+          dameEl.classList.toggle('levelup', !!lastSummary.dameUp);
+          dameEl.textContent = lastSummary.dameUp
+            ? ('🎉 NY DAME-STATUS: ' + dm.tier.icon + ' ' + dm.tier.name + '! (+' + dm.tier.bonusPct + ' % bonus · ' + dm.total + ' damer totalt)')
+            : (dm.tier.icon + ' Dame-status: ' + dm.tier.name + (dm.next ? ' · ' + dm.total + '/' + dm.next.min + ' damer til ' + dm.next.name : ' · MAKS STATUS!'));
+        }
         resumeBtn.style.display = 'none';
         restartBtn.style.display = lastSummary.express ? 'none' : '';
         cashBtn.style.display = 'none';
@@ -2640,18 +2749,27 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       setText('bmwRankTitle', 'Rang: ' + getRank(bmw));
       setText('bmwLifetime', bmw.totalRuns + ' runder · ' + fmtNum(bmw.totalGold) + ' gull · ' + fmtNum(bmw.totalPassengers) + ' passasjerer · ' + bmw.totalEscapes + ' politiflukt');
       setText('bmwGarageGold', '🪙 ' + fmtNum(bmw.goldBank) + ' gullbarrer i banken');
+      const lobbyDame = el('bmwLobbyDame');
+      if (lobbyDame) lobbyDame.innerHTML = renderDameBoxHtml(bmw.totalPassengers);
 
       // Fullscreen top HUD
       setText('bmwScore', fmtNum(Math.floor(score)));
       setText('bmwGold', String(runGold));
       setText('bmwPassengers', String(runPassengers));
-      setText('bmwLives', '❤️'.repeat(Math.max(0, lives)) + '🖤'.repeat(Math.max(0, maxLives - lives)));
+      setText('bmwLives', maxLives <= 4 ? ('❤️'.repeat(Math.max(0, lives)) + '🖤'.repeat(Math.max(0, maxLives - lives))) : ('❤️ ' + Math.max(0, lives) + '/' + maxLives));
+      const hudDame = el('bmwHudDame');
+      if (hudDame) {
+        const liveDm = getDameStatus(bmw.totalPassengers + (running ? runPassengers : 0));
+        hudDame.textContent = liveDm.tier.icon + ' ' + liveDm.tier.short;
+        hudDame.style.color = liveDm.tier.color;
+        hudDame.style.borderColor = liveDm.tier.color;
+      }
       syncMuteBtn();
 
       // Meters
       const turboBar = el('bmwTurboBar');
       if (turboBar) turboBar.style.width = clamp(nitro, 0, 100) + '%';
-      const turboReady = running && !paused && nitro >= 35 && turboTimer <= 0;
+      const turboReady = running && !paused && nitro >= 30 && turboTimer <= 0;
       setText('bmwTurboText', turboTimer > 0 ? 'AKTIV!' : Math.floor(nitro) + '%');
       const turboBtn = el('bmwTurboBtn');
       if (turboBtn) {
@@ -2712,83 +2830,244 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       syncUI();
     }
 
-    // ===================== HIGH-CONTRAST CANVAS RENDERING =====================
+    // ===================== SLICK ARCADE NEON OSLO RENDERING =====================
+    const BLDG_PALETTES = [
+      { wall: '#131c2e', side: '#0d1422', roof: '#1e2c45', accent: '#38bdf8' },
+      { wall: '#1a1f36', side: '#111528', roof: '#262e4d', accent: '#f472b6' },
+      { wall: '#15232e', side: '#0e1922', roof: '#1f3342', accent: '#fbbf24' },
+      { wall: '#1c1b2e', side: '#131222', roof: '#292742', accent: '#a78bfa' }
+    ];
+    const NEON_SIGNS = ['OSLO', 'VIP', 'CAFE', 'CLUB', 'BAR', 'AUTO', '24H', 'MUSIKK'];
+
     function drawRoadAndOslo() {
-      // Backdrop outside road (for wide PC screens)
-      ctx.fillStyle = '#070b14';
+      const now = performance.now();
+      // Deep night sky backdrop
+      const bgGrad = ctx.createLinearGradient(0, 0, 0, viewH);
+      bgGrad.addColorStop(0, '#040711');
+      bgGrad.addColorStop(0.5, '#070d1b');
+      bgGrad.addColorStop(1, '#091122');
+      ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, viewW, viewH);
 
       ctx.save();
       ctx.translate(roadOffX, 0);
       ctx.scale(scale, scale);
 
-      // Sidewalks (bright readable slate)
-      ctx.fillStyle = '#253142';
+      // Subtle atmospheric city glow behind sidewalks
+      const sideGlowL = ctx.createLinearGradient(0, 0, ROAD_L, 0);
+      sideGlowL.addColorStop(0, '#0a1020');
+      sideGlowL.addColorStop(1, '#182235');
+      ctx.fillStyle = sideGlowL;
       ctx.fillRect(0, 0, ROAD_L, LH);
+
+      const sideGlowR = ctx.createLinearGradient(ROAD_R, 0, RW, 0);
+      sideGlowR.addColorStop(0, '#182235');
+      sideGlowR.addColorStop(1, '#0a1020');
+      ctx.fillStyle = sideGlowR;
       ctx.fillRect(ROAD_R, 0, RW - ROAD_R, LH);
 
-      // Scrolling Oslo buildings, warm windows, and streetlamps
-      const tileH = 110;
-      const startY = -(roadOffset % tileH);
-      for (let y = startY - tileH; y < LH + tileH; y += tileH) {
-        ctx.strokeStyle = 'rgba(255,255,255,0.07)';
-        ctx.lineWidth = 1.5;
+      // Sidewalk paving tiles (crisp scrolling blocks)
+      const tileH = 44;
+      const tileOff = roadOffset % tileH;
+      ctx.strokeStyle = 'rgba(148,163,184,0.12)';
+      ctx.lineWidth = 1;
+      for (let y = -tileH + tileOff; y < LH + tileH; y += tileH) {
         ctx.beginPath();
-        ctx.moveTo(0, y); ctx.lineTo(ROAD_L - 8, y);
-        ctx.moveTo(ROAD_R + 8, y); ctx.lineTo(RW, y);
+        ctx.moveTo(ROAD_L - 22, y); ctx.lineTo(ROAD_L, y);
+        ctx.moveTo(ROAD_R, y); ctx.lineTo(ROAD_R + 22, y);
         ctx.stroke();
-
-        // Building facades on outer edges
-        ctx.fillStyle = '#141d2b';
-        ctx.fillRect(0, y + 6, 36, 94);
-        ctx.fillRect(RW - 36, y + 10, 36, 90);
-        ctx.fillStyle = 'rgba(253,224,71,0.45)';
-        ctx.fillRect(8, y + 20, 12, 16);
-        ctx.fillRect(8, y + 54, 12, 16);
-        ctx.fillRect(RW - 20, y + 24, 12, 16);
-        ctx.fillRect(RW - 20, y + 58, 12, 16);
-
-        // Streetlights with warm glow
-        ctx.fillStyle = 'rgba(253,224,71,0.16)';
-        ctx.beginPath(); ctx.arc(ROAD_L - 14, y + 48, 22, 0, Math.PI * 2); ctx.fill();
-        ctx.beginPath(); ctx.arc(ROAD_R + 14, y + 48, 22, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#fef08a';
-        ctx.beginPath(); ctx.arc(ROAD_L - 14, y + 48, 4, 0, Math.PI * 2); ctx.fill();
-        ctx.beginPath(); ctx.arc(ROAD_R + 14, y + 48, 4, 0, Math.PI * 2); ctx.fill();
       }
 
-      // Curbs (crisp contrast)
-      ctx.fillStyle = '#64748b';
-      ctx.fillRect(ROAD_L - 8, 0, 8, LH);
-      ctx.fillRect(ROAD_R, 0, 8, LH);
+      // Detailed scrolling Oslo city facades on left & right edges
+      const blockH = 148;
+      const bShift = roadOffset % blockH;
+      const baseIdx = Math.floor(roadOffset / blockH);
+      for (let i = -1; i <= Math.ceil(LH / blockH) + 1; i++) {
+        const idx = baseIdx - i;
+        const y = i * blockH + bShift;
 
-      // Asphalt with subtle lane depth
-      ctx.fillStyle = '#242b36';
+        // Left facade
+        const seedL = Math.abs((idx * 73 + 19) % 997);
+        const palL = BLDG_PALETTES[seedL % BLDG_PALETTES.length];
+        const bW_L = 42 + (seedL % 12);
+        const bH_L = blockH - 12;
+        ctx.fillStyle = palL.wall;
+        ctx.fillRect(0, y + 6, bW_L, bH_L);
+        // 3D depth edge & roof cornice
+        ctx.fillStyle = palL.side;
+        ctx.fillRect(bW_L - 6, y + 6, 6, bH_L);
+        ctx.fillStyle = palL.roof;
+        ctx.fillRect(0, y + 6, bW_L, 5);
+        ctx.fillStyle = 'rgba(255,255,255,0.06)';
+        ctx.fillRect(0, y + 6, bW_L - 6, 2);
+        // Lit apartment windows (warm amber & cool cyan)
+        for (let wy = 18; wy < bH_L - 12; wy += 20) {
+          for (let wx = 6; wx < bW_L - 14; wx += 14) {
+            const wHash = (seedL + wy * 7 + wx * 13) % 11;
+            if (wHash < 4) {
+              ctx.fillStyle = wHash === 0 ? 'rgba(56,189,248,0.68)' : 'rgba(253,224,71,0.72)';
+              ctx.fillRect(wx, y + wy, 8, 11);
+            } else {
+              ctx.fillStyle = 'rgba(15,23,42,0.7)';
+              ctx.fillRect(wx, y + wy, 8, 11);
+            }
+          }
+        }
+        // Subtle neon sign bar or urban tree planter
+        if (seedL % 3 === 0) {
+          ctx.fillStyle = palL.accent;
+          ctx.shadowColor = palL.accent;
+          ctx.shadowBlur = 8;
+          ctx.fillRect(bW_L - 3, y + 28, 3, 28);
+          ctx.shadowBlur = 0;
+        } else if (seedL % 3 === 1) {
+          // Urban tree planter on sidewalk
+          ctx.fillStyle = '#0f2922';
+          ctx.beginPath(); ctx.arc(ROAD_L - 14, y + blockH * 0.5, 9, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#166534';
+          ctx.beginPath(); ctx.arc(ROAD_L - 15, y + blockH * 0.48, 6.5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#22c55e';
+          ctx.beginPath(); ctx.arc(ROAD_L - 16, y + blockH * 0.46, 3, 0, Math.PI * 2); ctx.fill();
+        }
+
+        // Right facade
+        const seedR = Math.abs((idx * 97 + 41) % 991);
+        const palR = BLDG_PALETTES[seedR % BLDG_PALETTES.length];
+        const bW_R = 42 + (seedR % 12);
+        const bX_R = RW - bW_R;
+        const bH_R = blockH - 12;
+        ctx.fillStyle = palR.wall;
+        ctx.fillRect(bX_R, y + 6, bW_R, bH_R);
+        ctx.fillStyle = palR.side;
+        ctx.fillRect(bX_R, y + 6, 6, bH_R);
+        ctx.fillStyle = palR.roof;
+        ctx.fillRect(bX_R, y + 6, bW_R, 5);
+        for (let wy = 18; wy < bH_R - 12; wy += 20) {
+          for (let wx = 10; wx < bW_R - 10; wx += 14) {
+            const wHash = (seedR + wy * 5 + wx * 11) % 11;
+            if (wHash < 4) {
+              ctx.fillStyle = wHash === 1 ? 'rgba(244,114,182,0.62)' : 'rgba(253,224,71,0.7)';
+              ctx.fillRect(bX_R + wx, y + wy, 8, 11);
+            } else {
+              ctx.fillStyle = 'rgba(15,23,42,0.7)';
+              ctx.fillRect(bX_R + wx, y + wy, 8, 11);
+            }
+          }
+        }
+        if (seedR % 3 === 0) {
+          ctx.fillStyle = palR.accent;
+          ctx.shadowColor = palR.accent;
+          ctx.shadowBlur = 8;
+          ctx.fillRect(bX_R, y + 36, 3, 28);
+          ctx.shadowBlur = 0;
+        } else if (seedR % 3 === 2) {
+          ctx.fillStyle = '#0f2922';
+          ctx.beginPath(); ctx.arc(ROAD_R + 14, y + blockH * 0.52, 9, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#166534';
+          ctx.beginPath(); ctx.arc(ROAD_R + 15, y + blockH * 0.5, 6.5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#22c55e';
+          ctx.beginPath(); ctx.arc(ROAD_R + 16, y + blockH * 0.48, 3, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+
+      // Wet dark-asphalt highway surface
+      const roadGrad = ctx.createLinearGradient(ROAD_L, 0, ROAD_R, 0);
+      roadGrad.addColorStop(0, '#141c29');
+      roadGrad.addColorStop(0.18, '#1b2434');
+      roadGrad.addColorStop(0.5, '#202b3d');
+      roadGrad.addColorStop(0.82, '#1b2434');
+      roadGrad.addColorStop(1, '#141c29');
+      ctx.fillStyle = roadGrad;
       ctx.fillRect(ROAD_L, 0, ROAD_W, LH);
-      ctx.fillStyle = 'rgba(255,255,255,0.025)';
-      ctx.fillRect(LANES[1] - 50, 0, 100, LH);
 
-      // Crisp road edge lines
-      ctx.fillStyle = '#f1f5f9';
-      ctx.fillRect(ROAD_L + 4, 0, 4, LH);
-      ctx.fillRect(ROAD_R - 8, 0, 4, LH);
+      // Subtle longitudinal tire-wear sheen in each of the 3 lanes
+      for (const lx of LANES) {
+        const wearGrad = ctx.createLinearGradient(lx - 26, 0, lx + 26, 0);
+        wearGrad.addColorStop(0, 'rgba(0,0,0,0)');
+        wearGrad.addColorStop(0.28, 'rgba(8,12,20,0.22)');
+        wearGrad.addColorStop(0.5, 'rgba(148,163,184,0.04)');
+        wearGrad.addColorStop(0.72, 'rgba(8,12,20,0.22)');
+        wearGrad.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = wearGrad;
+        ctx.fillRect(lx - 26, 0, 52, LH);
+      }
 
-      // Glowing dashed lane dividers
-      ctx.strokeStyle = 'rgba(248,250,252,0.88)';
-      ctx.lineWidth = 4.5;
-      ctx.setLineDash([34, 28]);
-      ctx.lineDashOffset = -roadOffset;
-      const d1 = (LANES[0] + LANES[1]) / 2;
-      const d2 = (LANES[1] + LANES[2]) / 2;
-      ctx.beginPath();
-      ctx.moveTo(d1, 0); ctx.lineTo(d1, LH);
-      ctx.moveTo(d2, 0); ctx.lineTo(d2, LH);
-      ctx.stroke();
-      ctx.setLineDash([]);
+      // Painted curb stones along road edges
+      const curbH = 26;
+      const curbOff = roadOffset % (curbH * 2);
+      for (let y = -curbH * 2 + curbOff; y < LH + curbH * 2; y += curbH) {
+        const alt = Math.floor((y - curbOff) / curbH) % 2 === 0;
+        ctx.fillStyle = alt ? '#cbd5e1' : '#dc2626';
+        ctx.fillRect(ROAD_L - 7, y, 7, curbH);
+        ctx.fillRect(ROAD_R, y, 7, curbH);
+        ctx.fillStyle = 'rgba(0,0,0,0.28)';
+        ctx.fillRect(ROAD_L - 7, y, 2, curbH);
+        ctx.fillRect(ROAD_R + 5, y, 2, curbH);
+      }
 
-      // Speed lines during Turbo
+      // Crisp amber/gold outer shoulder lines
+      ctx.fillStyle = 'rgba(251,191,36,0.85)';
+      ctx.fillRect(ROAD_L + 3, 0, 3, LH);
+      ctx.fillRect(ROAD_R - 6, 0, 3, LH);
+
+      // Dashed crisp lane dividers
+      const dashCycle = 88;
+      const dashOff = roadOffset % dashCycle;
+      ctx.fillStyle = 'rgba(241,245,249,0.78)';
+      const div1 = ROAD_L + ROAD_W / 3;
+      const div2 = ROAD_L + (ROAD_W * 2) / 3;
+      for (let y = -dashCycle + dashOff; y < LH + dashCycle; y += dashCycle) {
+        ctx.beginPath();
+        ctx.roundRect(div1 - 2.5, y, 5, 42, 2.5);
+        ctx.roundRect(div2 - 2.5, y, 5, 42, 2.5);
+        ctx.fill();
+      }
+
+      // Warm golden streetlamp pools scrolling smoothly onto sidewalks & wet asphalt
+      const lampStep = 210;
+      const lampOff = roadOffset % lampStep;
+      for (let y = -lampStep + lampOff; y < LH + lampStep; y += lampStep) {
+        // Left lamp pool
+        const gL = ctx.createRadialGradient(ROAD_L + 10, y, 4, ROAD_L + 10, y, 86);
+        gL.addColorStop(0, 'rgba(254,240,138,0.26)');
+        gL.addColorStop(0.45, 'rgba(251,191,36,0.10)');
+        gL.addColorStop(1, 'rgba(251,191,36,0)');
+        ctx.fillStyle = gL;
+        ctx.beginPath(); ctx.arc(ROAD_L + 10, y, 86, 0, Math.PI * 2); ctx.fill();
+
+        // Right lamp pool
+        const gR = ctx.createRadialGradient(ROAD_R - 10, y + lampStep * 0.5, 4, ROAD_R - 10, y + lampStep * 0.5, 86);
+        gR.addColorStop(0, 'rgba(254,240,138,0.26)');
+        gR.addColorStop(0.45, 'rgba(251,191,36,0.10)');
+        gR.addColorStop(1, 'rgba(251,191,36,0)');
+        ctx.fillStyle = gR;
+        ctx.beginPath(); ctx.arc(ROAD_R - 10, y + lampStep * 0.5, 86, 0, Math.PI * 2); ctx.fill();
+
+        // Sleek lamp post heads
+        ctx.fillStyle = '#64748b';
+        ctx.fillRect(ROAD_L - 15, y - 2, 16, 4);
+        ctx.fillStyle = '#fef08a';
+        ctx.beginPath(); ctx.arc(ROAD_L + 2, y, 4, 0, Math.PI * 2); ctx.fill();
+
+        const ry = y + lampStep * 0.5;
+        ctx.fillStyle = '#64748b';
+        ctx.fillRect(ROAD_R - 1, ry - 2, 16, 4);
+        ctx.fillStyle = '#fef08a';
+        ctx.beginPath(); ctx.arc(ROAD_R - 2, ry, 4, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // Tire glow/skid trails behind BMW on lane changes & Turbo
+      for (const tr of tireTrails) {
+        ctx.globalAlpha = clamp(tr.life * 1.4, 0, 0.55);
+        ctx.fillStyle = tr.turbo ? '#38bdf8' : 'rgba(15,23,42,0.85)';
+        ctx.fillRect(tr.x - 19, tr.y, 6, 12);
+        ctx.fillRect(tr.x + 13, tr.y, 6, 12);
+      }
+      ctx.globalAlpha = 1;
+
+      // Turbo speed streaks
       if (turboTimer > 0) {
-        ctx.strokeStyle = 'rgba(103,232,249,0.5)';
+        ctx.strokeStyle = 'rgba(56,189,248,0.58)';
         ctx.lineWidth = 2.5;
         for (const sl of speedLines) {
           ctx.beginPath();
@@ -2802,352 +3081,677 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     }
 
     function drawBMW(x, y, style, tilt) {
+      const now = performance.now();
+      const bmw = getBmw();
+      const paint = getCarPaint();
+      const motorLvl = gLvl('motor');
+      const turboLvl = gLvl('turbo');
+      const tiresLvl = gLvl('tires');
+      const armorLvl = gLvl('armor');
+      const jammerLvl = gLvl('jammer');
+      const magnetLvl = gLvl('magnet');
+      const styleLvl = gLvl('style');
+      const dameSt = getDameStatus(bmw.totalPassengers + (running ? runPassengers : 0));
+      const wide = armorLvl >= 3 ? 3 : armorLvl >= 2 ? 1.5 : 0;
+      const bw = 28 + wide;
+
       ctx.save();
       ctx.translate(x, y);
-      if (tilt) ctx.rotate(tilt);
+      ctx.rotate(tilt);
 
-      const w = 64, h = 112;
-
-      // Invulnerability shield ring after a hit
-      if (invuln > 0) {
-        ctx.strokeStyle = 'rgba(56,189,248,0.85)';
-        ctx.lineWidth = 3.5;
-        ctx.fillStyle = 'rgba(56,189,248,0.14)';
-        ctx.beginPath(); ctx.ellipse(0, 0, 48, 68, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      // Soft volumetric headlight cones projected onto wet asphalt ahead
+      const beamLen = (turboTimer > 0 ? 190 : 150) + styleLvl * 8;
+      for (const bx of [-18, 18]) {
+        const bGrad = ctx.createLinearGradient(bx, -52, bx, -52 - beamLen);
+        bGrad.addColorStop(0, styleLvl >= 4 ? 'rgba(254,249,195,0.44)' : 'rgba(224,242,254,0.38)');
+        bGrad.addColorStop(0.45, 'rgba(186,230,253,0.14)');
+        bGrad.addColorStop(1, 'rgba(186,230,253,0)');
+        ctx.fillStyle = bGrad;
+        ctx.beginPath();
+        ctx.moveTo(bx - 6, -52);
+        ctx.lineTo(bx + 6, -52);
+        ctx.lineTo(bx + 26, -52 - beamLen);
+        ctx.lineTo(bx - 26, -52 - beamLen);
+        ctx.closePath();
+        ctx.fill();
       }
 
-      // Bright LED headlight beams on asphalt
-      const beamH = turboTimer > 0 ? 130 : 92;
-      const grad = ctx.createLinearGradient(0, -h / 2, 0, -h / 2 - beamH);
-      grad.addColorStop(0, 'rgba(224,242,254,0.42)');
-      grad.addColorStop(1, 'rgba(224,242,254,0)');
-      ctx.fillStyle = grad;
+      // Dame-status VIP respect aura on road (tier 3+)
+      if (dameSt.level >= 3) {
+        const auraPulse = 0.14 + Math.sin(now * 0.006) * 0.07;
+        ctx.save();
+        ctx.globalAlpha = auraPulse;
+        ctx.strokeStyle = dameSt.tier.color;
+        ctx.shadowColor = dameSt.tier.color;
+        ctx.shadowBlur = 18;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, bw + 13, 66, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Magnet golden field shimmer (magnet lvl 2+)
+      if (magnetLvl >= 2) {
+        const mp = 0.12 + Math.sin(now * 0.009) * 0.08;
+        ctx.save();
+        ctx.globalAlpha = mp;
+        ctx.strokeStyle = '#fbbf24';
+        ctx.setLineDash([6, 6]);
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(0, -10, bw + 18 + magnetLvl * 3, Math.PI * 1.15, Math.PI * 1.85);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Soft dark ground drop shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.58)';
       ctx.beginPath();
-      ctx.moveTo(-25, -h / 2 + 2);
-      ctx.lineTo(-52, -h / 2 - beamH);
-      ctx.lineTo(52, -h / 2 - beamH);
-      ctx.lineTo(25, -h / 2 + 2);
-      ctx.closePath();
+      ctx.roundRect(-(bw + 4), -50, (bw + 4) * 2, 108, 18);
       ctx.fill();
 
-      // Drop shadow
-      ctx.fillStyle = 'rgba(0,0,0,0.45)';
-      ctx.beginPath(); ctx.roundRect(-w / 2 + 3, -h / 2 + 5, w, h, 16); ctx.fill();
-
-      // Tires
-      ctx.fillStyle = '#090d14';
-      ctx.fillRect(-w / 2 - 5, -36, 9, 24); ctx.fillRect(w / 2 - 4, -36, 9, 24);
-      ctx.fillRect(-w / 2 - 5, 16, 9, 24); ctx.fillRect(w / 2 - 4, 16, 9, 24);
-
-      // Side mirrors
-      ctx.fillStyle = style.body;
-      ctx.fillRect(-w / 2 - 6, -16, 7, 10);
-      ctx.fillRect(w / 2 - 1, -16, 7, 10);
-
-      // Main sporty chassis with metallic gradient
-      const bg = ctx.createLinearGradient(-w / 2, 0, w / 2, 0);
-      bg.addColorStop(0, style.body);
-      bg.addColorStop(0.5, style.hi);
-      bg.addColorStop(1, style.body);
-      ctx.fillStyle = bg;
-      ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 16); ctx.fill();
-
-      // Crisp trim outline
-      ctx.strokeStyle = style.trim;
-      ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.roundRect(-w / 2 + 1.5, -h / 2 + 1.5, w - 3, h - 3, 15); ctx.stroke();
-
-      // Hood power lines
-      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-      ctx.lineWidth = 1.8;
+      // Neon underglow (intensifies with Styling upgrade & Turbo)
+      const glowColor = turboTimer > 0 ? '#38bdf8' : (styleLvl >= 4 ? '#f472b6' : styleLvl >= 3 ? '#38bdf8' : paint.trim);
+      const glowAlpha = turboTimer > 0 ? 0.62 : (0.12 + styleLvl * 0.11);
+      ctx.save();
+      ctx.globalAlpha = glowAlpha;
+      ctx.shadowColor = glowColor;
+      ctx.shadowBlur = 18 + styleLvl * 5;
+      ctx.strokeStyle = glowColor;
+      ctx.lineWidth = 3 + styleLvl * 0.6;
       ctx.beginPath();
-      ctx.moveTo(-14, -44); ctx.lineTo(-18, -22);
-      ctx.moveTo(14, -44); ctx.lineTo(18, -22);
+      ctx.roundRect(-(bw + 1), -51, (bw + 1) * 2, 104, 16);
+      ctx.stroke();
+      ctx.restore();
+
+      // Tires sticking slightly at wheel arches (wider with Tires upgrade)
+      const tireW = 6 + (tiresLvl >= 3 ? 2 : 0);
+      ctx.fillStyle = '#090d16';
+      ctx.fillRect(-(bw + 2), -36, tireW, 22);
+      ctx.fillRect(bw + 2 - tireW, -36, tireW, 22);
+      ctx.fillRect(-(bw + 2), 18, tireW, 22);
+      ctx.fillRect(bw + 2 - tireW, 18, tireW, 22);
+
+      // Front splitter / armored bumper lip (Armor lvl 2+)
+      if (armorLvl >= 2) {
+        ctx.fillStyle = armorLvl >= 4 ? '#cbd5e1' : '#1e293b';
+        ctx.beginPath();
+        ctx.roundRect(-(bw - 2), -56, (bw - 2) * 2, 7, 3);
+        ctx.fill();
+      }
+
+      // Sculpted metallic BMW body with selected paint gradient
+      const bodyGrad = ctx.createLinearGradient(-bw, 0, bw, 0);
+      bodyGrad.addColorStop(0, paint.dark);
+      bodyGrad.addColorStop(0.24, paint.body);
+      bodyGrad.addColorStop(0.5, paint.hi);
+      bodyGrad.addColorStop(0.76, paint.body);
+      bodyGrad.addColorStop(1, paint.dark);
+      ctx.fillStyle = bodyGrad;
+      ctx.beginPath();
+      ctx.roundRect(-bw, -53, bw * 2, 106, 16);
+      ctx.fill();
+
+      // Carbon hood + glowing intake (Motor lvl 3+)
+      if (motorLvl >= 3) {
+        ctx.fillStyle = 'rgba(15,23,42,0.72)';
+        ctx.beginPath();
+        ctx.roundRect(-16, -45, 32, 24, 6);
+        ctx.fill();
+        if (motorLvl >= 4) {
+          ctx.fillStyle = motorLvl >= 5 ? 'rgba(251,191,36,0.78)' : 'rgba(56,189,248,0.68)';
+          ctx.fillRect(-10, -39, 7, 4);
+          ctx.fillRect(3, -39, 7, 4);
+        }
+      }
+
+      // Gold / M-sport metallic racing trim stripes (Styling lvl 3+)
+      if (styleLvl >= 3) {
+        ctx.fillStyle = styleLvl >= 4 ? 'rgba(250,204,21,0.55)' : 'rgba(56,189,248,0.45)';
+        ctx.fillRect(-4, -52, 2.5, 104);
+        ctx.fillRect(1.5, -52, 2.5, 104);
+      }
+
+      // Crisp metallic outline
+      ctx.strokeStyle = 'rgba(255,255,255,0.28)';
+      ctx.lineWidth = 1.4;
       ctx.stroke();
 
-      // Iconic BMW Kidney Grilles at nose
-      ctx.fillStyle = '#0f172a';
-      ctx.strokeStyle = '#e2e8f0';
+      // Sculpted hood creases & center power dome
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
       ctx.lineWidth = 1.5;
-      ctx.beginPath(); ctx.roundRect(-12, -h / 2 + 1, 10, 6, 2); ctx.fill(); ctx.stroke();
-      ctx.beginPath(); ctx.roundRect(2, -h / 2 + 1, 10, 6, 2); ctx.fill(); ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(-13, -44); ctx.lineTo(-17, -19);
+      ctx.moveTo(13, -44); ctx.lineTo(17, -19);
+      ctx.stroke();
 
-      // LED Angel-Eye Headlights
-      ctx.fillStyle = '#ffffff';
-      ctx.beginPath(); ctx.roundRect(-26, -h / 2 + 3, 12, 6, 2); ctx.fill();
-      ctx.beginPath(); ctx.roundRect(14, -h / 2 + 3, 12, 6, 2); ctx.fill();
+      // Hood vents (M-sport style)
+      ctx.fillStyle = 'rgba(9,13,22,0.55)';
+      ctx.beginPath();
+      ctx.roundRect(-12, -37, 8, 4, 2);
+      ctx.roundRect(4, -37, 8, 4, 2);
+      ctx.fill();
 
-      // Windshield & Roof & Rear window
-      ctx.fillStyle = '#bae6fd';
-      ctx.beginPath(); ctx.roundRect(-23, -24, 46, 22, 6); ctx.fill();
-      ctx.fillStyle = 'rgba(15,23,42,0.55)';
-      ctx.beginPath(); ctx.roundRect(-21, -2, 42, 24, 5); ctx.fill();
+      // Iconic BMW dual kidney grille (chrome-rimmed)
+      ctx.fillStyle = '#090d16';
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.roundRect(-11.5, -53.5, 10, 5.5, 2.5); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.roundRect(1.5, -53.5, 10, 5.5, 2.5); ctx.fill(); ctx.stroke();
+
+      // Tiny BMW roundel badge on hood
+      ctx.fillStyle = '#f8fafc';
+      ctx.beginPath(); ctx.arc(0, -45.5, 2.8, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#2563eb';
+      ctx.beginPath(); ctx.arc(0, -45.5, 1.8, 0, Math.PI); ctx.fill();
+
+      // Side mirrors
+      ctx.fillStyle = style.hi;
+      ctx.beginPath();
+      ctx.roundRect(-34, -18, 7, 5, 2);
+      ctx.roundRect(27, -18, 7, 5, 2);
+      ctx.fill();
+
+      // Glossy tinted windshield with diagonal specular reflection
+      const windGrad = ctx.createLinearGradient(0, -24, 0, -4);
+      windGrad.addColorStop(0, '#0c1729');
+      windGrad.addColorStop(1, '#1e3a5f');
+      ctx.fillStyle = windGrad;
+      ctx.beginPath();
+      ctx.moveTo(-21, -18); ctx.lineTo(21, -18);
+      ctx.lineTo(18, -3); ctx.lineTo(-18, -3);
+      ctx.closePath();
+      ctx.fill();
+      // Diagonal glass shine streak
+      ctx.strokeStyle = 'rgba(255,255,255,0.34)';
+      ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(-13, -17); ctx.lineTo(-4, -4); ctx.stroke();
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(-5, -17); ctx.lineTo(2, -4); ctx.stroke();
+
+      // Roof cabin
+      ctx.fillStyle = 'rgba(9,14,26,0.42)';
+      ctx.beginPath(); ctx.roundRect(-18, -3, 36, 26, 6); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+
+      // Tinted rear glass
+      ctx.fillStyle = '#0c1729';
+      ctx.beginPath();
+      ctx.moveTo(-18, 24); ctx.lineTo(18, 24);
+      ctx.lineTo(20, 36); ctx.lineTo(-20, 36);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(6, 25); ctx.lineTo(13, 35); ctx.stroke();
+
+      // Radar jammer roof fin + pulse (Jammer lvl 2+)
+      if (jammerLvl >= 2) {
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(-2, 16, 4, 8);
+        const jp = (now * 0.003) % 1;
+        ctx.strokeStyle = 'rgba(56,189,248,' + ((1 - jp) * 0.55).toFixed(2) + ')';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(0, 19, 5 + jp * (12 + jammerLvl * 3), 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Rear M-sport / GT spoiler (grows with Armor & Styling)
+      const spW = 50 + (armorLvl >= 3 ? 10 : armorLvl >= 2 ? 4 : 0);
+      const spH = armorLvl >= 4 ? 9 : armorLvl >= 3 ? 7.5 : 5.5;
       ctx.fillStyle = '#0f172a';
-      ctx.beginPath(); ctx.roundRect(-22, 22, 44, 16, 5); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(-spW / 2, 41, spW, spH, 3); ctx.fill();
+      ctx.fillStyle = styleLvl >= 4 ? '#fde047' : paint.trim;
+      ctx.fillRect(-spW / 2 + 3, 43, spW - 6, 2);
 
-      // Rear spoiler & glowing LED taillights
-      ctx.fillStyle = '#0b0f19';
-      ctx.fillRect(-26, h / 2 - 12, 52, 5);
-      ctx.fillStyle = '#ff2d2d';
-      ctx.fillRect(-26, h / 2 - 6, 16, 5);
-      ctx.fillRect(10, h / 2 - 6, 16, 5);
+      // M-style Angel-Eye LED headlights
+      ctx.fillStyle = '#f0f9ff';
+      ctx.shadowColor = '#bae6fd';
+      ctx.shadowBlur = 10 + styleLvl * 2;
+      ctx.beginPath(); ctx.roundRect(-24, -52, 11, 5, 2.5); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(13, -52, 11, 5, 2.5); ctx.fill();
+      ctx.shadowBlur = 0;
 
-      // Crisp BMW roof badge
-      ctx.fillStyle = '#fff';
-      ctx.font = '900 11px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('BMW', 0, 14);
+      // Bright red LED taillights with soft bloom
+      ctx.fillStyle = '#ef4444';
+      ctx.shadowColor = '#ef4444';
+      ctx.shadowBlur = 10;
+      ctx.beginPath(); ctx.roundRect(-24, 48, 13, 4.5, 2); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(11, 48, 13, 4.5, 2); ctx.fill();
+      ctx.shadowBlur = 0;
 
-      // Twin Turbo flames
+      // Exhaust tips (twin or quad on Turbo lvl 4+) & animated Turbo flames
+      ctx.fillStyle = '#cbd5e1';
+      const exXs = turboLvl >= 4 ? [-18, -11, 11, 18] : [-14, 14];
+      for (const ex of exXs) ctx.fillRect(ex - 2.5, 52, 5, 3.5);
+
       if (turboTimer > 0) {
-        const fl = 28 + Math.random() * 22;
-        ctx.fillStyle = '#38bdf8';
-        ctx.beginPath(); ctx.moveTo(-17, h / 2); ctx.lineTo(-11, h / 2 + fl); ctx.lineTo(-5, h / 2); ctx.fill();
-        ctx.beginPath(); ctx.moveTo(5, h / 2); ctx.lineTo(11, h / 2 + fl); ctx.lineTo(17, h / 2); ctx.fill();
-        ctx.fillStyle = '#fde047';
-        ctx.beginPath(); ctx.moveTo(-14, h / 2); ctx.lineTo(-11, h / 2 + fl * 0.55); ctx.lineTo(-8, h / 2); ctx.fill();
-        ctx.beginPath(); ctx.moveTo(8, h / 2); ctx.lineTo(11, h / 2 + fl * 0.55); ctx.lineTo(14, h / 2); ctx.fill();
+        const fl = 22 + turboLvl * 4 + Math.sin(now * 0.055) * 11;
+        for (const fx of exXs) {
+          const fg = ctx.createLinearGradient(fx, 54, fx, 54 + fl);
+          fg.addColorStop(0, '#ffffff');
+          fg.addColorStop(0.35, turboLvl >= 4 ? '#fde047' : '#38bdf8');
+          fg.addColorStop(0.75, '#f97316');
+          fg.addColorStop(1, 'rgba(249,115,22,0)');
+          ctx.fillStyle = fg;
+          ctx.beginPath();
+          ctx.moveTo(fx - (turboLvl >= 4 ? 4.5 : 6), 54);
+          ctx.lineTo(fx + (turboLvl >= 4 ? 4.5 : 6), 54);
+          ctx.lineTo(fx, 54 + fl);
+          ctx.closePath();
+          ctx.fill();
+        }
+      }
+
+      // Invulnerability energy shield ring (2.5s clear feedback after hit)
+      if (invuln > 0) {
+        const pulse = 0.55 + Math.sin(now * 0.018) * 0.3;
+        ctx.strokeStyle = 'rgba(56,189,248,' + pulse.toFixed(2) + ')';
+        ctx.fillStyle = 'rgba(56,189,248,' + (pulse * 0.16).toFixed(2) + ')';
+        ctx.lineWidth = 3.5;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, 42, 66, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
       }
 
       ctx.restore();
     }
 
     function drawPoliceCar(x, y, chasing) {
+      const now = performance.now();
+      const redPhase = Math.floor(now / 120) % 2 === 0;
       ctx.save();
       ctx.translate(x, y);
-      const w = 64, h = 112;
-      const flash = Math.floor(performance.now() / 110) % 2 === 0;
 
-      // Huge red/blue light cones on the road
-      const coneColor = flash ? 'rgba(239,68,68,0.34)' : 'rgba(59,130,246,0.34)';
-      ctx.fillStyle = coneColor;
-      ctx.beginPath(); ctx.arc(0, -10, chasing ? 76 : 58, 0, Math.PI * 2); ctx.fill();
+      // Intense alternating red & blue lightbar reflections cast onto wet asphalt!
+      const flareL = ctx.createRadialGradient(-16, -2, 4, -16, -2, 74);
+      flareL.addColorStop(0, redPhase ? 'rgba(239,68,68,0.52)' : 'rgba(59,130,246,0.18)');
+      flareL.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = flareL;
+      ctx.beginPath(); ctx.arc(-16, -2, 74, 0, Math.PI * 2); ctx.fill();
 
-      // Shadow
-      ctx.fillStyle = 'rgba(0,0,0,0.45)';
-      ctx.beginPath(); ctx.roundRect(-w / 2 + 3, -h / 2 + 5, w, h, 14); ctx.fill();
+      const flareR = ctx.createRadialGradient(16, -2, 4, 16, -2, 74);
+      flareR.addColorStop(0, !redPhase ? 'rgba(59,130,246,0.56)' : 'rgba(239,68,68,0.18)');
+      flareR.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = flareR;
+      ctx.beginPath(); ctx.arc(16, -2, 74, 0, Math.PI * 2); ctx.fill();
 
-      // Wheels
-      ctx.fillStyle = '#090d14';
-      ctx.fillRect(-w / 2 - 5, -34, 9, 22); ctx.fillRect(w / 2 - 4, -34, 9, 22);
-      ctx.fillRect(-w / 2 - 5, 16, 9, 22); ctx.fillRect(w / 2 - 4, 16, 9, 22);
+      // Drop shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.55)';
+      ctx.beginPath(); ctx.roundRect(-30, -47, 60, 100, 14); ctx.fill();
 
-      // Norwegian-style white & navy police body
-      ctx.fillStyle = '#f8fafc';
-      ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 14); ctx.fill();
-      // Navy hood & trunk accents
-      ctx.fillStyle = '#1e3a8a';
-      ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, 24, [14, 14, 2, 2]); ctx.fill();
-      ctx.beginPath(); ctx.roundRect(-w / 2, h / 2 - 20, w, 20, [2, 2, 14, 14]); ctx.fill();
-      // Hi-vis yellow/blue side Battenburg stripes
-      for (let sy = -28; sy <= 24; sy += 12) {
-        ctx.fillStyle = (sy / 12) % 2 === 0 ? '#facc15' : '#2563eb';
-        ctx.fillRect(-w / 2, sy, 6, 10);
-        ctx.fillRect(w / 2 - 6, sy, 6, 10);
+      // Crisp white Norwegian Police cruiser body
+      const pGrad = ctx.createLinearGradient(-27, 0, 27, 0);
+      pGrad.addColorStop(0, '#cbd5e1');
+      pGrad.addColorStop(0.25, '#ffffff');
+      pGrad.addColorStop(0.75, '#f8fafc');
+      pGrad.addColorStop(1, '#94a3b8');
+      ctx.fillStyle = pGrad;
+      ctx.beginPath(); ctx.roundRect(-27, -50, 54, 100, 14); ctx.fill();
+
+      // Navy blue hood & trunk livery
+      ctx.fillStyle = '#0f2557';
+      ctx.beginPath(); ctx.roundRect(-25, -48, 50, 19, 10); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(-25, 34, 50, 14, 8); ctx.fill();
+
+      // High-vis yellow/blue Battenberg checkered side stripes
+      for (let sy = -24; sy <= 24; sy += 10) {
+        const alt = ((sy + 24) / 10) % 2 === 0;
+        ctx.fillStyle = alt ? '#facc15' : '#1d4ed8';
+        ctx.fillRect(-27, sy, 5, 9);
+        ctx.fillStyle = alt ? '#1d4ed8' : '#facc15';
+        ctx.fillRect(22, sy, 5, 9);
       }
 
-      // Windows
-      ctx.fillStyle = '#1e293b';
-      ctx.beginPath(); ctx.roundRect(-22, -26, 44, 18, 5); ctx.fill();
-      ctx.beginPath(); ctx.roundRect(-21, 20, 42, 14, 4); ctx.fill();
+      // Side mirrors
+      ctx.fillStyle = '#0f2557';
+      ctx.fillRect(-32, -16, 6, 5);
+      ctx.fillRect(26, -16, 6, 5);
 
-      // Lightbar
-      ctx.fillStyle = flash ? '#ff2a2a' : '#2563eb';
-      ctx.fillRect(-20, -6, 20, 9);
-      ctx.fillStyle = flash ? '#2563eb' : '#ff2a2a';
-      ctx.fillRect(0, -6, 20, 9);
-      ctx.fillStyle = '#fff';
-      ctx.fillRect(-2, -6, 4, 9);
-
-      // Crisp POLITI label
+      // Tinted windshield & rear glass with shine
       ctx.fillStyle = '#0f172a';
+      ctx.beginPath(); ctx.roundRect(-20, -24, 40, 16, 4); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(-19, 20, 38, 13, 4); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.28)';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(-12, -23); ctx.lineTo(-5, -9); ctx.stroke();
+
+      // POLITI roof text
+      ctx.fillStyle = '#0f2557';
       ctx.font = '900 10px sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('POLITI', 0, 15);
+      ctx.fillText('POLITI', 0, 14);
+
+      // Lightbar with intense alternating red/blue bulbs
+      ctx.fillStyle = '#1e293b';
+      ctx.beginPath(); ctx.roundRect(-19, -5, 38, 8, 3); ctx.fill();
+      ctx.fillStyle = redPhase ? '#ff2a2a' : '#7f1d1d';
+      ctx.shadowColor = '#ef4444'; ctx.shadowBlur = redPhase ? 16 : 0;
+      ctx.beginPath(); ctx.roundRect(-17, -4, 15, 6, 2); ctx.fill();
+      ctx.fillStyle = !redPhase ? '#3b82f6' : '#1e3a8a';
+      ctx.shadowColor = '#3b82f6'; ctx.shadowBlur = !redPhase ? 16 : 0;
+      ctx.beginPath(); ctx.roundRect(2, -4, 15, 6, 2); ctx.fill();
+      ctx.shadowBlur = 0;
 
       // Headlights & taillights
-      ctx.fillStyle = '#fef3c7';
-      ctx.fillRect(-24, -h / 2 + 2, 13, 5); ctx.fillRect(11, -h / 2 + 2, 13, 5);
+      ctx.fillStyle = '#fef9c3';
+      ctx.fillRect(-22, -49, 10, 4); ctx.fillRect(12, -49, 10, 4);
       ctx.fillStyle = '#ef4444';
-      ctx.fillRect(-24, h / 2 - 6, 13, 4); ctx.fillRect(11, h / 2 - 6, 13, 4);
+      ctx.fillRect(-22, 46, 10, 4); ctx.fillRect(12, 46, 10, 4);
 
       ctx.restore();
     }
 
     function drawTrafficVehicle(o) {
+      const x = LANES[o.lane], y = o.y;
       ctx.save();
-      ctx.translate(LANES[o.lane], o.y);
+      ctx.translate(x, y);
+
       const isVan = o.type === 'van';
-      const w = isVan ? 64 : 60;
-      const h = isVan ? 124 : 104;
+      const isTaxi = o.type === 'taxi';
+      const w = isVan ? 58 : 52;
+      const h = isVan ? 106 : 94;
+      const hw = w / 2, hh = h / 2;
 
-      // Shadow
-      ctx.fillStyle = 'rgba(0,0,0,0.4)';
-      ctx.beginPath(); ctx.roundRect(-w / 2 + 3, -h / 2 + 5, w, h, 13); ctx.fill();
+      // Drop shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.52)';
+      ctx.beginPath(); ctx.roundRect(-hw - 2, -hh + 5, w + 4, h, 13); ctx.fill();
 
-      // Wheels
-      ctx.fillStyle = '#090d14';
-      ctx.fillRect(-w / 2 - 4, -32, 8, 22); ctx.fillRect(w / 2 - 4, -32, 8, 22);
-      ctx.fillRect(-w / 2 - 4, 16, 8, 22); ctx.fillRect(w / 2 - 4, 16, 8, 22);
+      // Metallic body gradient
+      const baseCol = isTaxi ? '#eab308' : isVan ? '#cbd5e1' : (o.color || '#dc2626');
+      const hiCol = isTaxi ? '#fef08a' : isVan ? '#f8fafc' : '#ffffff';
+      const g = ctx.createLinearGradient(-hw, 0, hw, 0);
+      g.addColorStop(0, baseCol);
+      g.addColorStop(0.32, hiCol);
+      g.addColorStop(0.5, baseCol);
+      g.addColorStop(1, '#0f172a');
+      ctx.fillStyle = g;
+      ctx.globalAlpha = 0.96;
+      ctx.beginPath(); ctx.roundRect(-hw, -hh, w, h, isVan ? 10 : 14); ctx.fill();
+      ctx.globalAlpha = 1;
 
-      // Body
-      const bodyColor = o.type === 'taxi' ? '#eab308' : isVan ? '#94a3b8' : (o.color || '#dc2626');
-      ctx.fillStyle = bodyColor;
-      ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 13); ctx.fill();
+      // Subtle body outline
       ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-      ctx.lineWidth = 2;
+      ctx.lineWidth = 1.2;
       ctx.stroke();
 
-      // Windshield & rear
-      ctx.fillStyle = '#1e293b';
-      ctx.beginPath(); ctx.roundRect(-22, -h / 2 + 18, 44, 20, 5); ctx.fill();
-      if (!isVan) {
-        ctx.beginPath(); ctx.roundRect(-21, h / 2 - 34, 42, 16, 4); ctx.fill();
+      // Side mirrors
+      ctx.fillStyle = baseCol;
+      ctx.fillRect(-hw - 5, -hh + 26, 5, 5);
+      ctx.fillRect(hw, -hh + 26, 5, 5);
+
+      // Tinted front & rear windows with specular streak
+      ctx.fillStyle = '#0c1729';
+      if (isVan) {
+        ctx.beginPath(); ctx.roundRect(-hw + 6, -hh + 12, w - 12, 16, 4); ctx.fill();
+        // Cargo roof ribs
+        ctx.strokeStyle = 'rgba(15,23,42,0.22)';
+        ctx.lineWidth = 2;
+        for (let ry = -12; ry <= 34; ry += 14) {
+          ctx.beginPath(); ctx.moveTo(-hw + 9, ry); ctx.lineTo(hw - 9, ry); ctx.stroke();
+        }
       } else {
-        ctx.fillStyle = '#cbd5e1';
-        ctx.beginPath(); ctx.roundRect(-24, -h / 2 + 44, 48, 66, 6); ctx.fill();
+        ctx.beginPath(); ctx.roundRect(-hw + 7, -hh + 22, w - 14, 16, 4); ctx.fill();
+        ctx.beginPath(); ctx.roundRect(-hw + 8, hh - 30, w - 16, 13, 4); ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(-hw + 12, -hh + 23); ctx.lineTo(-hw + 19, -hh + 37); ctx.stroke();
       }
 
-      if (o.type === 'taxi') {
+      // Glowing yellow Oslo TAXI roof sign
+      if (isTaxi) {
         ctx.fillStyle = '#111827';
-        ctx.beginPath(); ctx.roundRect(-18, -6, 36, 15, 4); ctx.fill();
+        ctx.beginPath(); ctx.roundRect(-16, -8, 32, 13, 4); ctx.fill();
         ctx.fillStyle = '#fde047';
-        ctx.font = '900 10px sans-serif';
+        ctx.shadowColor = '#facc15';
+        ctx.shadowBlur = 10;
+        ctx.font = '900 9.5px sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillText('TAXI', 0, 5);
+        ctx.fillText('TAXI', 0, 2);
+        ctx.shadowBlur = 0;
       }
 
-      // Bright red taillights (facing player!)
-      ctx.fillStyle = '#ff3b3b';
-      ctx.fillRect(-w / 2 + 6, h / 2 - 7, 14, 6);
-      ctx.fillRect(w / 2 - 20, h / 2 - 7, 14, 6);
-      ctx.fillStyle = '#fef3c7';
-      ctx.fillRect(-w / 2 + 6, -h / 2 + 2, 12, 4);
-      ctx.fillRect(w / 2 - 18, -h / 2 + 2, 12, 4);
+      // Headlights & glowing red taillights
+      ctx.fillStyle = '#fef9c3';
+      ctx.fillRect(-hw + 5, -hh + 1, 10, 4); ctx.fillRect(hw - 15, -hh + 1, 10, 4);
+      ctx.fillStyle = '#ef4444';
+      ctx.shadowColor = '#ef4444'; ctx.shadowBlur = 7;
+      ctx.fillRect(-hw + 5, hh - 5, 11, 4); ctx.fillRect(hw - 16, hh - 5, 11, 4);
+      ctx.shadowBlur = 0;
 
       ctx.restore();
     }
 
     function drawBarrier(x, y) {
+      const pulse = 0.55 + Math.sin(performance.now() * 0.012) * 0.45;
       ctx.save();
       ctx.translate(x, y);
-      const blink = Math.floor(performance.now() / 220) % 2 === 0;
-      ctx.fillStyle = 'rgba(0,0,0,0.42)';
-      ctx.fillRect(-43, -10, 86, 32);
+
+      // Ground shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.48)';
+      ctx.beginPath(); ctx.roundRect(-38, -8, 76, 26, 6); ctx.fill();
+
+      // Main striped orange/white roadblock bar
       ctx.fillStyle = '#f97316';
-      ctx.beginPath(); ctx.roundRect(-43, -16, 86, 28, 6); ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      for (let i = -32; i <= 24; i += 22) ctx.fillRect(i, -16, 11, 28);
-      ctx.strokeStyle = '#7c2d12';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(-43, -16, 86, 28);
-      // Flashing amber beacons
-      ctx.fillStyle = blink ? '#fde047' : '#f59e0b';
-      ctx.beginPath(); ctx.arc(-34, -20, 6, 0, Math.PI * 2); ctx.arc(34, -20, 6, 0, Math.PI * 2); ctx.fill();
-      if (blink) {
-        ctx.fillStyle = 'rgba(253,224,71,0.35)';
-        ctx.beginPath(); ctx.arc(-34, -20, 15, 0, Math.PI * 2); ctx.arc(34, -20, 15, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(-36, -12, 72, 22, 5); ctx.fill();
+      ctx.fillStyle = '#f8fafc';
+      for (let sx = -26; sx <= 22; sx += 18) {
+        ctx.beginPath();
+        ctx.moveTo(sx, -12); ctx.lineTo(sx + 8, -12);
+        ctx.lineTo(sx + 2, 10); ctx.lineTo(sx - 6, 10);
+        ctx.closePath();
+        ctx.fill();
       }
+      ctx.strokeStyle = '#7c2d12';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(-36, -12, 72, 22);
+
+      // Two traffic cones with reflective white collars
+      for (const cx of [-28, 28]) {
+        ctx.fillStyle = '#ea580c';
+        ctx.beginPath();
+        ctx.moveTo(cx, -20); ctx.lineTo(cx + 8, -4); ctx.lineTo(cx - 8, -4);
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillRect(cx - 4.5, -12, 9, 3);
+      }
+
+      // Pulsing amber hazard beacons
+      ctx.fillStyle = 'rgba(251,191,36,' + pulse.toFixed(2) + ')';
+      ctx.shadowColor = '#f59e0b';
+      ctx.shadowBlur = 14 * pulse;
+      ctx.beginPath(); ctx.arc(-20, -15, 5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(20, -15, 5, 0, Math.PI * 2); ctx.fill();
+      ctx.shadowBlur = 0;
+
       ctx.restore();
     }
 
     function drawGoldBar(x, y, pulse) {
+      const now = performance.now();
+      const bob = Math.sin(now * 0.006 + pulse) * 3;
+      const shinePos = ((now * 0.06 + pulse * 20) % 70) - 35;
       ctx.save();
-      ctx.translate(x, y);
-      const s = 1 + Math.sin(pulse) * 0.08;
-      ctx.scale(s, s);
-      // Pulsing golden halo
-      const glow = ctx.createRadialGradient(0, 0, 6, 0, 0, 38);
-      glow.addColorStop(0, 'rgba(253,224,71,0.55)');
-      glow.addColorStop(1, 'rgba(253,224,71,0)');
-      ctx.fillStyle = glow;
-      ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.fill();
+      ctx.translate(x, y + bob);
 
-      // 3D Gold Ingot
-      ctx.fillStyle = '#925e0b';
-      ctx.beginPath(); ctx.roundRect(-27, -13, 54, 30, 6); ctx.fill();
-      const ig = ctx.createLinearGradient(-26, -18, 26, 14);
-      ig.addColorStop(0, '#fef08a');
-      ig.addColorStop(0.45, '#f59e0b');
-      ig.addColorStop(1, '#d97706');
-      ctx.fillStyle = ig;
-      ctx.beginPath(); ctx.roundRect(-25, -17, 50, 26, 5); ctx.fill();
-      ctx.strokeStyle = '#fffbeb';
-      ctx.lineWidth = 2.2;
-      ctx.strokeRect(-22, -14, 44, 20);
+      // Soft golden radial aura on asphalt
+      const aura = ctx.createRadialGradient(0, 0, 4, 0, 0, 34);
+      aura.addColorStop(0, 'rgba(253,224,71,0.48)');
+      aura.addColorStop(0.55, 'rgba(245,158,11,0.16)');
+      aura.addColorStop(1, 'rgba(245,158,11,0)');
+      ctx.fillStyle = aura;
+      ctx.beginPath(); ctx.arc(0, 0, 34, 0, Math.PI * 2); ctx.fill();
+
+      // 3D beveled gold ingot base
+      const baseG = ctx.createLinearGradient(-22, -12, 22, 14);
+      baseG.addColorStop(0, '#fde047');
+      baseG.addColorStop(0.45, '#f59e0b');
+      baseG.addColorStop(1, '#92400e');
+      ctx.fillStyle = baseG;
+      ctx.beginPath();
+      ctx.moveTo(-22, 12); ctx.lineTo(-16, -12); ctx.lineTo(16, -12); ctx.lineTo(22, 12);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = '#fef08a';
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      // Top beveled plateau
+      const topG = ctx.createLinearGradient(-14, -9, 14, 7);
+      topG.addColorStop(0, '#fef9c3');
+      topG.addColorStop(0.5, '#facc15');
+      topG.addColorStop(1, '#d97706');
+      ctx.fillStyle = topG;
+      ctx.beginPath();
+      ctx.moveTo(-15, 7); ctx.lineTo(-11, -8); ctx.lineTo(11, -8); ctx.lineTo(15, 7);
+      ctx.closePath();
+      ctx.fill();
+
+      // Animated specular shine sweep
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = 'rgba(255,255,255,0.68)';
+      ctx.beginPath();
+      ctx.moveTo(shinePos - 5, -14); ctx.lineTo(shinePos + 3, -14);
+      ctx.lineTo(shinePos - 5, 14); ctx.lineTo(shinePos - 13, 14);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      // Crisp 999 stamp + floating sparkle dots
       ctx.fillStyle = '#78350f';
-      ctx.font = '900 12px sans-serif';
+      ctx.font = '900 8px sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('GULL', 0, 1);
+      ctx.fillText('999', 0, 3);
+
+      const spA = now * 0.005 + pulse;
+      ctx.fillStyle = '#fef9c3';
+      ctx.beginPath(); ctx.arc(Math.cos(spA) * 24, Math.sin(spA) * 14, 2.3, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(Math.cos(spA + 3.14) * 22, Math.sin(spA + 3.14) * 13, 1.8, 0, Math.PI * 2); ctx.fill();
+
       ctx.restore();
     }
 
     function drawRoadsideLady(o) {
-      // Stands prominently on left (x=36) or right (x=424) Oslo sidewalk next to outer lane
+      const now = performance.now();
       const isLeft = o.lane === 0;
-      const sx = isLeft ? 38 : RW - 38;
       const laneX = LANES[o.lane];
-      const wave = Math.sin(performance.now() / 140 + o.seed) * 6;
-      const pulse = 0.65 + Math.sin(performance.now() / 200 + o.seed) * 0.25;
+      const sidewalkX = isLeft ? (ROAD_L - 26) : (ROAD_R + 26);
+      const y = o.y;
+      const pulse = 0.6 + Math.sin(now * 0.01 + o.seed) * 0.35;
+      const wave = Math.sin(now * 0.013 + o.seed) * 0.48;
 
-      // Glowing pink/gold pickup ring extending into the outer lane
       ctx.save();
-      ctx.fillStyle = 'rgba(236,72,153,0.22)';
-      ctx.strokeStyle = 'rgba(249,168,212,' + pulse + ')';
-      ctx.lineWidth = 3;
-      ctx.setLineDash([8, 5]);
-      ctx.beginPath(); ctx.roundRect(laneX - 44, o.y - 34, 88, 68, 14); ctx.fill(); ctx.stroke();
+
+      // Glowing magenta/gold pickup zone extending onto the outer lane
+      const zoneG = ctx.createRadialGradient(laneX, y, 6, laneX, y, 48);
+      zoneG.addColorStop(0, 'rgba(244,114,182,' + (pulse * 0.34).toFixed(2) + ')');
+      zoneG.addColorStop(0.7, 'rgba(251,191,36,' + (pulse * 0.16).toFixed(2) + ')');
+      zoneG.addColorStop(1, 'rgba(244,114,182,0)');
+      ctx.fillStyle = zoneG;
+      ctx.beginPath(); ctx.ellipse(laneX, y, 46, 32, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.strokeStyle = 'rgba(249,168,212,' + (0.55 + pulse * 0.4).toFixed(2) + ')';
+      ctx.lineWidth = 2.4;
+      ctx.setLineDash([7, 5]);
+      ctx.beginPath(); ctx.ellipse(laneX, y, 36, 23, 0, 0, Math.PI * 2); ctx.stroke();
       ctx.setLineDash([]);
-      // Subtle pickup heart icon in zone
-      ctx.fillStyle = 'rgba(249,168,212,0.85)';
-      ctx.font = 'bold 16px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(isLeft ? '⬅️ 💃' : '💃 ➡️', laneX, o.y + 6);
-      ctx.restore();
 
-      // Stylish lady figure on the sidewalk
+      // Animated pulsing pickup arrows pointing toward her
+      const dir = isLeft ? -1 : 1;
+      const shift = Math.sin(now * 0.012 + o.seed) * 4;
+      ctx.strokeStyle = '#fde047';
+      ctx.lineWidth = 2.6;
+      ctx.lineCap = 'round';
+      for (const offset of [-7, 5]) {
+        const ax = laneX + dir * (16 + offset) + dir * shift;
+        ctx.beginPath();
+        ctx.moveTo(ax - dir * 5, y - 6);
+        ctx.lineTo(ax, y);
+        ctx.lineTo(ax - dir * 5, y + 6);
+        ctx.stroke();
+      }
+
+      // Stylish illustrated lady standing on the lit sidewalk
       ctx.save();
-      ctx.translate(sx, o.y);
-      ctx.fillStyle = 'rgba(0,0,0,0.4)';
-      ctx.beginPath(); ctx.ellipse(0, 30, 15, 6, 0, 0, Math.PI * 2); ctx.fill();
-      // Legs
-      ctx.fillStyle = '#f2c6a8';
-      ctx.fillRect(-7, 14, 5, 16);
-      ctx.fillRect(2, 14, 5, 16);
-      // Bright dress
+      ctx.translate(sidewalkX, y);
+
+      // Soft ground shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.45)';
+      ctx.beginPath(); ctx.ellipse(0, 22, 13, 5, 0, 0, Math.PI * 2); ctx.fill();
+
+      // Legs & stylish boots/heels
+      ctx.strokeStyle = '#f5cba7';
+      ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(-4, 10); ctx.lineTo(-5, 20); ctx.moveTo(4, 10); ctx.lineTo(5, 20); ctx.stroke();
+      ctx.fillStyle = '#111827';
+      ctx.fillRect(-7, 19, 5, 3); ctx.fillRect(2, 19, 5, 3);
+
+      // Vibrant dress with highlight
       ctx.fillStyle = o.dress;
       ctx.beginPath();
-      ctx.moveTo(-9, -8); ctx.lineTo(9, -8); ctx.lineTo(14, 16); ctx.lineTo(-14, 16);
-      ctx.closePath(); ctx.fill();
-      ctx.strokeStyle = 'rgba(255,255,255,0.45)';
-      ctx.lineWidth = 1.5;
-      ctx.stroke();
-      // Waving arm toward road
-      ctx.strokeStyle = '#f2c6a8';
-      ctx.lineWidth = 4.5;
-      ctx.lineCap = 'round';
+      ctx.moveTo(-7, -6); ctx.lineTo(7, -6);
+      ctx.lineTo(12, 13); ctx.lineTo(-12, 13);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.22)';
       ctx.beginPath();
-      ctx.moveTo(isLeft ? 8 : -8, -4);
-      ctx.lineTo(isLeft ? 22 : -22, -16 + wave);
-      ctx.stroke();
-      // Hair & head
-      ctx.fillStyle = o.hair;
-      ctx.beginPath(); ctx.arc(0, -19, 13, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = '#f2c6a8';
-      ctx.beginPath(); ctx.arc(0, -18, 9.5, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = o.hair;
-      ctx.beginPath(); ctx.arc(0, -21, 10, Math.PI, Math.PI * 2); ctx.fill();
+      ctx.moveTo(-4, -5); ctx.lineTo(1, -5); ctx.lineTo(3, 12); ctx.lineTo(-6, 12);
+      ctx.closePath(); ctx.fill();
 
-      // Bold readable speech bubble (positioned inward so never clipped!)
-      const bx = isLeft ? 54 : -54;
-      ctx.fillStyle = 'rgba(11,16,28,0.94)';
-      ctx.strokeStyle = '#f472b6';
-      ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.roundRect(bx - 52, -56, 104, 24, 8); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '900 11px sans-serif';
+      // Animated waving arm toward the road
+      ctx.save();
+      ctx.translate(isLeft ? 6 : -6, -3);
+      ctx.rotate((isLeft ? -0.9 : 0.9) + wave);
+      ctx.strokeStyle = '#f5cba7';
+      ctx.lineWidth = 3.8;
+      ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -15); ctx.stroke();
+      ctx.restore();
+
+      // Other arm on hip
+      ctx.strokeStyle = '#f5cba7';
+      ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      ctx.moveTo(isLeft ? -6 : 6, -3);
+      ctx.lineTo(isLeft ? -11 : 11, 5);
+      ctx.stroke();
+
+      // Styled hair back + head + face
+      ctx.fillStyle = o.hair;
+      ctx.beginPath(); ctx.arc(0, -15, 10.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(isLeft ? -4 : 4, -10, 5, 9, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#f5cba7';
+      ctx.beginPath(); ctx.arc(0, -14, 7.2, 0, Math.PI * 2); ctx.fill();
+      // Hair bangs
+      ctx.fillStyle = o.hair;
+      ctx.beginPath(); ctx.arc(0, -17, 7.5, Math.PI, Math.PI * 2); ctx.fill();
+      // Smile
+      ctx.strokeStyle = '#be123c';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.arc(0, -12.5, 2.5, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+
+      ctx.restore();
+
+      // Crisp pill-shaped speech bubble
+      ctx.font = '900 10.5px sans-serif';
+      const tw = ctx.measureText(o.quote).width;
+      const bw = tw + 16;
+      const bx = isLeft ? (ROAD_L + 4) : (ROAD_R - bw - 4);
+      const by = y - 42;
+      ctx.fillStyle = 'rgba(255,255,255,0.96)';
+      ctx.strokeStyle = '#ec4899';
+      ctx.lineWidth = 1.8;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, 21, 10.5); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#111827';
       ctx.textAlign = 'center';
-      ctx.fillText(o.quote, bx, -40);
+      ctx.fillText(o.quote, bx + bw / 2, by + 14);
+
       ctx.restore();
     }
 
@@ -3156,29 +3760,32 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       ctx.save();
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
+      // Subtle camera shake on turbo or hit
       if (shakeTimer > 0) {
-        ctx.translate((Math.random() - 0.5) * shakeAmp, (Math.random() - 0.5) * shakeAmp);
+        const sx = (Math.random() - 0.5) * shakeAmp * 2;
+        const sy = (Math.random() - 0.5) * shakeAmp * 2;
+        ctx.translate(sx, sy);
       }
 
       drawRoadAndOslo();
 
-      // Road world transform
       ctx.save();
       ctx.translate(roadOffX, 0);
       ctx.scale(scale, scale);
 
+      // Objects
       for (const o of objects) {
-        if (o.type === 'gold') drawGoldBar(LANES[o.lane], o.y, performance.now() / 190 + o.seed);
+        if (o.type === 'gold') drawGoldBar(o.drawX !== undefined ? o.drawX : LANES[o.lane], o.y, o.seed || 0);
         else if (o.type === 'lady') drawRoadsideLady(o);
         else if (o.type === 'barrier') drawBarrier(LANES[o.lane], o.y);
         else if (o.type === 'police') drawPoliceCar(LANES[o.lane], o.y, false);
         else drawTrafficVehicle(o);
       }
 
-      // Player BMW
+      // Player Doggis BMW
       const bmw = getBmw();
       const style = BMW_STYLES[clamp(bmw.style - 1, 0, BMW_STYLES.length - 1)];
-      if (invuln <= 0 || Math.floor(performance.now() / 75) % 2 === 0) {
+      if (invuln <= 0 || Math.floor(performance.now() / 85) % 2 === 0) {
         drawBMW(carX, PLAYER_Y, style, carTilt);
       }
 
@@ -3200,7 +3807,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         ctx.globalAlpha = clamp(p.life * 1.2, 0, 1);
         ctx.font = '900 ' + p.size + 'px sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillStyle = 'rgba(0,0,0,0.75)';
+        ctx.fillStyle = 'rgba(0,0,0,0.8)';
         ctx.fillText(p.text, p.x + 1.5, p.y + 1.5);
         ctx.fillStyle = p.color;
         ctx.fillText(p.text, p.x, p.y);
@@ -3209,33 +3816,49 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       ctx.restore();
 
-      // Screen-space Oslo district pill & Police chase flash border
+      // Screen-space glassmorphism Oslo district pill
       const distIdx = Math.floor(distance / 1100) % DISTRICTS.length;
-      ctx.fillStyle = 'rgba(9,14,24,0.82)';
-      ctx.strokeStyle = 'rgba(244,201,93,0.45)';
-      ctx.lineWidth = 1.5;
-      ctx.beginPath(); ctx.roundRect(10, 10, 166, 28, 8); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = 'rgba(8,13,24,0.78)';
+      ctx.strokeStyle = 'rgba(251,191,36,0.5)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.roundRect(10, 10, 170, 28, 14); ctx.fill(); ctx.stroke();
       ctx.fillStyle = '#fde047';
-      ctx.font = '800 12px sans-serif';
+      ctx.font = '800 11.5px sans-serif';
       ctx.textAlign = 'left';
-      ctx.fillText(DISTRICTS[distIdx], 19, 28);
+      ctx.fillText(DISTRICTS[distIdx], 21, 28);
+
+      // Sleek fading district entry banner
+      if (districtBannerTimer > 0) {
+        const alpha = clamp(districtBannerTimer < 0.5 ? districtBannerTimer * 2 : (districtBannerTimer > 1.7 ? (2.2 - districtBannerTimer) * 2 : 1), 0, 1);
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = 'rgba(8,13,24,0.84)';
+        ctx.strokeStyle = 'rgba(56,189,248,0.65)';
+        ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.roundRect(viewW / 2 - 115, 50, 230, 34, 17); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '900 13px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('📍 ' + DISTRICTS[distIdx], viewW / 2, 72);
+        ctx.restore();
+      }
 
       if (combo > 1) {
-        ctx.fillStyle = 'rgba(236,72,153,0.88)';
-        ctx.beginPath(); ctx.roundRect(viewW - 96, 10, 86, 28, 8); ctx.fill();
+        ctx.fillStyle = 'rgba(236,72,153,0.9)';
+        ctx.beginPath(); ctx.roundRect(viewW - 100, 10, 90, 28, 14); ctx.fill();
         ctx.fillStyle = '#fff';
         ctx.font = '900 12px sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillText('KOMBO ×' + combo, viewW - 53, 28);
+        ctx.fillText('KOMBO ×' + combo, viewW - 55, 28);
       }
 
       if (chaseActive) {
         const red = Math.floor(performance.now() / 130) % 2 === 0;
-        ctx.strokeStyle = red ? 'rgba(239,68,68,0.8)' : 'rgba(59,130,246,0.8)';
-        ctx.lineWidth = 8;
+        ctx.strokeStyle = red ? 'rgba(239,68,68,0.75)' : 'rgba(59,130,246,0.75)';
+        ctx.lineWidth = 7;
         ctx.strokeRect(4, 4, viewW - 8, viewH - 8);
         ctx.fillStyle = red ? 'rgba(220,38,38,0.92)' : 'rgba(37,99,235,0.92)';
-        ctx.beginPath(); ctx.roundRect(viewW / 2 - 110, 44, 220, 28, 8); ctx.fill();
+        ctx.beginPath(); ctx.roundRect(viewW / 2 - 112, 44, 224, 28, 14); ctx.fill();
         ctx.fillStyle = '#fff';
         ctx.font = '900 12px sans-serif';
         ctx.textAlign = 'center';
@@ -3244,12 +3867,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       if (express) {
         const p = clamp(express.t / express.dur, 0, 1);
-        const bw = Math.min(viewW - 24, 360), bx = (viewW - bw) / 2, by = 80;
-        ctx.fillStyle = 'rgba(7,11,20,0.85)'; ctx.beginPath(); ctx.roundRect(bx - 6, by - 20, bw + 12, 42, 10); ctx.fill();
+        const bw = Math.min(viewW - 24, 360), bx = (viewW - bw) / 2, by = 82;
+        ctx.fillStyle = 'rgba(8,13,24,0.84)'; ctx.beginPath(); ctx.roundRect(bx - 6, by - 20, bw + 12, 42, 12); ctx.fill();
         ctx.fillStyle = '#fff'; ctx.font = '900 12px sans-serif'; ctx.textAlign = 'center';
         ctx.fillText('🚘 EKSPRESS: ' + express.from + ' → ' + express.to + '  ' + Math.round(p * 100) + '%', viewW / 2, by - 5);
-        ctx.fillStyle = '#2e3b50'; ctx.fillRect(bx, by + 3, bw, 10);
-        ctx.fillStyle = '#f4c95d'; ctx.fillRect(bx, by + 3, bw * p, 10);
+        ctx.fillStyle = '#2e3b50'; ctx.beginPath(); ctx.roundRect(bx, by + 3, bw, 10, 5); ctx.fill();
+        ctx.fillStyle = '#f4c95d'; ctx.beginPath(); ctx.roundRect(bx, by + 3, bw * p, 10, 5); ctx.fill();
       }
 
       ctx.restore();
@@ -3260,44 +3883,50 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const bmw = getBmw();
       chaseActive = true;
       wanted = 100;
-      chaseDuration = Math.max(5.5, 8.6 - bmw.motor * 0.55);
+      chaseDuration = Math.max(4.5, 6.8 - bmw.motor * 0.4);
       chaseTimer = chaseDuration;
       sirenTimer = 0;
       policeX = LANES[lane];
-      policeY = LH + 85;
+      policeY = LH + 90;
       bmwSound('siren');
       addPopup(carX, PLAYER_Y - 76, '🚨 POLITIJAKT!', '#ef4444', 20);
     }
 
     function spawnWave() {
+      const trafficTypes = (t) => t === 'car' || t === 'van' || t === 'taxi' || t === 'barrier' || t === 'police';
+      // Guarantee generous vertical gap between ANY two traffic obstacles (no tight S-traps!)
+      const anyVeryClose = objects.some(o => o.y < 235 && trafficTypes(o.type));
       const occupiedNearTop = new Set(
-        objects.filter(o => o.y < 165 && (o.type === 'car' || o.type === 'van' || o.type === 'taxi' || o.type === 'barrier' || o.type === 'police'))
-          .map(o => o.lane)
+        objects.filter(o => o.y < 310 && trafficTypes(o.type)).map(o => o.lane)
       );
       const freeLanes = [0, 1, 2].filter(l => !occupiedNearTop.has(l));
       if (freeLanes.length === 0) return;
 
       const r = Math.random();
-      if (r < 0.25 || freeLanes.length <= 1) {
-        const l = freeLanes[Math.floor(Math.random() * freeLanes.length)];
-        objects.push({ type: 'gold', lane: l, y: -40, seed: Math.random() * 6 });
+      // Always keep at least 2 lanes open in the top 310px band, and spawn plenty of gold bars!
+      if (anyVeryClose || occupiedNearTop.size >= 1 || r < 0.34) {
+        // Spawn a gold bar in a safe free lane if no gold is already right at the top
+        if (!objects.some(o => o.type === 'gold' && o.y < 140)) {
+          const l = freeLanes[Math.floor(Math.random() * freeLanes.length)];
+          objects.push({ type: 'gold', lane: l, y: -40, seed: Math.random() * 6 });
+        }
         return;
       }
 
       const l = freeLanes[Math.floor(Math.random() * freeLanes.length)];
-      if (r < 0.36) objects.push({ type: 'police', lane: l, y: -75, speedFactor: 0.86 });
-      else if (r < 0.49) objects.push({ type: 'barrier', lane: l, y: -36, speedFactor: 1.0 });
-      else if (r < 0.65) objects.push({ type: 'taxi', lane: l, y: -75, speedFactor: 0.80 });
-      else if (r < 0.78) objects.push({ type: 'van', lane: l, y: -85, speedFactor: 0.74 });
+      if (r < 0.43) objects.push({ type: 'police', lane: l, y: -80, speedFactor: 0.84 });
+      else if (r < 0.54) objects.push({ type: 'barrier', lane: l, y: -40, speedFactor: 0.96 });
+      else if (r < 0.70) objects.push({ type: 'taxi', lane: l, y: -80, speedFactor: 0.78 });
+      else if (r < 0.83) objects.push({ type: 'van', lane: l, y: -90, speedFactor: 0.72 });
       else {
         const colors = ['#dc2626', '#0d9488', '#ea580c', '#7c3aed', '#64748b'];
-        objects.push({ type: 'car', lane: l, y: -75, speedFactor: 0.78, color: colors[Math.floor(Math.random() * colors.length)] });
+        objects.push({ type: 'car', lane: l, y: -80, speedFactor: 0.76, color: colors[Math.floor(Math.random() * colors.length)] });
       }
     }
 
     function spawnLady() {
       const sideLane = Math.random() < 0.5 ? 0 : 2;
-      if (objects.some(o => o.type === 'lady' && o.lane === sideLane && o.y < 190)) return;
+      if (objects.some(o => o.type === 'lady' && o.lane === sideLane && o.y < 210)) return;
       objects.push({
         type: 'lady',
         lane: sideLane,
@@ -3311,18 +3940,18 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
     function triggerTurbo() {
       if (!running || paused) return;
-      if (turboTimer > 0 || nitro < 35) return;
+      if (turboTimer > 0 || nitro < 30) return;
       const bmw = getBmw();
-      turboTimer = 1.9 + bmw.turbo * 0.45;
-      nitro = Math.max(0, nitro - 42);
-      shakeTimer = 0.16;
-      shakeAmp = 5;
+      turboTimer = 2.4 + bmw.turbo * 0.5;
+      nitro = Math.max(0, nitro - 32);
+      shakeTimer = 0.14;
+      shakeAmp = 4;
       bmwSound('turbo');
       addPopup(carX, PLAYER_Y - 72, '🔥 TURBO!', '#38bdf8', 21);
-      addSparks(carX, PLAYER_Y + 56, '#38bdf8', 12, 130);
+      addSparks(carX, PLAYER_Y + 56, '#38bdf8', 14, 135);
       if (chaseActive) {
-        policeY = Math.min(LH + 80, policeY + 55);
-        chaseTimer = Math.max(0, chaseTimer - 1.35);
+        policeY = Math.min(LH + 90, policeY + 70);
+        chaseTimer = Math.max(0, chaseTimer - 1.6);
       }
       syncUI();
     }
@@ -3335,15 +3964,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const finalScore = Math.floor(score);
       const isNewBest = finalScore > bmw.best;
       if (isNewBest) bmw.best = finalScore;
+      const prevDame = getDameStatus(bmw.totalPassengers);
       bmw.goldBank += runGold;
       bmw.totalRuns += 1;
       bmw.totalGold += runGold;
       bmw.totalPassengers += runPassengers;
       bmw.totalEscapes += runEscapes;
+      const newDame = getDameStatus(bmw.totalPassengers);
+      const dameUp = newDame.level > prevDame.level;
+      const dameBonusMul = 1 + newDame.tier.bonusPct / 100;
 
       const ex = express; express = null;
       const cashReward = finalScore > 0
-        ? Math.min(20000, Math.round((finalScore * 0.55 + runGold * 120 + runPassengers * 200 + runEscapes * 400) * empireBonus().rewardMul))
+        ? Math.min(25000, Math.round((finalScore * 0.55 + (runGold * 120 + runPassengers * 200) * dameBonusMul + runEscapes * 400) * empireBonus().rewardMul))
         : 0;
       let exOk = false;
       if (ex) { exOk = !!cashedOut && reasonTitle.indexOf('🏁') === 0; try { ex.done(exOk); } catch (e) { console.error(e); } }
@@ -3352,7 +3985,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         state.cash += cashReward;
         state.stats.totalEarned = (state.stats.totalEarned || 0) + cashReward;
         bmw.totalCashEarned += cashReward;
-        addLog(state, '🚘 Mujafas BMW: ' + fmtNum(finalScore) + ' poeng, ' + runGold + ' gullbarrer og ' + runPassengers + ' passasjerer (+' + fmt(cashReward) + ').', 'good');
+        addLog(state, '🚘 Doggis BMW: ' + fmtNum(finalScore) + ' poeng, ' + runGold + ' gullbarrer og ' + runPassengers + ' passasjerer (+' + fmt(cashReward) + ').', 'good');
       }
 
       try {
@@ -3373,6 +4006,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         nearMiss: runNearMiss,
         cashReward,
         isNewBest,
+        dame: newDame,
+        dameUp,
         express: ex ? { ok: exOk, from: ex.from, to: ex.to } : null
       };
 
@@ -3389,18 +4024,18 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     function takeHit(reason) {
       if (invuln > 0) return;
       lives -= 1;
-      hitStop = 0.09;
-      shakeTimer = 0.32;
-      shakeAmp = 12;
+      hitStop = 0.08;
+      shakeTimer = 0.28;
+      shakeAmp = 10;
       addSparks(carX, PLAYER_Y - 16, '#f97316', 18, 200);
       addSparks(carX, PLAYER_Y - 16, '#fde047', 10, 140);
       bmwSound('hit');
       if (lives <= 0) {
         finishRun(reason || '💥 Krasj i Oslo-trafikken!', false);
       } else {
-        invuln = 1.6;
+        invuln = 2.5;
         combo = 1;
-        addPopup(carX, PLAYER_Y - 76, '🛡️ STØTFANGER REDDET DEG!', '#fbbf24', 16);
+        addPopup(carX, PLAYER_Y - 76, '🛡️ SKJOLD AKTIVT! (' + lives + ' liv igjen)', '#38bdf8', 16);
         syncUI();
       }
     }
@@ -3421,37 +4056,52 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
 
       // Process buffered lane inputs smoothly
-      if (inputQueue.length > 0 && Math.abs(LANES[lane] - carX) < 34) {
+      if (inputQueue.length > 0 && Math.abs(LANES[lane] - carX) < 38) {
         const dir = inputQueue.shift();
         lane = clamp(lane + dir, 0, 2);
       }
 
       const bmw = getBmw();
       const E = empireBonus();
-      const boost = turboTimer > 0 ? (210 + bmw.motor * 18) : 0;
+      const boost = turboTimer > 0 ? (165 + bmw.motor * 14) : 0;
       const curSpeed = speed + boost;
 
       distance += curSpeed * dt;
       roadOffset = (roadOffset + curSpeed * dt) % 10000;
+      const curDistIdx = Math.floor(distance / 1100) % DISTRICTS.length;
+      if (curDistIdx !== lastDistrictIdx) {
+        lastDistrictIdx = curDistIdx;
+        districtBannerTimer = 2.2;
+      }
+      if (districtBannerTimer > 0) districtBannerTimer = Math.max(0, districtBannerTimer - dt);
+
       score += (30 + bmw.motor * 9 + (turboTimer > 0 ? 45 : 0)) * E.scoreMul * dt;
       if (express) { express.t += dt; if (express.t >= express.dur) { finishRun('🏁 Fremme i ' + express.to + '!', true); return; } }
-      speed = Math.min(540 + bmw.motor * 30, speed + 5.2 * dt);
+      // Gentle, enjoyable acceleration curve
+      speed = Math.min(395 + bmw.motor * 20, speed + 2.4 * dt);
 
       // Spring-like snappy lane steering
       const targetX = LANES[lane];
       const dx = targetX - carX;
-      carVelX += (dx * (22 + E.tires * 3) - carVelX) * Math.min(1, dt * (18 + E.tires * 2));
+      carVelX += (dx * (24 + E.tires * 3) - carVelX) * Math.min(1, dt * (20 + E.tires * 2));
       carX += carVelX * dt;
       if (Math.abs(dx) < 1.2 && Math.abs(carVelX) < 8) { carX = targetX; carVelX = 0; }
-      carTilt = clamp(carVelX * 0.00055, -0.22, 0.22);
+      carTilt = clamp(carVelX * 0.00052, -0.2, 0.2);
+
+      // Tire trails on lane shifts or turbo
+      if (Math.abs(carVelX) > 45 || turboTimer > 0) {
+        tireTrails.push({ x: carX, y: PLAYER_Y + 42, life: 0.34, turbo: turboTimer > 0 });
+      }
+      for (const tr of tireTrails) { tr.y += curSpeed * dt; tr.life -= dt; }
+      tireTrails = tireTrails.filter(tr => tr.life > 0 && tr.y < LH + 30);
 
       // Speed lines during Turbo
       if (turboTimer > 0) {
-        if (speedLines.length < 14) {
+        if (speedLines.length < 16) {
           speedLines.push({
             x: Math.random() < 0.5 ? (ROAD_L + 10 + Math.random() * 26) : (ROAD_R - 36 + Math.random() * 26),
             y: -40 - Math.random() * 100,
-            len: 36 + Math.random() * 44
+            len: 36 + Math.random() * 48
           });
         }
         for (const sl of speedLines) sl.y += curSpeed * 1.6 * dt;
@@ -3464,25 +4114,25 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
       if (comboTimer > 0) { comboTimer -= dt; if (comboTimer <= 0) combo = 1; }
       if (turboTimer > 0) turboTimer = Math.max(0, turboTimer - dt);
-      else nitro = Math.min(100, nitro + (9 + bmw.turbo * 3.4) * E.turboMul * dt);
+      else nitro = Math.min(100, nitro + (14 + bmw.turbo * 4.0) * E.turboMul * dt);
 
-      // Police radar & active pursuit
+      // Gentler Police radar & active pursuit
       if (!chaseActive) {
-        wanted = Math.min(100, wanted + (3.4 + (turboTimer > 0 ? 4.2 : 0)) * E.heatMul * dt);
+        wanted = Math.min(100, wanted + (1.8 + (turboTimer > 0 ? 1.8 : 0)) * E.heatMul * dt);
         policeY = Math.min(LH + 120, policeY + 110 * dt);
         if (wanted >= 100) startPoliceChase();
       } else {
-        chaseTimer -= dt * (turboTimer > 0 ? 1.6 : 1.0);
+        chaseTimer -= dt * (turboTimer > 0 ? 1.8 : 1.0);
         sirenTimer += dt;
-        if (sirenTimer >= 0.85) { sirenTimer = 0; bmwSound('siren'); }
+        if (sirenTimer >= 0.95) { sirenTimer = 0; bmwSound('siren'); }
         const pdx = carX - policeX;
-        policeX += pdx * Math.min(1, dt * (2.8 + Math.min(1.5, distance / 9000)));
-        const approach = turboTimer > 0 ? 95 : -(28 + Math.max(0, 6 - bmw.motor) * 4.5);
-        policeY = clamp(policeY + approach * dt, PLAYER_Y + 62, LH + 75);
+        policeX += pdx * Math.min(1, dt * (2.3 + Math.min(1.0, distance / 12000)));
+        const approach = turboTimer > 0 ? 120 : -(16 + Math.max(0, 6 - bmw.motor) * 2.5);
+        policeY = clamp(policeY + approach * dt, PLAYER_Y + 58, LH + 85);
 
-        if (policeY <= PLAYER_Y + 78 && Math.abs(policeX - carX) < 50 && invuln <= 0) {
+        if (policeY <= PLAYER_Y + 62 && Math.abs(policeX - carX) < 38 && invuln <= 0) {
           chaseActive = false;
-          wanted = 20;
+          wanted = 15;
           policeY = LH + 120;
           takeHit('🚓 Tatt av politiet i Oslo!');
           if (!running) return;
@@ -3498,51 +4148,70 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         }
       }
 
-      // Spawning
-      const spawnInterval = Math.max(0.48, 1.06 - bmw.motor * 0.055 - (speed - 320) * 0.001);
+      // Generous, fair spawning interval (even friendlier during Express trips)
+      const baseSpawn = Math.max(0.88, 1.48 - bmw.motor * 0.035 - (speed - 215) * 0.0008);
+      const spawnInterval = express ? baseSpawn * 1.12 : baseSpawn;
       spawnTimer += dt;
       if (spawnTimer >= spawnInterval) { spawnTimer = 0; spawnWave(); }
       ladyTimer += dt;
       if (ladyTimer >= E.ladyEvery) { ladyTimer = 0; spawnLady(); }
 
-      // Objects update & collisions
+      // Objects update & forgiving arcade collisions / generous magnetic pickups
       const nextObjects = [];
       for (const o of objects) {
         o.y += curSpeed * (o.speedFactor || 1.0) * dt;
-        const distX = Math.abs(LANES[o.lane] - carX);
+        const ox = o.drawX !== undefined ? o.drawX : LANES[o.lane];
+        const distX = Math.abs(ox - carX);
         const distY = Math.abs(o.y - PLAYER_Y);
 
         if (o.type === 'gold') {
-          if (distX < 52 + E.magnet * 12 && distY < 62 + E.magnet * 10) {
+          const magRange = 115 + E.magnet * 24;
+          if (distX < magRange && distY < magRange) {
+            const curX = o.drawX !== undefined ? o.drawX : LANES[o.lane];
+            o.drawX = curX + (carX - curX) * Math.min(1, dt * (7 + E.magnet * 2.5));
+          }
+          const gx = o.drawX !== undefined ? o.drawX : LANES[o.lane];
+          if (Math.abs(gx - carX) < 64 + E.magnet * 16 && distY < 74 + E.magnet * 12) {
+            const dmLive = getDameStatus(bmw.totalPassengers + runPassengers);
+            const dameMul = 1 + dmLive.tier.bonusPct / 100;
             const gain = bmw.style >= 4 && Math.random() < 0.25 ? 2 : 1;
-            const pts = Math.round((150 + bmw.style * 30) * gain * E.scoreMul);
+            const pts = Math.round((150 + bmw.style * 30) * gain * E.scoreMul * dameMul);
             runGold += gain;
             score += pts;
-            nitro = Math.min(100, nitro + 12);
-            wanted = Math.min(100, wanted + 5);
+            nitro = Math.min(100, nitro + 14);
+            wanted = Math.min(100, wanted + 3);
             bmwSound('gold');
-            addSparks(LANES[o.lane], o.y, '#fde047', 12, 160);
-            addPopup(LANES[o.lane], o.y - 18, '+' + gain + ' GULL (+' + pts + ')', '#fde047', 17);
+            addSparks(gx, o.y, '#fde047', 12, 160);
+            addPopup(gx, o.y - 18, '+' + gain + ' GULL (+' + pts + ')', '#fde047', 17);
             continue;
           }
         } else if (o.type === 'lady') {
-          if (distX < 56 && distY < 68) {
+          const prevDm = getDameStatus(bmw.totalPassengers + runPassengers);
+          const magX = 74 + prevDm.tier.magnetPx;
+          const magY = 84 + Math.round(prevDm.tier.magnetPx * 0.6);
+          if (distX < magX && distY < magY) {
             runPassengers += 1;
+            const nextDm = getDameStatus(bmw.totalPassengers + runPassengers);
+            const dameMul = 1 + nextDm.tier.bonusPct / 100;
             combo = Math.min(E.comboMax, combo + 1);
-            comboTimer = 8.0;
-            const pts = (250 + bmw.style * 50) * combo;
+            comboTimer = 9.0;
+            const pts = Math.round((250 + bmw.style * 50) * combo * dameMul);
             score += pts;
-            nitro = Math.min(100, nitro + 16);
+            nitro = Math.min(100, nitro + 18);
             bmwSound('lady');
             addSparks(LANES[o.lane], o.y, '#f472b6', 14, 170);
             addPopup(LANES[o.lane], o.y - 24, '💃 DAME ×' + combo + '! (+' + pts + ')', '#f9a8d4', 18);
+            if (nextDm.level > prevDm.level) {
+              addSparks(carX, PLAYER_Y - 24, nextDm.tier.color, 26, 230);
+              addPopup(LW / 2, PLAYER_Y - 96, nextDm.tier.icon + ' NY STATUS: ' + nextDm.tier.name.toUpperCase() + '!', nextDm.tier.color, 20);
+            }
             continue;
           }
         } else {
-          // Traffic / barrier / patrol police collision
-          const hitY = o.type === 'barrier' ? 56 : 86;
-          if (distX < 48 && distY < hitY) {
-            if (o.type === 'police') wanted = Math.min(100, wanted + 35);
+          // Forgiving ~22% shrunk arcade hitbox for traffic / barrier / patrol police
+          const hitY = o.type === 'barrier' ? 42 : 66;
+          if (distX < 36 && distY < hitY) {
+            if (o.type === 'police') wanted = Math.min(100, wanted + 22);
             takeHit(o.type === 'police' ? '🚓 Kolliderte med politibil!' : o.type === 'barrier' ? '🚧 Kjørte inn i veiarbeid!' : '💥 Krasj i Oslo-trafikken!');
             if (!running) return;
             continue;
@@ -3550,16 +4219,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
           // Near-miss detection when swerving closely past traffic!
           if (!o.nearChecked && o.y > PLAYER_Y + 42) {
             o.nearChecked = true;
-            if (distX >= 48 && distX < 135) {
+            if (distX >= 36 && distX < 135) {
               runNearMiss += 1;
               score += 75;
-              nitro = Math.min(100, nitro + 12);
+              nitro = Math.min(100, nitro + 14);
               bmwSound('whoosh');
               addPopup(carX, PLAYER_Y - 56, '⚡ NÆRPASSERING +75!', '#67e8f9', 15);
             } else {
               score += 10;
             }
-            if (chaseActive) policeY = Math.min(LH + 80, policeY + 16);
+            if (chaseActive) policeY = Math.min(LH + 90, policeY + 20);
           }
         }
 
@@ -3616,6 +4285,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       popups = [];
       sparks = [];
       speedLines = [];
+      tireTrails = [];
       score = 0;
       runGold = 0;
       runPassengers = 0;
@@ -3624,10 +4294,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       combo = 1;
       comboTimer = 0;
       distance = 0;
-      speed = 310 + bmw.motor * 20;
-      spawnTimer = 0;
-      ladyTimer = 1.4;
-      maxLives = bmw.armor;
+      lastDistrictIdx = 0;
+      districtBannerTimer = 1.8;
+      speed = 215 + (bmw.motor - 1) * 14;
+      spawnTimer = 0.4;
+      ladyTimer = 1.2;
+      maxLives = 2 + bmw.armor; // 3 starting lives by default, up to 6 with Støtfanger!
       if (express) express.t = 0;
       lives = maxLives;
       invuln = 0;
@@ -3767,13 +4439,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         move(dx > 0 ? 1 : -1);
       } else if (dy < -28 && Math.abs(dy) > Math.abs(dx)) {
         triggerTurbo();
-      } else if (Math.abs(dx) < 16 && Math.abs(dy) < 16 && (performance.now() - tsTime) < 350) {
+      } else if (Math.abs(dx) < 22 && Math.abs(dy) < 22 && (performance.now() - tsTime) < 400) {
         const rect = canvas.getBoundingClientRect();
         const relX = (e.changedTouches[0].clientX - rect.left) / Math.max(1, rect.width);
-        if (relX < 0.45) move(-1);
-        else if (relX > 0.55) move(1);
+        move(relX < 0.5 ? -1 : 1);
       }
     }, { passive: true });
+
+    canvas.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'touch' || !running || paused) return;
+      const rect = canvas.getBoundingClientRect();
+      const relX = (e.clientX - rect.left) / Math.max(1, rect.width);
+      move(relX < 0.5 ? -1 : 1);
+    });
 
     window.__bmwDebug = () => ({
       isOpen, running, paused, lane, score: Math.floor(score), runGold, runPassengers, runEscapes, runNearMiss,
@@ -3792,12 +4470,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   })();
 
 
-  // ===================== MUJAFAS IMPERIUM (Garasje · HQ · Klubbhus · Gjeng · Vennegjeng · BMW-ekspress) =====================
+  // ===================== DOGGIS IMPERIUM (Garasje · HQ · Klubbhus · Gjeng · Vennegjeng · BMW-ekspress) =====================
   const GARAGE_UPG = [
     { key: 'motor', icon: '🏎️', name: 'Motor', max: 5, desc: 'Høyere toppfart og akselerasjon. +1 daglig BMW-ekspresstur på nivå 3 og 5.' },
     { key: 'turbo', icon: '🔥', name: 'Turbo / Nitro', max: 5, desc: 'Lengre Turbo-boost og raskere opplading av Nitro.' },
     { key: 'tires', icon: '🛞', name: 'Dekk & Understell', max: 5, desc: 'Kjappere filbytte og skarpere styring.' },
-    { key: 'armor', icon: '🛡️', name: 'Støtfanger & Pansring', max: 4, desc: 'Ekstra liv – tål flere smeller i trafikken (opptil 4).' },
+    { key: 'armor', icon: '🛡️', name: 'Støtfanger & Pansring', max: 4, desc: 'Ekstra liv – start med 3 liv, opptil 6 liv i trafikken.' },
     { key: 'jammer', icon: '📡', name: 'Politiradar-jammer', max: 5, desc: 'Politiet blir mistenksomme saktere, lettere å slippe unna.' },
     { key: 'magnet', icon: '🧲', name: 'Gullmagnet', max: 5, desc: 'Større rekkevidde når du plukker gullbarrer.' },
     { key: 'style', icon: '✨', name: 'Styling & Felger', max: 5, desc: 'Ny lakk og underglow + poengmultiplikator.' },
@@ -3817,7 +4495,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     { name: 'Bakrom-lounge', cost: 15000, req: 15000, inc: 600, slots: 2 },
     { name: 'Oslo VIP-Klubb', cost: 40000, req: 45000, inc: 1400, slots: 3 },
     { name: 'Aker Brygge Takterrasse', cost: 100000, req: 110000, inc: 3000, slots: 4 },
-    { name: 'Mujafas Medlemsklubb', cost: 250000, req: 260000, inc: 5000, slots: 6 }
+    { name: 'Doggis Medlemsklubb', cost: 250000, req: 260000, inc: 5000, slots: 6 }
   ];
   const CREW_ROLES = [
     { id: 'utkikk', icon: '👀', name: 'Utkikk', cost: 4000, club: 1, desc: '−15 % tollrisiko og 15 % saktere politijakt i BMW.' },
@@ -3844,7 +4522,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     const slots = clubSlotsFor(out.clubhouse);
     let n = 0; for (const r of CREW_ROLES) { if (out.crew[r.id]) { n++; if (n > slots) delete out.crew[r.id]; } }
     out.gang = (s && s.gang && typeof s.gang === 'object' && s.gang.id) ? { id: String(s.gang.id).slice(0, 24), name: String(s.gang.name || 'Gjengen').slice(0, 30), tag: String(s.gang.tag || 'OSLO').slice(0, 6), members: Array.isArray(s.gang.members) ? s.gang.members.slice(0, 30) : [] } : null;
-    out.playerName = String((s && s.playerName) || 'Mujafa').slice(0, 20);
+    const rawPn = String((s && s.playerName) || '').trim(); out.playerName = (!rawPn || rawPn === 'Mujafa') ? 'Doggis' : rawPn.slice(0, 20);
     out.fastTripsDay = Math.floor(Number(s && s.fastTripsDay) || out.day || 1);
     out.fastTripsUsed = Math.max(0, Math.floor(Number(s && s.fastTripsUsed) || 0));
   }
@@ -3901,7 +4579,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     if (city === state.city || !CITIES.includes(city)) return;
     if (fastTripsLeft() <= 0) { feedback('🚘 Ingen BMW-turer igjen i dag. Oppgrader Motor, HQ eller lei Fluktsjåfør.', 'bad'); return; }
     const from = state.city;
-    const dur = 26 - (gLvl('motor') - 1) * 2;
+    const dur = Math.max(14, 20 - (gLvl('motor') - 1) * 1.5);
     bmwGame.startExpress(from, city, dur, function (ok) {
       resetTripsIfNewDay();
       state.fastTripsUsed += 1;
@@ -3943,6 +4621,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     state.garage[key] = next;
     addLog(state, '🔧 ' + u.name + ' oppgradert til nivå ' + next + '.', 'good');
     empMsg('empGarageMsg', '🔧 ' + u.name + ' er nå nivå ' + next + '! Lagret.');
+    triggerShowroomFlash(key);
+    save(); render();
+  }
+  function cycleCarPaint() {
+    if (!state || !state.bmw) return;
+    const idx = BMW_PAINTS.findIndex(p => p.id === state.bmw.paint);
+    const next = BMW_PAINTS[(idx + 1) % BMW_PAINTS.length];
+    state.bmw.paint = next.id;
+    empMsg('empGarageMsg', '🎨 Ny lakkfarge: ' + next.name + '! Lagret.');
+    triggerShowroomFlash('paint');
     save(); render();
   }
   function buyTier(kind) {
@@ -4009,9 +4697,526 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     try { const p = new URLSearchParams(location.search).get('gjeng'); if (p) { const g = decodeGang(p); if (g && (!state.gang || state.gang.id !== g.id)) { state.gang = g; addLog(state, '🤝 Du ble med i vennegjengen [' + g.tag + '] ' + g.name + ' via invitasjon.', 'good'); save(); } } } catch (e) {}
   }
 
+  // ---- Visuell Doggis BMW Showroom i Garasjen ----
+  let showroomRaf = 0, showroomFlash = 0, showroomFlashKey = '';
+  function triggerShowroomFlash(key) {
+    showroomFlash = 1.0;
+    showroomFlashKey = key || '';
+    drawGarageShowroom(performance.now());
+  }
+
+  function renderShowroomMeta() {
+    if (!state || !state.bmw) return;
+    const p = getCarPaint();
+    const dot = el('bmwPaintDot');
+    if (dot) dot.style.background = p.swatch;
+    setText('bmwPaintLabel', 'Lakk: ' + p.name);
+
+    const chipsEl = el('bmwShowroomChips');
+    if (chipsEl) {
+      const m = gLvl('motor'), tu = gLvl('turbo'), ti = gLvl('tires'), ar = gLvl('armor');
+      const ja = gLvl('jammer'), ma = gLvl('magnet'), st = gLvl('style'), tr = gLvl('trunk');
+      const mods = [
+        { on: m >= 2,  txt: '🏎️ ' + (m >= 5 ? 'V8 Bi-Turbo' : m >= 3 ? 'Karbonpanser' : m >= 2 ? 'Panser-scoop' : 'Standard motor') },
+        { on: tu >= 2, txt: '🔥 ' + (tu >= 4 ? 'Quad Turbo' : tu >= 3 ? 'Nitro-tank' : tu >= 2 ? 'Dobbel eksos' : 'Standard eksos') },
+        { on: ti >= 2, txt: '🛞 ' + (ti >= 4 ? 'Gullfelger' : ti >= 3 ? 'Sportfelger' : ti >= 2 ? 'Senket + bremser' : 'Standard felger') },
+        { on: ar >= 2, txt: '🛡️ ' + (ar >= 4 ? 'Pansret Widebody' : ar >= 3 ? 'Widebody + GT-vinge' : ar >= 2 ? 'Frontleppe' : 'Standard karosseri') },
+        { on: ja >= 2, txt: '📡 ' + (ja >= 3 ? 'Radar-puls' : ja >= 2 ? 'Haifinne-antenne' : 'Ingen radar') },
+        { on: ma >= 2, txt: '🧲 ' + (ma >= 3 ? 'Gullmagnet-aura' : ma >= 2 ? 'Magnetfelt' : 'Ingen magnet') },
+        { on: st >= 2, txt: '✨ ' + (st >= 4 ? 'VIP Neon + Glans' : st >= 3 ? 'Neon Underglow' : st >= 2 ? 'Sotede ruter' : 'Standard styling') },
+        { on: tr >= 2, txt: '🧳 ' + (tr >= 2 ? 'Skjult +' + ((tr - 1) * 10) + ' plass' : 'Standard bagasjerom') }
+      ];
+      chipsEl.innerHTML = mods.map(x => '<span class="bmw-mod-chip' + (x.on ? ' active' : '') + '">' + x.txt + '</span>').join('');
+    }
+    const gDame = el('bmwGarageDame');
+    if (gDame) gDame.innerHTML = renderDameBoxHtml(state.bmw.totalPassengers || 0);
+  }
+
+  function drawGarageShowroom(ts) {
+    const cvs = el('bmwShowroomCanvas');
+    const stageEl = el('bmwShowroomStage');
+    if (!cvs || !stageEl || !state) return;
+    const rect = stageEl.getBoundingClientRect();
+    const cssW = Math.max(280, Math.floor(rect.width || 360));
+    const cssH = Math.max(168, Math.floor(rect.height || 210));
+    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    const targetW = Math.floor(cssW * dpr), targetH = Math.floor(cssH * dpr);
+    if (cvs.width !== targetW || cvs.height !== targetH) {
+      cvs.width = targetW;
+      cvs.height = targetH;
+    }
+    const c = cvs.getContext('2d');
+    if (!c) return;
+    const now = typeof ts === 'number' ? ts : performance.now();
+    const W = 360, H = 210;
+    c.save();
+    c.setTransform(cvs.width / W, 0, 0, cvs.height / H, 0, 0);
+
+    const paint = getCarPaint();
+    const motor = gLvl('motor'), turbo = gLvl('turbo'), tires = gLvl('tires'), armor = gLvl('armor');
+    const jammer = gLvl('jammer'), magnet = gLvl('magnet'), style = gLvl('style'), trunk = gLvl('trunk');
+    const dameSt = getDameStatus(state.bmw ? state.bmw.totalPassengers : 0);
+
+    const bg = c.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#070b14');
+    bg.addColorStop(0.56, '#0f172a');
+    bg.addColorStop(0.62, '#131d31');
+    bg.addColorStop(1, '#070a11');
+    c.fillStyle = bg;
+    c.fillRect(0, 0, W, H);
+
+    c.strokeStyle = 'rgba(148,163,184,0.07)';
+    c.lineWidth = 1;
+    for (let wx = 24; wx < W; wx += 48) {
+      c.beginPath(); c.moveTo(wx, 0); c.lineTo(wx, 128); c.stroke();
+    }
+
+    const spotPulse = 0.85 + Math.sin(now * 0.0025) * 0.15;
+    for (const sx of [115, 245]) {
+      const sg = c.createRadialGradient(sx, 8, 4, sx, 118, 130);
+      sg.addColorStop(0, 'rgba(224,242,254,' + (0.24 * spotPulse).toFixed(3) + ')');
+      sg.addColorStop(0.55, 'rgba(56,189,248,' + (0.06 * spotPulse).toFixed(3) + ')');
+      sg.addColorStop(1, 'rgba(56,189,248,0)');
+      c.fillStyle = sg;
+      c.beginPath();
+      c.moveTo(sx - 24, 0); c.lineTo(sx + 24, 0);
+      c.lineTo(sx + 105, 165); c.lineTo(sx - 105, 165);
+      c.closePath();
+      c.fill();
+    }
+
+    const floorY = 128;
+    const fg = c.createLinearGradient(0, floorY, 0, H);
+    fg.addColorStop(0, '#111a2b');
+    fg.addColorStop(1, '#060910');
+    c.fillStyle = fg;
+    c.fillRect(0, floorY, W, H - floorY);
+
+    c.strokeStyle = 'rgba(148,163,184,0.1)';
+    c.lineWidth = 1;
+    for (let i = 0; i <= 5; i++) {
+      const fy = floorY + Math.pow(i / 5, 1.35) * (H - floorY);
+      c.beginPath(); c.moveTo(0, fy); c.lineTo(W, fy); c.stroke();
+    }
+    for (let gx = -120; gx <= W + 120; gx += 45) {
+      c.beginPath();
+      c.moveTo(W / 2 + (gx - W / 2) * 0.42, floorY);
+      c.lineTo(gx, H);
+      c.stroke();
+    }
+
+    c.save();
+    c.strokeStyle = 'rgba(244,201,93,0.28)';
+    c.lineWidth = 2;
+    c.beginPath();
+    c.ellipse(180, 164, 138, 22, 0, 0, Math.PI * 2);
+    c.stroke();
+    c.restore();
+
+    const dropY = tires >= 4 ? 4 : tires >= 2 ? 2.5 : 0;
+    const carY = 104 + dropY;
+
+    if (dameSt.level >= 3) {
+      const ap = 0.22 + Math.sin(now * 0.004) * 0.1;
+      const ag = c.createRadialGradient(180, carY + 26, 20, 180, carY + 26, 135);
+      ag.addColorStop(0, dameSt.tier.color);
+      ag.addColorStop(1, 'rgba(0,0,0,0)');
+      c.save();
+      c.globalAlpha = ap;
+      c.fillStyle = ag;
+      c.beginPath();
+      c.ellipse(180, carY + 26, 135, 58, 0, 0, Math.PI * 2);
+      c.fill();
+      c.restore();
+    }
+
+    const glowColor = style >= 5 ? '#f472b6' : style >= 4 ? '#fde047' : style >= 3 ? '#38bdf8' : paint.trim;
+    if (style >= 2) {
+      c.save();
+      const ugAlpha = 0.22 + (style - 1) * 0.12 + Math.sin(now * 0.005) * 0.06;
+      const ug = c.createRadialGradient(182, 164, 12, 182, 164, 118);
+      ug.addColorStop(0, glowColor);
+      ug.addColorStop(1, 'rgba(0,0,0,0)');
+      c.globalAlpha = clamp(ugAlpha, 0.18, 0.72);
+      c.fillStyle = ug;
+      c.beginPath();
+      c.ellipse(182, 164, 116, 16, 0, 0, Math.PI * 2);
+      c.fill();
+      c.restore();
+    }
+
+    c.fillStyle = 'rgba(0,0,0,0.72)';
+    c.beginPath();
+    c.ellipse(182, 162, 116, 13, 0, 0, Math.PI * 2);
+    c.fill();
+
+    if (jammer >= 2) {
+      c.fillStyle = '#0f172a';
+      c.beginPath();
+      c.moveTo(132, carY - 12); c.lineTo(144, carY - 21); c.lineTo(149, carY - 11);
+      c.closePath();
+      c.fill();
+      c.fillStyle = '#38bdf8';
+      c.beginPath(); c.arc(144, carY - 20, 2.2, 0, Math.PI * 2); c.fill();
+      if (jammer >= 3) {
+        const rings = jammer >= 4 ? 2 : 1;
+        for (let r = 0; r < rings; r++) {
+          const p = ((now * 0.0014) + r * 0.5) % 1;
+          c.strokeStyle = 'rgba(56,189,248,' + ((1 - p) * 0.65).toFixed(2) + ')';
+          c.lineWidth = 1.8;
+          c.beginPath();
+          c.arc(144, carY - 20, 8 + p * (22 + jammer * 5), Math.PI * 1.12, Math.PI * 1.88);
+          c.stroke();
+        }
+      }
+    }
+
+    if (armor >= 2) {
+      c.fillStyle = '#0f172a';
+      if (armor === 2) {
+        c.beginPath();
+        c.moveTo(76, carY + 7); c.lineTo(66, carY + 2); c.lineTo(82, carY + 5);
+        c.closePath(); c.fill();
+      } else {
+        const wingY = armor >= 4 ? carY - 13 : carY - 7;
+        c.fillRect(74, wingY + 3, 4, carY + 8 - wingY);
+        c.fillRect(83, wingY + 3, 4, carY + 8 - wingY);
+        c.fillStyle = '#111827';
+        c.beginPath();
+        c.roundRect(57, wingY, 34, 5.5, 2.5);
+        c.fill();
+        c.fillStyle = armor >= 4 ? '#fde047' : paint.trim;
+        c.fillRect(59, wingY + 2, 30, 1.8);
+        if (armor >= 4) {
+          c.fillStyle = '#1e293b';
+          c.beginPath(); c.roundRect(61, wingY - 6, 28, 4, 2); c.fill();
+        }
+      }
+    }
+
+    const exCount = turbo >= 4 ? 2 : 1;
+    c.fillStyle = '#cbd5e1';
+    c.fillRect(60, carY + 39, 10, 4.5);
+    if (turbo >= 2) c.fillRect(60, carY + 44.5, 10, 4);
+    if (turbo >= 2) {
+      const flLen = 14 + turbo * 7 + Math.sin(now * 0.025) * 6;
+      for (let ei = 0; ei < exCount; ei++) {
+        const fy = carY + 41 + ei * 5;
+        const fg2 = c.createLinearGradient(60, fy, 60 - flLen, fy);
+        fg2.addColorStop(0, '#ffffff');
+        fg2.addColorStop(0.35, turbo >= 4 ? '#fde047' : '#38bdf8');
+        fg2.addColorStop(0.75, '#f97316');
+        fg2.addColorStop(1, 'rgba(249,115,22,0)');
+        c.fillStyle = fg2;
+        c.beginPath();
+        c.moveTo(60, fy - 3.5);
+        c.lineTo(60, fy + 3.5);
+        c.lineTo(60 - flLen, fy);
+        c.closePath();
+        c.fill();
+      }
+    }
+
+    const bodyGrad = c.createLinearGradient(0, carY - 16, 0, carY + 52);
+    bodyGrad.addColorStop(0, paint.hi);
+    bodyGrad.addColorStop(0.35, paint.body);
+    bodyGrad.addColorStop(0.78, paint.dark);
+    bodyGrad.addColorStop(1, '#070b14');
+
+    c.fillStyle = bodyGrad;
+    c.beginPath();
+    c.moveTo(72, carY + 46);
+    c.lineTo(67, carY + 28);
+    c.lineTo(74, carY + 9);
+    c.lineTo(108, carY + 6);
+    c.lineTo(138, carY - 14);
+    c.lineTo(198, carY - 14);
+    c.lineTo(230, carY + 6);
+    c.lineTo(283, carY + 12);
+    c.lineTo(295, carY + 25);
+    c.lineTo(293, carY + 44);
+    c.lineTo(272, carY + 47);
+    c.lineTo(86, carY + 47);
+    c.closePath();
+    c.fill();
+
+    c.strokeStyle = 'rgba(255,255,255,0.34)';
+    c.lineWidth = 1.4;
+    c.stroke();
+
+    if (armor >= 2) {
+      c.fillStyle = armor >= 4 ? '#334155' : '#0f172a';
+      c.beginPath();
+      c.roundRect(126, carY + 44, 114, 5.5, 2.5);
+      c.fill();
+      c.fillStyle = armor >= 4 ? '#cbd5e1' : '#1e293b';
+      c.beginPath();
+      c.roundRect(280, carY + 43, 21, 4.5, 2);
+      c.fill();
+      if (armor >= 3) {
+        c.strokeStyle = armor >= 4 ? 'rgba(253,224,71,0.55)' : 'rgba(148,163,184,0.45)';
+        c.lineWidth = 2.4;
+        c.beginPath(); c.arc(112, carY + 46, 25, Math.PI * 1.06, Math.PI * 1.94); c.stroke();
+        c.beginPath(); c.arc(252, carY + 46, 25, Math.PI * 1.06, Math.PI * 1.94); c.stroke();
+      }
+    }
+
+    if (motor >= 2) {
+      c.fillStyle = motor >= 3 ? '#111827' : paint.dark;
+      c.beginPath();
+      c.moveTo(234, carY + 7);
+      c.lineTo(276, carY + 11);
+      c.lineTo(272, carY + 6);
+      c.lineTo(240, carY + 2);
+      c.closePath();
+      c.fill();
+      if (motor >= 3) {
+        c.strokeStyle = 'rgba(148,163,184,0.35)';
+        c.lineWidth = 1;
+        for (let hx = 242; hx <= 270; hx += 6) {
+          c.beginPath(); c.moveTo(hx, carY + 3); c.lineTo(hx - 3, carY + 9); c.stroke();
+        }
+      }
+      if (motor >= 4) {
+        const mp = 0.65 + Math.sin(now * 0.009) * 0.35;
+        c.fillStyle = motor >= 5 ? ('rgba(251,191,36,' + mp.toFixed(2) + ')') : ('rgba(56,189,248,' + mp.toFixed(2) + ')');
+        c.shadowColor = motor >= 5 ? '#fbbf24' : '#38bdf8';
+        c.shadowBlur = 10;
+        c.fillRect(245, carY + 4.5, 18, 3.2);
+        c.shadowBlur = 0;
+      }
+    }
+
+    const tintAlpha = style >= 5 ? 0.94 : style >= 3 ? 0.84 : style >= 2 ? 0.76 : 0.62;
+    const winGrad = c.createLinearGradient(0, carY - 11, 0, carY + 8);
+    winGrad.addColorStop(0, 'rgba(9,16,30,' + tintAlpha + ')');
+    winGrad.addColorStop(1, 'rgba(30,58,95,' + (tintAlpha * 0.88).toFixed(2) + ')');
+    c.fillStyle = winGrad;
+    c.beginPath();
+    c.moveTo(116, carY + 6);
+    c.lineTo(141, carY - 10);
+    c.lineTo(195, carY - 10);
+    c.lineTo(222, carY + 6);
+    c.closePath();
+    c.fill();
+    c.strokeStyle = style >= 4 ? '#fde047' : style >= 3 ? '#cbd5e1' : 'rgba(255,255,255,0.28)';
+    c.lineWidth = style >= 3 ? 1.6 : 1;
+    c.stroke();
+    c.fillStyle = '#090d16';
+    c.fillRect(172, carY - 10, 4, 16);
+    c.strokeStyle = 'rgba(255,255,255,0.32)';
+    c.lineWidth = 2.2;
+    c.beginPath(); c.moveTo(186, carY - 9); c.lineTo(198, carY + 5); c.stroke();
+
+    if (turbo >= 3) {
+      c.fillStyle = '#38bdf8';
+      c.shadowColor = '#38bdf8';
+      c.shadowBlur = 7;
+      c.beginPath(); c.roundRect(131, carY - 3, 12, 5.5, 2.5); c.fill();
+      c.shadowBlur = 0;
+    }
+
+    if (trunk >= 2) {
+      c.fillStyle = '#0b111d';
+      c.fillRect(68, carY + 41, 14, 5);
+      if (trunk >= 3) {
+        const tp = 0.5 + Math.sin(now * 0.005) * 0.35;
+        c.strokeStyle = 'rgba(250,204,21,' + tp.toFixed(2) + ')';
+        c.lineWidth = 1.6;
+        c.strokeRect(75, carY + 13, 24, 14);
+        c.fillStyle = 'rgba(250,204,21,' + (tp * 0.25).toFixed(2) + ')';
+        c.fillRect(75, carY + 13, 24, 14);
+        c.fillStyle = '#fde047';
+        c.font = '800 8px system-ui, sans-serif';
+        c.textAlign = 'center';
+        c.fillText('+' + ((trunk - 1) * 10), 87, carY + 23);
+      }
+    }
+
+    c.strokeStyle = 'rgba(255,255,255,0.22)';
+    c.lineWidth = 1.2;
+    c.beginPath(); c.moveTo(92, carY + 21); c.lineTo(272, carY + 23); c.stroke();
+    if (style >= 3) {
+      const mColors = style >= 4 ? ['#fde047', '#f472b6', '#38bdf8'] : ['#38bdf8', '#2563eb', '#ef4444'];
+      for (let mi = 0; mi < 3; mi++) {
+        c.fillStyle = mColors[mi];
+        c.beginPath();
+        c.moveTo(212 + mi * 5, carY + 17);
+        c.lineTo(215 + mi * 5, carY + 17);
+        c.lineTo(210 + mi * 5, carY + 34);
+        c.lineTo(207 + mi * 5, carY + 34);
+        c.closePath();
+        c.fill();
+      }
+    }
+
+    c.fillStyle = paint.hi;
+    c.beginPath(); c.roundRect(210, carY + 4, 11, 5.5, 2.5); c.fill();
+
+    const hlBeam = c.createLinearGradient(294, carY + 24, 355, carY + 36);
+    hlBeam.addColorStop(0, style >= 4 ? 'rgba(254,249,195,0.52)' : 'rgba(224,242,254,0.44)');
+    hlBeam.addColorStop(1, 'rgba(186,230,253,0)');
+    c.fillStyle = hlBeam;
+    c.beginPath();
+    c.moveTo(293, carY + 19); c.lineTo(356, carY + 10);
+    c.lineTo(356, carY + 52); c.lineTo(293, carY + 28);
+    c.closePath();
+    c.fill();
+
+    c.fillStyle = '#f0f9ff';
+    c.shadowColor = '#bae6fd';
+    c.shadowBlur = 12;
+    c.beginPath(); c.roundRect(281, carY + 18, 13, 6, 3); c.fill();
+    c.shadowBlur = 0;
+
+    c.fillStyle = '#ef4444';
+    c.shadowColor = '#ef4444';
+    c.shadowBlur = 10;
+    c.beginPath(); c.roundRect(69, carY + 15, 11, 6, 2.5); c.fill();
+    c.shadowBlur = 0;
+
+    const wheelR = tires >= 4 ? 21.5 : tires >= 3 ? 20.5 : 19.5;
+    const rimR = tires >= 4 ? 14.5 : tires >= 3 ? 13 : 11.5;
+    const rimColor = tires >= 5 ? '#fde047' : tires >= 4 ? '#f59e0b' : tires >= 3 ? '#e2e8f0' : tires >= 2 ? '#94a3b8' : '#64748b';
+    const calColor = tires >= 5 ? '#fde047' : tires >= 4 ? '#fbbf24' : '#ef4444';
+
+    for (const wx of [112, 252]) {
+      const wy = 148;
+      c.fillStyle = '#070a10';
+      c.beginPath(); c.arc(wx, wy, wheelR, 0, Math.PI * 2); c.fill();
+      c.strokeStyle = tires >= 5 ? 'rgba(253,224,71,0.5)' : 'rgba(148,163,184,0.22)';
+      c.lineWidth = 1.6;
+      c.stroke();
+
+      if (tires >= 2) {
+        c.fillStyle = calColor;
+        c.shadowColor = calColor;
+        c.shadowBlur = tires >= 4 ? 8 : 4;
+        c.beginPath();
+        c.arc(wx, wy, rimR - 2, -0.5, 0.75);
+        c.lineTo(wx, wy);
+        c.closePath();
+        c.fill();
+        c.shadowBlur = 0;
+      }
+
+      c.strokeStyle = rimColor;
+      c.lineWidth = tires >= 4 ? 2.8 : 2;
+      c.beginPath(); c.arc(wx, wy, rimR, 0, Math.PI * 2); c.stroke();
+
+      const spokes = tires >= 4 ? 7 : 5;
+      const rot = now * 0.0005;
+      c.strokeStyle = rimColor;
+      c.lineWidth = 1.7;
+      for (let s = 0; s < spokes; s++) {
+        const a = rot + (s * Math.PI * 2) / spokes;
+        c.beginPath();
+        c.moveTo(wx + Math.cos(a) * 3, wy + Math.sin(a) * 3);
+        c.lineTo(wx + Math.cos(a) * rimR, wy + Math.sin(a) * rimR);
+        c.stroke();
+      }
+      c.fillStyle = '#f8fafc';
+      c.beginPath(); c.arc(wx, wy, 3.2, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#2563eb';
+      c.beginPath(); c.arc(wx, wy, 2, 0, Math.PI); c.fill();
+    }
+
+    if (magnet >= 2) {
+      const mAlpha = 0.25 + magnet * 0.08 + Math.sin(now * 0.006) * 0.1;
+      c.strokeStyle = 'rgba(251,191,36,' + mAlpha.toFixed(2) + ')';
+      c.lineWidth = 1.6;
+      c.setLineDash([5, 5]);
+      c.beginPath();
+      c.ellipse(184, carY + 24, 126, 44, 0, 0, Math.PI * 2);
+      c.stroke();
+      c.setLineDash([]);
+      if (magnet >= 3) {
+        const glints = magnet >= 5 ? 5 : 3;
+        for (let gi = 0; gi < glints; gi++) {
+          const ga = now * 0.0018 + (gi * Math.PI * 2) / glints;
+          const gx = 184 + Math.cos(ga) * 124;
+          const gy = carY + 24 + Math.sin(ga) * 40;
+          c.fillStyle = '#fde047';
+          c.shadowColor = '#fbbf24';
+          c.shadowBlur = 8;
+          c.beginPath(); c.arc(gx, gy, 2.8, 0, Math.PI * 2); c.fill();
+          c.shadowBlur = 0;
+        }
+      }
+    }
+
+    if (style >= 5 || dameSt.level >= 4) {
+      const spk = (now * 0.004);
+      const pts = [[155, carY - 12], [248, carY + 11], [105, carY + 12]];
+      for (let i = 0; i < pts.length; i++) {
+        const a = Math.max(0, Math.sin(spk + i * 2.1));
+        if (a > 0.35) {
+          c.fillStyle = 'rgba(255,255,255,' + a.toFixed(2) + ')';
+          const [px, py] = pts[i];
+          c.fillRect(px - 4, py - 0.8, 8, 1.6);
+          c.fillRect(px - 0.8, py - 4, 1.6, 8);
+        }
+      }
+    }
+
+    c.fillStyle = 'rgba(10,15,26,0.72)';
+    c.beginPath(); c.roundRect(10, 10, 128, 22, 11); c.fill();
+    c.strokeStyle = 'rgba(244,201,93,0.4)';
+    c.lineWidth = 1;
+    c.stroke();
+    c.fillStyle = '#fde68a';
+    c.font = '800 10px system-ui, sans-serif';
+    c.textAlign = 'left';
+    c.fillText('🚘 ' + paint.name.toUpperCase(), 19, 24.5);
+
+    c.fillStyle = 'rgba(10,15,26,0.72)';
+    c.beginPath(); c.roundRect(W - 146, 10, 136, 22, 11); c.fill();
+    c.strokeStyle = dameSt.tier.color;
+    c.lineWidth = 1;
+    c.stroke();
+    c.fillStyle = dameSt.tier.color;
+    c.textAlign = 'right';
+    c.fillText(dameSt.tier.icon + ' ' + dameSt.tier.name, W - 18, 24.5);
+
+    if (showroomFlash > 0.01) {
+      c.save();
+      c.globalAlpha = showroomFlash * 0.55;
+      const flg = c.createRadialGradient(182, carY + 24, 10, 182, carY + 24, 160 * (1.2 - showroomFlash * 0.4));
+      flg.addColorStop(0, '#ffffff');
+      flg.addColorStop(0.45, '#fde047');
+      flg.addColorStop(1, 'rgba(253,224,71,0)');
+      c.fillStyle = flg;
+      c.fillRect(0, 0, W, H);
+      c.restore();
+      showroomFlash = Math.max(0, showroomFlash - 0.045);
+    }
+
+    c.restore();
+  }
+
+  function startShowroomLoop() {
+    if (showroomRaf) return;
+    function tick(ts) {
+      const bmwTab = el('tab-bmw');
+      const garPane = el('hub-garasje');
+      if (!bmwTab || !bmwTab.classList.contains('active') || !garPane || !garPane.classList.contains('active')) {
+        showroomRaf = 0;
+        return;
+      }
+      drawGarageShowroom(ts);
+      showroomRaf = requestAnimationFrame(tick);
+    }
+    showroomRaf = requestAnimationFrame(tick);
+  }
+
   function showHub(name) {
     document.querySelectorAll('.hub-tab').forEach(t => t.classList.toggle('active', t.getAttribute('data-hub') === name));
     document.querySelectorAll('.hub-pane').forEach(p => p.classList.toggle('active', p.id === 'hub-' + name));
+    if (name === 'garasje') {
+      renderShowroomMeta();
+      drawGarageShowroom(performance.now());
+      startShowroomLoop();
+    }
   }
   function pips(cur, max) { let h = '<div class="emp-pips">'; for (let i = 1; i <= max; i++) h += '<i class="' + (i <= cur ? 'on' : '') + '"></i>'; return h + '</div>'; }
   function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
@@ -4029,6 +5234,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         '<button type="button" class="small" data-emp="garage" data-key="' + u.key + '"' + (can ? '' : ' disabled') + '>' + (maxed ? 'Maks oppgradert' : locked ? '🔒 Krever ' + fmt(req) + ' nettoverdi' : 'Oppgrader – ' + fmt(c.kr) + ' + ' + c.gold + ' gull') + '</button></div>';
     }
     el('empGarage').innerHTML = '<div class="emp-sum" style="grid-column:1/-1;margin:0"><div>🪙 Gullbarrer<b>' + state.bmw.goldBank + '</b></div><div>💵 Kontanter<b>' + fmt(state.cash) + '</b></div></div>' + h;
+    renderShowroomMeta();
+    if (el('hub-garasje') && el('hub-garasje').classList.contains('active')) { drawGarageShowroom(performance.now()); startShowroomLoop(); }
     const tierCards = (tiers, cur, kind, extra) => tiers.map((t, i) => {
       const lvl = i + 1, owned = cur >= lvl, isNext = cur === i, locked = isNext && worth < t.req;
       const can = isNext && !locked && state.cash >= t.cost;
@@ -4036,7 +5243,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         (isNext ? '<button type="button" class="small" data-emp="' + kind + '"' + (can ? '' : ' disabled') + '>' + (locked ? '🔒 Krever ' + fmt(t.req) + ' nettoverdi' : 'Kjøp – ' + fmt(t.cost)) + '</button>' : '') + '</div>';
     }).join('');
     el('empHq').innerHTML = tierCards(HQ_TIERS, state.hq, 'hq', t => '+' + t.cap + ' lagerplass · ' + fmt(t.inc) + '/dag · −' + (HQ_TIERS.indexOf(t) + 1) * 5 + ' % tollrisiko · ' + (HQ_TIERS.indexOf(t) + 1) + ' % bedre priser' + (t.trips ? ' · +' + t.trips + ' BMW-tur/dag' : ''));
-    el('empClub').innerHTML = tierCards(CLUB_TIERS, state.clubhouse, 'club', t => { const i = CLUB_TIERS.indexOf(t) + 1; return fmt(t.inc) + '/dag klubbinntekt · ' + t.slots + ' gjengplasser · flere damer og kombo ×' + (5 + i) + ' i BMW · +' + (i * 6) + ' % BMW-belønning · +' + (i * 0.5) + ' rykte/dag'; });
+    el('empClub').innerHTML = tierCards(CLUB_TIERS, state.clubhouse, 'club', t => { const i = CLUB_TIERS.indexOf(t) + 1; return fmt(t.inc) + '/dag klubbinntekt · ' + t.slots + (t.slots === 1 ? ' gjengplass' : ' gjengplasser') + ' · flere damer og kombo ×' + (5 + i) + ' i BMW · +' + (i * 6) + ' % BMW-belønning · +' + (i * 0.5) + ' rykte/dag'; });
     const slots = clubSlotsFor(state.clubhouse), used = crewCount();
     setText('empCrewSlots', used + '/' + slots + ' plasser');
     el('empCrew').innerHTML = CREW_ROLES.map(r => {
@@ -4070,11 +5277,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     const b = t.closest('[data-emp]'); if (!b || b.disabled || !state) return;
     const k = b.getAttribute('data-emp'), key = b.getAttribute('data-key');
     if (k === 'garage') buyGarage(key);
+    else if (k === 'paint') cycleCarPaint();
     else if (k === 'hq') buyTier('hq');
     else if (k === 'club') buyTier('club');
     else if (k === 'hire') hireCrew(key);
     else if (k === 'release') releaseCrew(key);
-    else if (k === 'setname') { state.playerName = (el('empPlayerName').value || 'Mujafa').trim().slice(0, 20) || 'Mujafa'; save(); render(); }
+    else if (k === 'setname') { state.playerName = (el('empPlayerName').value || 'Doggis').trim().slice(0, 20) || 'Doggis'; save(); render(); }
     else if (k === 'creategang') createGang(el('empGangName').value, el('empGangTag').value);
     else if (k === 'joingang') joinGang(el('empJoinCode').value);
     else if (k === 'copylink') copyText(gangLink());
@@ -4084,7 +5292,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     else if (k === 'leavegang') { state.gang = null; save(); render(); }
   });
   { const gb = el('bmwGarageBtn'); if (gb) gb.addEventListener('click', () => setTimeout(() => showHub('garasje'), 0)); }
-  window.__emp = { empireBonus, getEffectiveCapacity, fastTripsLeft, startExpressDrive, buyGarage, buyTier, hireCrew, createGang, joinGang, importCard, cardCode, gangCode, gangLink, showHub, getState: () => state };
+  document.querySelectorAll('.tab[data-tab="bmw"]').forEach(tb => tb.addEventListener('click', () => setTimeout(() => { if (el('hub-garasje') && el('hub-garasje').classList.contains('active')) { renderShowroomMeta(); drawGarageShowroom(performance.now()); startShowroomLoop(); } }, 30)));
+  window.__emp = { empireBonus, getEffectiveCapacity, fastTripsLeft, startExpressDrive, buyGarage, buyTier, hireCrew, createGang, joinGang, importCard, cardCode, gangCode, gangLink, showHub, cycleCarPaint, drawGarageShowroom, getDameStatus, DAME_TIERS, BMW_PAINTS, getState: () => state };
 
   // ===================== START =====================
   function init() {
