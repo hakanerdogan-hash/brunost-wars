@@ -13,6 +13,7 @@
   --shadow:0 8px 24px rgba(0,0,0,.35);
   --radius:14px;
 }
+button{touch-action:manipulation}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;min-height:100%}
 body{padding-bottom:env(safe-area-inset-bottom)}
@@ -44,6 +45,9 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 .heat-badge.hidden{display:none}
 .rep-bar{height:6px;background:#2a3140;border-radius:999px;margin-top:6px;overflow:hidden}
 .rep-bar span{display:block;height:100%;background:linear-gradient(90deg,#6aa8ff,#f2c14e);width:0%}
+.level-card{grid-column:1/-1;border-color:#765a20;background:linear-gradient(120deg,#252316,#171a21);}
+.level-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.level-badge{display:inline-flex;padding:5px 10px;border-radius:999px;background:#594516;color:#ffe7a8;font-weight:900;font-size:.78rem}.level-track{height:9px;background:#30313a;border-radius:99px;overflow:hidden;margin-top:8px}.level-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#d89b1f,#f8db7b);transition:width .3s}
+#escapeOverlay{position:fixed;inset:0;background:rgba(4,7,12,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:12px}#escapeOverlay.show{display:flex}.escape-box{width:min(560px,100%);background:#171c26;border:1px solid #59647a;border-radius:18px;padding:14px;text-align:center}.escape-box h2{margin:3px 0 4px}.escape-stats{display:flex;justify-content:space-between;margin:8px 0;font-weight:800}.escape-road{height:min(54vh,390px);min-height:260px;position:relative;overflow:hidden;border:2px solid #566176;border-radius:12px;background:repeating-linear-gradient(90deg,#252b36 0,#252b36 32.8%,#3b4352 33%,#252b36 33.5%)}.escape-road:before,.escape-road:after{content:'';position:absolute;top:0;bottom:0;width:3px;background:repeating-linear-gradient(to bottom,#e8e8e8 0 20px,transparent 20px 40px);left:33.33%;opacity:.55}.escape-road:after{left:66.66%}.runner{position:absolute;bottom:18px;width:24%;height:42px;left:38%;display:grid;place-items:center;font-size:30px;z-index:3;transition:left .1s}.roadblock{position:absolute;top:-45px;width:24%;height:38px;display:grid;place-items:center;font-size:25px;z-index:2}.escape-controls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.escape-controls button{font-size:1.2rem;min-height:54px}.escape-help{font-size:.78rem;color:var(--muted);margin-top:7px}
 .tabs{display:flex;gap:8px;overflow:auto;padding-bottom:4px;margin-bottom:12px}
 .tab{white-space:nowrap;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
 .tab.active{background:#2b3345;color:var(--text);border-color:#4a5875}
@@ -60,6 +64,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 .city-node{cursor:pointer}
 .city-node .node-bg{fill:#263044;stroke:#55617a;stroke-width:2}
 .city-node .node-label{fill:#e9eef7;font-size:14px;font-weight:700;font-family:inherit}
+.city-node .node-label.compact{font-size:12px}
 .city-node .node-sub{fill:#aab4c6;font-size:10px;font-family:inherit}
 .city-node.current .node-bg{fill:#6a4a10;stroke:#f2c14e;stroke-width:2.5}
 .city-node.current .node-label{fill:#fff6d8}
@@ -125,7 +130,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 .ach .desc{font-size:.8rem;color:var(--muted);margin-top:3px}
 .modal-overlay{position:fixed;inset:0;background:rgba(7,9,13,.72);display:none;align-items:flex-end;justify-content:center;padding:16px;z-index:50}
 .modal-overlay.show{display:flex}
-.modal{width:min(680px,100%);background:#171c26;border:1px solid #3a4458;border-radius:18px;box-shadow:var(--shadow);padding:18px;max-height:calc(100vh - 32px);overflow:auto}
+.modal{width:min(680px,100%);background:#171c26;border:1px solid #3a4458;border-radius:18px;box-shadow:var(--shadow);padding:18px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto}
 .modal h3{margin:0 0 8px;font-size:1.25rem}
 .modal p{margin:0 0 10px;line-height:1.5;color:#dbe2ee}
 .modal .choices{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
@@ -138,6 +143,9 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 }
 @media (max-width:640px){
   .wrap{padding:10px 10px 24px}
+  .city-node .node-label{font-size:20px}
+  .city-node .node-label.compact{font-size:16px}
+  .city-node .node-sub{display:none}
   .brand h1{font-size:1.35rem}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .stat{padding:9px 10px}
@@ -149,6 +157,19 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   .modal-overlay{padding:10px;align-items:flex-end}
   .modal{padding:16px;border-bottom-left-radius:10px;border-bottom-right-radius:10px}
 }
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding:6px 0}
+#toast{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:520px;margin:auto;padding:12px 14px;border-radius:12px;background:#262c3a;border-left:4px solid var(--gold);box-shadow:var(--shadow);z-index:40;pointer-events:none;opacity:0;transform:translateY(12px);transition:.25s}
+#toast.show{opacity:1;transform:none}
+#toast.good{border-color:var(--green)}
+#toast.bad{border-color:var(--red)}
+.good.owned{border-color:var(--gold)}
+button.good.owned{border-color:transparent}
+.map-off .map-wrap{display:none}
+.reels{display:flex;justify-content:center;gap:10px;margin:10px 0;font-size:2.6rem}
+.reels span{background:#12161f;border:1px solid #394255;border-radius:12px;width:72px;text-align:center;padding:8px 0}
+.spinning span{animation:spin .12s linear infinite}
+@keyframes spin{50%{transform:translateY(6px);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.spinning span{animation:none}#toast{transition:none}}
 </style>
 </head>
 <body>
@@ -176,6 +197,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   </div>
 
   <div class="stats">
+    <div class="stat level-card"><div class="level-head"><div><div class="label">Din smuglerkarriere</div><div class="value" id="levelName">Nivå 1 · Gategutt</div></div><span class="level-badge" id="levelBadge">NIVÅ 1</span><div class="sub" id="levelProgressText">0 / 25 000 kr til neste nivå</div></div><div class="level-track"><span id="levelBar"></span></div></div>
     <div class="stat"><div class="label">Dag</div><div class="value" id="statDay">1/30</div><div class="sub" id="statMode">30-dagers modus</div></div>
     <div class="stat"><div class="label">Kontanter</div><div class="value" id="statCash">0 kr</div><div class="sub" id="statNet">Formue: 0 kr</div></div>
     <div class="stat"><div class="label">Gjeld / Bank</div><div class="value" id="statDebt">0 kr</div><div class="sub" id="statBank">Bank: 0 kr</div></div>
@@ -240,7 +262,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
               <circle class="node-bg" r="26"/><text class="node-label" text-anchor="middle" y="-2">Oslo</text><text class="node-sub" text-anchor="middle" y="13">Øst</text>
             </g>
             <g class="city-node" data-city="Kristiansand" transform="translate(235,315)">
-              <circle class="node-bg" r="20"/><text class="node-label" text-anchor="middle" y="-2" style="font-size:12px">Kristiansand</text><text class="node-sub" text-anchor="middle" y="13">Sør</text>
+              <circle class="node-bg" r="20"/><text class="node-label compact" text-anchor="middle" y="-2">Kristiansand</text><text class="node-sub" text-anchor="middle" y="13">Sør</text>
             </g>
           </svg>
         </div>
@@ -277,7 +299,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
           <div class="card"><div class="muted">Kontanter</div><div class="num" id="bankCash">0 kr</div></div>
           <div class="card"><div class="muted">Rente på gjeld</div><div class="num" id="bankInterest">8% / dag</div></div>
         </div>
-        <div class="field"><label for="bankAmount">Beløp</label><input id="bankAmount" type="number" min="0" step="100" value="1000"></div>
+        <div class="field"><label for="bankAmount">Beløp</label><input id="bankAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
         <div class="row">
           <button class="good" id="depositBtn">Sett inn</button>
           <button id="withdrawBtn">Ta ut</button>
@@ -292,7 +314,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
           <div class="card"><div class="muted">Frakk-plass</div><div class="num" id="coatSize">50</div></div>
           <div class="card"><div class="muted">Oppgradering</div><div class="num" id="coatUpgradeCost">8 000 kr</div></div>
         </div>
-        <div class="field"><label for="loanAmount">Låne/betale beløp</label><input id="loanAmount" type="number" min="0" step="100" value="1000"></div>
+        <div class="field"><label for="loanAmount">Låne/betale beløp</label><input id="loanAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
         <div class="row" style="margin-bottom:10px">
           <button class="danger" id="takeLoanBtn">Ta lån</button>
           <button class="good" id="repayLoanBtn">Betal gjeld</button>
@@ -311,7 +333,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       <div class="panel">
         <h2>🎲 Terningduell <span class="hint">Raskt minispill</span></h2>
         <p class="muted" style="margin-top:0;line-height:1.45">Velg innsats. Du og huset kaster en terning. Høyest vinner dobbelt. Lik gir pengene tilbake.</p>
-        <div class="field"><label for="diceBet">Innsats</label><input id="diceBet" type="number" min="100" step="100" value="1000"></div>
+        <div class="field"><label for="diceBet">Innsats</label><input id="diceBet" type="number" inputmode="numeric" min="100" step="100" value="1000"></div>
         <div class="row">
           <button class="primary" id="dicePlayBtn">Kast terning</button>
           <button class="small ghost" data-bet="diceBet" data-amt="500">500</button>
@@ -324,8 +346,8 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       </div>
       <div class="panel">
         <h2>🪙 Myntkast: Høy/Lav <span class="hint">Raskt minispill</span></h2>
-        <p class="muted" style="margin-top:0;line-height:1.45">Huset trekker et tall 1–10. Tipp om neste tall blir høyere eller lavere. 5 er skytsone: huset vinner på likt kall.</p>
-        <div class="field"><label for="coinBet">Innsats</label><input id="coinBet" type="number" min="100" step="100" value="1000"></div>
+        <p class="muted" style="margin-top:0;line-height:1.45">Se husets tall og tipp om neste blir høyere eller lavere. Jo dristigere tips, jo større gevinst.</p>
+        <div class="field"><label for="coinBet">Innsats</label><input id="coinBet" type="number" inputmode="numeric" min="100" step="100" value="1000"></div>
         <div class="row">
           <button class="primary" id="highBtn">📈 Høyere</button>
           <button class="primary" id="lowBtn">📉 Lavere</button>
@@ -336,7 +358,8 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
           <button class="small ghost" data-bet="coinBet" data-amt="5000">5000</button>
         </div>
         <div class="card" style="margin-top:12px">
-          <div id="coinResult" style="font-size:1rem;line-height:1.5">Huset viser et tall når du tipper.</div>
+          <div id="coinCardNow" style="font-weight:900;margin-bottom:6px"></div>
+          <div id="coinResult" style="font-size:1rem;line-height:1.5">Klar når du er.</div>
         </div>
       </div>
     </div>
@@ -373,6 +396,26 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     <div id="modalBody"></div>
     <div class="choices" id="modalChoices"></div>
     <div class="meta" id="modalMeta"></div>
+  </div>
+</div>
+
+<div id="escapeOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Tollflukten">
+  <div class="escape-box">
+    <h2>🚨 Tollflukten!</h2>
+    <div class="muted" style="font-size:.85rem">Tollerne sperrer veien! Hold deg unna sperringene i 10 sekunder.</div>
+    <div class="escape-stats">
+      <span id="escapeTime">10.0 s</span>
+      <span id="escapeLaneLabel">Fil 2 av 3</span>
+    </div>
+    <div class="escape-road" id="escapeRoad">
+      <div class="runner" id="escapeRunner">🚐</div>
+    </div>
+    <div class="escape-controls">
+      <button type="button" class="ghost" data-lane="0">⬅️ Fil 1</button>
+      <button type="button" class="ghost" data-lane="1">⬆️ Fil 2</button>
+      <button type="button" class="ghost" data-lane="2">➡️ Fil 3</button>
+    </div>
+    <div class="escape-help">PC: Pil venstre/høyre eller A/D · Mobil: Trykk fil-knapp eller sveip</div>
   </div>
 </div>
 <script>
@@ -443,7 +486,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       cash: 5000,
       bank: 0,
       debt: 3000,
-      capacity: 50,
+      capacity: 100,
       heat: 0,
       reputation: 0,
       inventory: Object.fromEntries(GOODS.map(g => [g.id, 0])),
@@ -477,6 +520,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     return base;
   }
   function save() {
+    checkAchievements();
     try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch (e) { /* ignore */ }
   }
   function load() {
@@ -509,9 +553,11 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     out.bank = Math.max(0, Number(out.bank) || 0);
     out.debt = Math.max(0, Number(out.debt) || 0);
     out.capacity = clamp(Number(out.capacity) || 50, 20, 200);
-    out.heat = clamp(Number(out.heat) || 0, 0, 100);
+    out.heat = Math.round(clamp(Number(out.heat) || 0, 0, 100));
     out.reputation = clamp(Number(out.reputation) || 0, 0, 100);
-    if (!out.prices || !out.lastPriceCity) {
+    const cc = Math.floor(Number(out.coinCard));
+    out.coinCard = (cc >= 2 && cc <= 9) ? cc : rand(2, 9);
+    if (!out.prices || !out.lastPriceCity || GOODS.some(g => !out.prices[g.id])) {
       out.prices = rollPrices(out.city, out.difficulty);
       out.lastPriceCity = out.city;
     }
@@ -522,7 +568,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     const entry = {t: todayStr(), text, tone: tone || ''};
     target.log.unshift(entry);
     if (target.log.length > 60) target.log.length = 60;
-    if (target === state) renderLog();
+    if (target === state) { renderLog(); feedback(text, tone); }
   }
 
   function getRepTier(rep) {
@@ -535,11 +581,11 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 
   function buyPriceMultiplier() {
     // up to 10% lower buy price at rep 100
-    return 1 - (state.reputation / 100) * 0.10;
+    return 1.05 - (state.reputation / 100) * 0.05;
   }
   function sellPriceMultiplier() {
     // up to 10% higher sell price at rep 100
-    return 1 + (state.reputation / 100) * 0.10;
+    return 0.95 + (state.reputation / 100) * 0.05;
   }
   function missionRewardMultiplier() {
     // up to 50% higher mission reward at rep 100
@@ -710,14 +756,14 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       const stop1 = pick(otherCities);
       const rest = CITIES.filter(c => c !== stop1 && c !== fromCity);
       const stop2 = pick(rest.length ? rest : otherCities.filter(c => c !== stop1));
-      const reward = Math.round(missionBaseReward('smuggle', qty, good.avg));
+      const reward = Math.round(missionBaseReward('smuggle', qty, good.avg) * 2);
       mission = Object.assign(mission, {
         title:`Smuglerrute`,
         goodId: good.id, goodName: good.name, qty, from: fromCity,
         route: [stop1, stop2], routeProgress: 0,
         deadline, reward, heatOnDelivery: 0, // heat per stop instead
         flavor:`${client} vil ha en varm rute: ${fromCity} → ${stop1} → ${stop2}.`,
-        desc:`Lever i riktig rekkefølge. +8 heat per stopp.`
+        desc:`Lever ${qty} stk i HVER by, i riktig rekkefølge. Ekstra heat per stopp.`
       });
     }
     // avoid duplicate identical active/offer mission
@@ -736,6 +782,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   }
 
   function acceptMission(id) {
+    if (modalOpen || state.gameOver) return;
     const m = state.missions.find(x => x.id === id && x.status === 'offer');
     if (!m) return;
     const active = state.missions.filter(x => x.status === 'active').length;
@@ -747,6 +794,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   }
 
   function declineMission(id) {
+    if (modalOpen || state.gameOver) return;
     const idx = state.missions.findIndex(x => x.id === id && x.status === 'offer');
     if (idx >= 0) {
       const m = state.missions[idx];
@@ -769,16 +817,18 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   }
 
   function deliverMission(id) {
+    if (modalOpen || state.gameOver) return;
     const m = state.missions.find(x => x.id === id && x.status === 'active');
     if (!m) return;
     if (!canDeliver(m)) { addLog(state, 'Kan ikke levere dette oppdraget ennå.', 'bad'); render(); return; }
 
     if (m.kind === 'smuggle') {
       // deliver to current stop
-      state.inventory[m.goodId] -= m.qty;
+      state.inventory[m.goodId] = Math.max(0, (state.inventory[m.goodId] || 0) - m.qty);
+      if (state.inventory[m.goodId] === 0) state.avgCost[m.goodId] = 0;
       m.routeProgress += 1;
-      state.heat = clamp(state.heat + 8, 0, 100);
-      addLog(state, `Smuglerrute: stopp ${m.routeProgress}/${m.route.length} levert i ${state.city}. +8 heat.`, 'warn');
+      state.heat = clamp(state.heat + Math.round(8 * DIFFICULTY[state.difficulty].heatGain), 0, 100);
+      addLog(state, `Smuglerrute: stopp ${m.routeProgress}/${m.route.length} levert i ${state.city}.`, 'warn');
       if (m.routeProgress < m.route.length) {
         // not finished yet
         save(); checkAchievements(); render(); return;
@@ -789,9 +839,10 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     }
 
     if (m.kind !== 'courier') {
-      state.inventory[m.goodId] -= m.qty;
+      state.inventory[m.goodId] = Math.max(0, (state.inventory[m.goodId] || 0) - m.qty);
+      if (state.inventory[m.goodId] === 0) state.avgCost[m.goodId] = 0;
     }
-    state.heat = clamp(state.heat + (m.heatOnDelivery || 0), 0, 100);
+    state.heat = clamp(state.heat + Math.round((m.heatOnDelivery || 0) * DIFFICULTY[state.difficulty].heatGain), 0, 100);
     completeMission(m);
   }
 
@@ -823,7 +874,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     const keep = [];
     const doneFailed = [];
     for (const m of state.missions) {
-      if (m.status === 'offer' && daysLeft(m) < -1) continue; // stale offer
+      if (m.status === 'offer' && daysLeft(m) < 1) continue; // stale offer
       if (m.status === 'done' || m.status === 'failed') { doneFailed.push(m); continue; }
       keep.push(m);
     }
@@ -838,6 +889,8 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     if (city === state.city) { addLog(state, `Du er allerede i ${city}.`, ''); renderLog(); return; }
 
     const from = state.city;
+    const startHeat = state.heat;
+    const needsEscape = startHeat > 60;
     state.city = city;
     state.day += 1;
     state.stats.totalTravel += 1;
@@ -851,7 +904,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     }
 
     // natural heat decay
-    state.heat = clamp(state.heat - (3 * DIFFICULTY[state.difficulty].heatDrop), 0, 100);
+    state.heat = Math.round(clamp(state.heat - (3 * DIFFICULTY[state.difficulty].heatDrop), 0, 100));
 
     // new prices for destination
     state.prices = rollPrices(city, state.difficulty);
@@ -865,11 +918,14 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     maybeGenerateMissionOffers();
 
     // Toll check
+    const finishTravel = () => { if (needsEscape) startTollEscape(() => afterTravelEvents(city)); else afterTravelEvents(city); };
     const toll = rollTollCheck(city);
     if (toll) {
-      showTollModal(toll, () => afterTravelEvents(city));
+      state.pendingToll = toll;
+      save();
+      showTollModal(toll, finishTravel);
     } else {
-      afterTravelEvents(city);
+      finishTravel();
     }
   }
 
@@ -881,7 +937,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       state.debt += interest;
       addLog(state, `En dag gikk. Rentene la på ${fmt(interest)} gjeld.`, 'bad');
     }
-    state.heat = clamp(state.heat - (5 * DIFFICULTY[state.difficulty].heatDrop), 0, 100);
+    state.heat = Math.round(clamp(state.heat - (5 * DIFFICULTY[state.difficulty].heatDrop), 0, 100));
     state.prices = rollPrices(state.city, state.difficulty);
     state.lastPriceCity = state.city;
     addLog(state, `Du holdt lav profil i ${state.city} en dag.`, '');
@@ -946,11 +1002,12 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       }
     }
     const fine = Math.round((300 + Math.random()*700) + seizedValue * (0.08 + state.heat/400));
-    const heatGain = Math.round(4 + severity * 8);
+    const heatGain = Math.round((4 + severity * 8) * d.heatGain);
     return {city, seized, seizedValue, fine, heatGain, hadGoods: contrabandIds.length > 0};
   }
 
   function showTollModal(toll, onDone) {
+    sound('bad');
     modalOpen = true;
     const overlay = el('modalOverlay');
     const lines = [];
@@ -973,9 +1030,11 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     payBtn.className = 'primary';
     payBtn.textContent = 'Betal og hold kjeft';
     payBtn.onclick = () => {
+      state.pendingToll = null;
       // apply seizure
       for (const [id,qty] of Object.entries(toll.seized)) {
         state.inventory[id] = Math.max(0, (state.inventory[id] || 0) - qty);
+        if (state.inventory[id] === 0) state.avgCost[id] = 0;
       }
       if (state.cash >= toll.fine) {
         state.cash -= toll.fine;
@@ -987,7 +1046,8 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       }
       state.heat = clamp(state.heat + toll.heatGain, 0, 100);
       state.reputation = clamp(state.reputation - 1, 0, 100);
-      addLog(state, `Tollkontroll i ${toll.city}: mistet varer og betalte ${fmt(toll.fine)}.`, 'bad');
+      addLog(state, `Tollkontroll i ${toll.city}: ${toll.hadGoods ? 'mistet varer og ' : ''}betalte ${fmt(toll.fine)}.`, 'bad');
+      save();
       closeModal();
       onDone && onDone();
     };
@@ -997,6 +1057,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     runBtn.className = 'danger';
     runBtn.textContent = 'Prøv å smette unna (risiko)';
     runBtn.onclick = () => {
+      state.pendingToll = null;
       if (Math.random() < 0.45) {
         // escape but heat spikes
         state.heat = clamp(state.heat + toll.heatGain + 10, 0, 100);
@@ -1006,6 +1067,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
         // caught worse
         for (const [id,qty] of Object.entries(toll.seized)) {
           state.inventory[id] = Math.max(0, (state.inventory[id] || 0) - qty);
+          if (state.inventory[id] === 0) state.avgCost[id] = 0;
         }
         const worseFine = Math.round(toll.fine * 1.8);
         if (state.cash >= worseFine) state.cash -= worseFine;
@@ -1014,10 +1076,29 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
         state.reputation = clamp(state.reputation - 4, 0, 100);
         addLog(state, `Fluktforsøket feilet. Tollerne tok mer og ga deg en saftig bot (${fmt(worseFine)}).`, 'bad');
       }
+      save();
       closeModal();
       onDone && onDone();
     };
     choices.appendChild(runBtn);
+
+    if (toll.hadGoods) {
+      const bribe = Math.round(toll.fine * 1.5 + toll.seizedValue * 0.25);
+      const bribeBtn = document.createElement('button');
+      bribeBtn.className = 'good';
+      bribeBtn.textContent = 'Bestikk tolleren med ' + fmt(bribe) + ' (behold varene)';
+      bribeBtn.disabled = state.cash < bribe;
+      bribeBtn.onclick = () => {
+        state.pendingToll = null;
+        state.cash -= bribe;
+        state.heat = clamp(state.heat + 2, 0, 100);
+        addLog(state, `Tolleren i ${toll.city} så plutselig en veldig interessant måke. -${fmt(bribe)}.`, 'warn');
+        save();
+        closeModal();
+        onDone && onDone();
+      };
+      choices.appendChild(bribeBtn);
+    }
 
     overlay.classList.add('show');
     overlay.setAttribute('aria-hidden', 'false');
@@ -1032,6 +1113,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   }
 
   function showModal({title, bodyHTML, choices, meta}) {
+    sound('warn');
     modalOpen = true;
     el('modalTitle').textContent = title;
     el('modalBody').innerHTML = bodyHTML;
@@ -1051,7 +1133,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 
   function afterTravelEvents(city) {
     // 28% chance for dilemma per travel
-    if (Math.random() < 0.28) {
+    if (!(state.mode === '30' && state.day > 30) && Math.random() < 0.28) {
       showDilemma(() => {
         checkEndCondition();
         save(); render();
@@ -1204,11 +1286,11 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     if (actual <= 0) { render(); return; }
     const price = Math.max(1, Math.round(p.price * sellPriceMultiplier()));
     const revenue = actual * price;
+    const avg = state.avgCost[goodId] || g.avg;
     state.inventory[goodId] = have - actual;
     if (state.inventory[goodId] === 0) state.avgCost[goodId] = 0;
     state.cash += revenue;
     state.stats.totalEarned += revenue;
-    const avg = state.avgCost[goodId] || g.avg;
     const profit = (price - avg) * actual;
     if (profit > 0) addLog(state, `Solgte ${actual} ${g.name.toLowerCase()} for ${fmt(revenue)} (fortjeneste ca ${fmt(profit)}).`, 'good');
     else addLog(state, `Solgte ${actual} ${g.name.toLowerCase()} for ${fmt(revenue)}.`, profit < 0 ? 'bad' : '');
@@ -1228,6 +1310,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 
   // --- Bank / Debt / Coat ---
   function deposit(amount) {
+    if (modalOpen || state.gameOver) return;
     amount = Math.floor(Number(amount) || 0);
     if (amount <= 0) return;
     amount = Math.min(amount, state.cash);
@@ -1237,6 +1320,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     save(); render();
   }
   function withdraw(amount) {
+    if (modalOpen || state.gameOver) return;
     amount = Math.floor(Number(amount) || 0);
     if (amount <= 0) return;
     amount = Math.min(amount, state.bank);
@@ -1246,6 +1330,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     save(); render();
   }
   function takeLoan(amount) {
+    if (modalOpen || state.gameOver) return;
     amount = Math.floor(Number(amount) || 0);
     if (amount <= 0) return;
     const cap = DIFFICULTY[state.difficulty].loanCap;
@@ -1258,6 +1343,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     save(); render();
   }
   function repayLoan(amount) {
+    if (modalOpen || state.gameOver) return;
     amount = Math.floor(Number(amount) || 0);
     if (amount <= 0) return;
     const actual = Math.min(amount, state.cash, state.debt);
@@ -1268,10 +1354,12 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     save(); render();
   }
   function upgradeCoat() {
+    if (modalOpen || state.gameOver) return;
+    if (state.capacity >= 200) { addLog(state, 'Frakken har allerede maks plass (200).', ''); render(); return; }
     const cost = coatUpgradeCost();
     if (state.cash < cost) { addLog(state, `Du trenger ${fmt(cost)} for å oppgradere frakken.`, 'bad'); render(); return; }
     state.cash -= cost;
-    state.capacity += 10;
+    state.capacity = Math.min(200, state.capacity + 10);
     addLog(state, `Frakken ble oppgradert! +10 plass (nå ${state.capacity}).`, 'good');
     save(); render();
   }
@@ -1322,18 +1410,21 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     if (modalOpen || state.gameOver) return;
     const bet = getBet('coinBet');
     if (!canBet(bet)) return;
-    const first = rand(1,10);
+    const first = state.coinCard || 5;
     let second = rand(1,10);
     while (second === first) second = rand(1,10);
     const higher = second > first;
     const win = (choice === 'high' && higher) || (choice === 'low' && !higher);
+    const chance = (choice === 'high' ? 10 - first : first - 1) / 9;
+    const prize = Math.max(1, Math.round(bet * (0.95 / chance - 1)));
+    state.coinCard = rand(2,9);
     let msg = `Huset viser ${first}. Du tippet ${choice === 'high' ? 'høyere' : 'lavere'}. Neste tall ble ${second}. `;
     if (win) {
-      state.cash += bet;
-      state.stats.casinoWon += bet;
+      state.cash += prize;
+      state.stats.casinoWon += prize;
       state.heat = clamp(state.heat + 1, 0, 100);
-      msg += `Du vant ${fmt(bet)}!`;
-      addLog(state, `Høy/Lav: vant ${fmt(bet)}.`, 'good');
+      msg += `Du vant ${fmt(prize)}!`;
+      addLog(state, `Høy/Lav: vant ${fmt(prize)}.`, 'good');
     } else {
       state.cash -= bet;
       state.stats.casinoLost += bet;
@@ -1356,7 +1447,8 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     if (state.stats.missionsCompleted >= 5) unlock('logistikkongen');
     if (state.reputation >= 80) unlock('gatekjendis');
     if (netWorth() >= 1000000) unlock('millionaer');
-    if (state.heat <= 0) unlock('ren_kappe');
+    if (state.heat >= 25) state.stats.wasHot = true;
+    if (state.stats.wasHot && state.heat <= 0) unlock('ren_kappe');
   }
 
   function currentRank() {
@@ -1394,6 +1486,16 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     lines.push(`<p>Du endte som <strong>${current.name}</strong> med en formue på <strong>${fmt(net)}</strong>.</p>`);
     lines.push(`<p>Oppdrag fullført: <strong>${state.stats.missionsCompleted}</strong>. Reiser: <strong>${state.stats.totalTravel}</strong>. Rykte: <strong>${state.reputation}/100</strong>.</p>`);
     lines.push(`<p class="muted">${net >= 200000 ? 'Gata hvisker navnet ditt. Med respekt. Og litt frykt.' : net >= 0 ? 'Du overlevde. I denne bransjen er det en seier.' : 'Du endte i minus. Brunosten vant denne gangen.'}</p>`);
+    const key = 'brunost_wars_rekord_' + state.difficulty;
+    let best = null;
+    try { best = localStorage.getItem(key); } catch (e) {}
+    if (state.mode === '30') {
+      if (best === null || net > Number(best)) {
+        best = net;
+        try { localStorage.setItem(key, String(net)); } catch (e) {}
+      }
+      lines.push(`<p>🏆 Rekord (${DIFFICULTY[state.difficulty].label}): <strong>${fmt(Number(best))}</strong></p>`);
+    }
     showModal({
       title: 'Slutt på runden',
       bodyHTML: lines.join(''),
@@ -1408,13 +1510,49 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   function startNewGame() {
     const settings = {difficulty: el('difficultySelect').value, mode: el('modeSelect').value};
     state = freshGame(settings);
+    el('newGameBtn').textContent = 'Nytt spill';
     // ensure select values reflect state
     el('difficultySelect').value = state.difficulty;
     el('modeSelect').value = state.mode;
+    setText('diceResult', 'Klar når du er.');
+    setText('coinResult', 'Klar når du er.');
+    setText('slotResult', 'Prøv lykken.');
     checkAchievements();
     save();
     render();
   }
+
+  // ===================== TOLLFLUKTEN =====================
+  let escapeTimer = null, escapeLane = 1, escapeStart = 0, escapeObstacles = [], escapeSpawn = 0, escapeEnded = false, escapeLast = 0, escapeFrame = 0;
+  function startTollEscape(done) {
+    const overlay = el('escapeOverlay'), road = el('escapeRoad');
+    modalOpen = true; overlay.classList.add('show'); overlay.setAttribute('aria-hidden','false');
+    escapeLane=1; escapeStart=performance.now(); escapeLast=escapeStart; escapeSpawn=0; escapeObstacles=[]; escapeEnded=false;
+    road.querySelectorAll('.roadblock').forEach(n=>n.remove());
+    updateEscapeUI();
+    function finish(won) {
+      if (escapeEnded) return; escapeEnded=true; cancelAnimationFrame(escapeFrame);
+      modalOpen = false; overlay.classList.remove('show'); overlay.setAttribute('aria-hidden','true');
+      if (won) { state.heat=clamp(state.heat-25,0,100); addLog(state,'Du klarte Tollflukten! Hele lasten er reddet og heten sank med 25.','good'); if(typeof sound==='function') sound('good'); }
+      else { let remaining=Math.floor(inventoryCount()*.25), lost=remaining; for(const g of GOODS){const take=Math.min(state.inventory[g.id]||0,remaining);state.inventory[g.id]-=take;remaining-=take;} const fine=5000; if(state.cash>=fine)state.cash-=fine;else{state.debt+=fine-state.cash;state.cash=0;} state.heat=clamp(state.heat+8,0,100); addLog(state,'Du krasjet i Tollflukten! Mistet 25 % av lasten og fikk bot på '+fmt(fine)+'.','bad'); if(typeof sound==='function') sound('bad'); }
+      save(); render(); done&&done();
+    }
+    function tick(now) {
+      if(escapeEnded)return; const elapsed=now-escapeStart, dt=Math.min(40,now-escapeLast); escapeLast=now;
+      setText('escapeTime',Math.max(0,(10000-elapsed)/1000).toFixed(1)+' s');
+      escapeSpawn+=dt; if(escapeSpawn>650){escapeSpawn=0;const lane=rand(0,2), node=document.createElement('div');node.className='roadblock';node.textContent='🚧';node.style.left=(lane*33.333+4.5)+'%';road.appendChild(node);escapeObstacles.push({node,lane,y:-45});}
+      const speed=dt*.19; for(const o of escapeObstacles){o.y+=speed;o.node.style.top=o.y+'px';if(o.lane===escapeLane&&o.y>road.clientHeight-100&&o.y<road.clientHeight-35){finish(false);return;}}
+      escapeObstacles=escapeObstacles.filter(o=>{if(o.y>road.clientHeight+5){o.node.remove();return false;}return true;});
+      if(elapsed>=10000){finish(true);return;} escapeFrame=requestAnimationFrame(tick);
+    }
+    escapeFrame=requestAnimationFrame(tick);
+    function setLane(l){if(escapeEnded)return;escapeLane=clamp(l,0,2);el('escapeRunner').style.left=(escapeLane*33.333+4.5)+'%';updateEscapeUI();}
+    window._escapeSetLane=setLane;
+    function updateEscapeUI(){setText('escapeLaneLabel','Fil '+(escapeLane+1)+' av 3');el('escapeRunner').style.left=(escapeLane*33.333+4.5)+'%';}
+    overlay.querySelectorAll('[data-lane]').forEach(b=>b.onclick=()=>setLane(Number(b.dataset.lane)));
+    let touchX=null; road.ontouchstart=e=>{touchX=e.changedTouches[0].clientX;}; road.ontouchend=e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>25)setLane(escapeLane+(dx>0?1:-1));touchX=null;};
+  }
+  document.addEventListener('keydown',ev=>{if(!el('escapeOverlay').classList.contains('show'))return;if(['ArrowLeft','a','A'].includes(ev.key)){ev.preventDefault();window._escapeSetLane&&window._escapeSetLane(escapeLane-1);}else if(['ArrowRight','d','D'].includes(ev.key)){ev.preventDefault();window._escapeSetLane&&window._escapeSetLane(escapeLane+1);}});
 
   // ===================== RENDERING =====================
   function setText(id, txt) { const e = el(id); if (e) e.textContent = txt; }
@@ -1439,7 +1577,23 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     }
   }
 
+  function getCareerLevel() { const worth = Math.max(0, netWorth()); return worth >= 150000 ? 3 : worth >= 25000 ? 2 : 1; }
+  function renderLevel() {
+    const worth = Math.max(0, netWorth()), level = getCareerLevel();
+    const names = ['','Gategutt','Smugler','Brunost-baron'];
+    const floors = [0,0,25000,150000], caps = [0,25000,150000,Infinity];
+    const next = caps[level], base = floors[level];
+    setText('levelName', 'Nivå ' + level + ' · ' + names[level]);
+    setText('levelBadge', 'NIVÅ ' + level);
+    if (level === 3) { setText('levelProgressText', 'Maks nivå · Lager og eksport er låst opp'); el('levelBar').style.width='100%'; }
+    else { setText('levelProgressText', fmt(worth) + ' / ' + fmt(next) + ' · ' + fmt(Math.max(0,next-worth)) + ' igjen'); el('levelBar').style.width = clamp((worth-base)/(next-base)*100,0,100)+'%'; }
+    const previous = Number(state.careerLevel || 1);
+    if (level > previous) { state.capacity = Math.max(state.capacity || 0, level===2 ? 300 : 500); state.careerLevel = level; addLog(state, '🎉 NYTT NIVÅ! Du er nå ' + names[level] + '. ' + (level===2?'Varebil (300 plass), flere bydeler og sjeldne varer er låst opp.':'Lager og eksport er låst opp!'), 'good'); if (typeof feedback === 'function') feedback('🎉 Nivå opp: ' + names[level] + '!', 'good'); save(); }
+    else { const prevCap = state.capacity; state.careerLevel = level; if(level===1) state.capacity=Math.max(100, state.capacity||0); if (state.capacity !== prevCap) save(); }
+  }
+
   function renderStats() {
+    renderLevel();
     const inf = state.mode === 'inf';
     const day = inf ? state.day : Math.min(state.day, 30);
     setText('statDay', inf ? ('Dag ' + state.day) : (day + '/30'));
@@ -1498,6 +1652,7 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
       const mb = maxBuy(g.id);
       const d = document.createElement('div');
       d.className = 'good';
+      d.dataset.good = g.id;
       d.innerHTML =
         '<div class="good-top">' +
           '<div class="good-name">' + g.name + '<span class="avg">Snitt ' + fmt(g.avg) + ' · normalt ' + fmt(g.min) + '–' + fmt(g.max) + '</span></div>' +
@@ -1577,9 +1732,12 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     setText('bankInterest', '8% / dag');
     setText('debtBalance', fmt(state.debt));
     setText('coatSize', String(state.capacity));
+    const maxed = state.capacity >= 200;
     const cost = coatUpgradeCost();
-    setText('coatUpgradeCost', fmt(cost));
-    el('upgradeCoatBtn').textContent = 'Kjøp større frakk (+10 plass) – ' + fmt(cost);
+    setText('coatUpgradeCost', maxed ? 'Maks' : fmt(cost));
+    const btn = el('upgradeCoatBtn');
+    btn.disabled = maxed;
+    btn.textContent = maxed ? 'Maks oppgradert (' + state.capacity + ' plass)' : ('Kjøp større frakk (+10 plass) – ' + fmt(cost));
   }
 
   function renderRank() {
@@ -1619,6 +1777,12 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     renderMissions();
     renderBank();
     renderRank();
+    renderExtras();
+    if (!state.coinCard) { state.coinCard = rand(2,9); save(); }
+    const c = state.coinCard;
+    el('highBtn').textContent = '📈 Høyere (gevinst ×' + (0.95 * 9 / (10 - c) - 1).toFixed(2) + ')';
+    el('lowBtn').textContent = '📉 Lavere (gevinst ×' + (0.95 * 9 / (c - 1) - 1).toFixed(2) + ')';
+    setText('coinCardNow', 'Husets tall nå: ' + c);
   }
 
   // ===================== EVENTS =====================
@@ -1689,8 +1853,141 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     });
   }
 
+  // ===================== LYD OG EKSTRA =====================
+  let audio = null, muted = false, toastTimer = 0, queued = null, spinning = false;
+  try { muted = localStorage.getItem('brunost_wars_muted') === '1'; } catch (e) {}
+  const TUNES = {good:[523,659,784], bad:[220,165], warn:[440,440], '':[330], spin:[300,400,500,600,700], jackpot:[523,659,784,1047,784,1047]};
+
+  function sound(name) {
+    if (muted || !audio) return;
+    (TUNES[name] || TUNES['']).forEach((freq, i) => {
+      const o = audio.createOscillator(), g = audio.createGain();
+      const t = audio.currentTime + i * 0.09;
+      o.type = 'triangle'; o.frequency.value = freq;
+      g.gain.setValueAtTime(0.12, t);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+      o.connect(g); g.connect(audio.destination);
+      o.start(t); o.stop(t + 0.13);
+    });
+  }
+  function unlockAudio() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!audio && AC) audio = new AC();
+      if (audio && audio.state === 'suspended') audio.resume();
+    } catch (e) {}
+  }
+  // én lyd og én melding per handling; det viktigste vinner
+  function feedback(text, tone) {
+    const rank = {bad:3, good:2, warn:1};
+    if (!queued) setTimeout(() => {
+      const q = queued; queued = null;
+      const box = el('toast');
+      if (!box) return;
+      box.textContent = q.text;
+      box.className = 'show ' + q.tone;
+      sound(q.tone);
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.remove('show'), 2800);
+    }, 0);
+    if (!queued || (rank[tone] || 0) >= (rank[queued.tone] || 0)) queued = {text, tone: tone || ''};
+  }
+  function renderExtras() {
+    document.querySelectorAll('#goodsList > .good').forEach((card) => {
+      const gid = card.dataset.good;
+      card.classList.toggle('owned', !!(gid && (state.inventory[gid] || 0) > 0));
+    });
+    let value = 0, cost = 0;
+    for (const g of GOODS) {
+      const n = state.inventory[g.id] || 0;
+      const baseP = (state.prices[g.id] && state.prices[g.id].price) || g.avg;
+      value += n * Math.max(1, Math.round(baseP * sellPriceMultiplier()));
+      cost += n * (state.avgCost[g.id] || 0);
+    }
+    setText('cargo', value ? 'Lasten gir ' + fmt(value) + ' her (' + (value >= cost ? '+' : '') + fmt(value - cost) + ')' : 'Frakken er tom. Kjøp noe billig!');
+    const net = state.stats.casinoWon - state.stats.casinoLost;
+    setText('casinoNet', 'Kasinoregnskap totalt: ' + (net >= 0 ? '+' : '') + fmt(net));
+  }
+  function playSlots() {
+    if (spinning || modalOpen || state.gameOver) return;
+    const bet = getBet('slotBet');
+    if (!canBet(bet)) return;
+    const game = state;
+    const icons = ['🧀','🐟','☕','🐐','💰'];
+    const reels = el('reels');
+    spinning = true;
+    el('slotBtn').disabled = true;
+    reels.classList.add('spinning');
+    // innsatsen trekkes og lagres før hjulene stopper
+    const roll = [pick(icons), pick(icons), pick(icons)];
+    const same = new Set(roll).size;
+    const factor = same === 1 ? (roll[0] === '💰' ? 20 : 8) : same === 2 ? 0.1 : -1;
+    const change = factor > 0 ? Math.max(1, Math.round(bet * factor)) : -bet;
+    state.cash += change;
+    if (change > 0) {
+      state.stats.casinoWon += change;
+      state.heat = clamp(state.heat + (same === 1 ? 2 : 1), 0, 100);
+    } else {
+      state.stats.casinoLost -= change;
+    }
+    save();
+    sound('spin');
+    setText('slotResult', 'Hjulene snurrer …');
+    setTimeout(() => {
+      spinning = false;
+      el('slotBtn').disabled = false;
+      reels.classList.remove('spinning');
+      if (game !== state) return;
+      [...reels.children].forEach((r, i) => r.textContent = roll[i]);
+      const msg = change >= 0 ? (same === 1 ? 'JACKPOT! ' : 'To like. ') + '+' + fmt(change) : 'Ingen like. −' + fmt(bet);
+      setText('slotResult', msg);
+      addLog(state, 'Osteautomaten: ' + msg, change >= 0 ? 'good' : 'bad');
+      if (same === 1) sound('jackpot');
+      save(); render();
+    }, 700);
+  }
+  function setupExtras() {
+    const toast = document.createElement('div');
+    toast.id = 'toast'; toast.setAttribute('role', 'status');
+    document.body.appendChild(toast);
+
+    const mute = document.createElement('button');
+    const label = () => { mute.textContent = muted ? '🔇' : '🔊'; mute.setAttribute('aria-label', muted ? 'Slå på lyd' : 'Slå av lyd'); };
+    mute.onclick = () => { muted = !muted; try { localStorage.setItem('brunost_wars_muted', muted ? '1' : '0'); } catch (e) {} label(); sound('good'); };
+    label();
+    document.querySelector('.top-actions').appendChild(mute);
+
+    const map = document.createElement('button');
+    map.className = 'small ghost';
+    let off = false;
+    try { off = localStorage.getItem('brunost_wars_mapoff') === '1'; } catch (e) {}
+    const apply = () => { document.body.classList.toggle('map-off', off); map.textContent = off ? '🗺️ Vis kart' : '🗺️ Skjul kart'; };
+    map.onclick = () => { off = !off; try { localStorage.setItem('brunost_wars_mapoff', off ? '1' : '0'); } catch (e) {} apply(); };
+    apply();
+    el('waitDayBtn').after(map);
+
+    const cargo = document.createElement('div');
+    cargo.id = 'cargo'; cargo.className = 'pill'; cargo.style.marginBottom = '10px';
+    el('goodsList').before(cargo);
+
+    const panel = document.createElement('div');
+    panel.className = 'panel'; panel.style.marginBottom = '12px';
+    panel.innerHTML = '<h2>🎰 Osteautomaten <span class="hint">Tre hjul</span></h2>' +
+      '<p class="muted">To like: innsatsen tilbake +10 %. Tre like: ×8. Tre 💰: ×20.</p>' +
+      '<div class="reels" id="reels"><span>🧀</span><span>🐟</span><span>💰</span></div>' +
+      '<div class="field"><label for="slotBet">Innsats</label><input id="slotBet" type="number" inputmode="numeric" min="1" value="500"></div>' +
+      '<div class="row"><button class="primary" id="slotBtn">Snurr</button><button class="small ghost" data-bet="slotBet" data-amt="500">500</button><button class="small ghost" data-bet="slotBet" data-amt="1000">1000</button><button class="small ghost" data-bet="slotBet" data-amt="5000">5000</button></div>' +
+      '<p id="slotResult">Prøv lykken.</p><div class="muted" id="casinoNet"></div>';
+    el('tab-casino').prepend(panel);
+    el('slotBtn').onclick = playSlots;
+
+    document.addEventListener('pointerdown', unlockAudio);
+    document.addEventListener('keydown', unlockAudio);
+  }
+
   // ===================== START =====================
   function init() {
+    setupExtras();
     bindEvents();
     state = load();
     if (!state) {
@@ -1703,7 +2000,9 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
     checkAchievements();
     save();
     render();
-    if (state.gameOver) showEndModal('Spillet er over');
+    if (state.pendingToll) showTollModal(state.pendingToll, () => afterTravelEvents(state.city));
+    else if (state.gameOver) showEndModal('Spillet er over');
+    else checkEndCondition();
   }
 
   init();
