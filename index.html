@@ -422,15 +422,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 #bmwFsOverlay{position:fixed;inset:0;z-index:9999;display:none;flex-direction:column;width:100vw;height:100dvh;height:100svh;height:100vh;background:#070b14;color:#f8fafc;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 @supports (height:100dvh){#bmwFsOverlay{height:100dvh}}
 #bmwFsOverlay.open{display:flex}
-.bmw-fs-top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:max(6px,env(safe-area-inset-top)) 10px 6px;background:rgba(8,13,24,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.2)}
+.bmw-fs-top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:max(6px,env(safe-area-inset-top)) 10px 6px;background:rgba(8,13,24,.94);border-bottom:1px solid rgba(148,163,184,.2)}
 .bmw-fs-pills{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;overflow:hidden;min-width:0}
-.bmw-pill{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;background:rgba(21,31,48,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(148,163,184,.26);font-size:.78rem;font-weight:800;white-space:nowrap;color:#f8fafc;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.bmw-pill{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;background:rgba(21,31,48,.92);border:1px solid rgba(148,163,184,.26);font-size:.78rem;font-weight:800;white-space:nowrap;color:#f8fafc;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .bmw-pill.gold{color:#fde047;border-color:#5c4a1e}
 .bmw-pill.pink{color:#f9a8d4;border-color:#5c2846}
 .bmw-fs-icons{display:flex;align-items:center;gap:5px;flex:0 0 auto}
 .bmw-icon-btn{min-width:36px;min-height:36px;padding:0 9px;border-radius:9px;background:#182336;border:1px solid #324460;color:#f8fafc;font-size:.9rem;font-weight:800;display:inline-flex;align-items:center;justify-content:center;touch-action:manipulation}
 .bmw-icon-btn.danger{background:#4c1d24;border-color:#7f2d38}
-.bmw-fs-meters{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 10px;background:rgba(8,13,24,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(148,163,184,.14)}
+.bmw-fs-meters{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 10px;background:rgba(8,13,24,.92);border-bottom:1px solid rgba(148,163,184,.14)}
 .bmw-m-row{display:flex;align-items:center;gap:6px}
 .bmw-m-lbl{font-size:.7rem;font-weight:800;color:#cbd5e1;white-space:nowrap}
 .bmw-m-track{flex:1;height:8px;border-radius:999px;background:#1e293b;overflow:hidden}
@@ -440,7 +440,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 .bmw-m-val{font-size:.68rem;font-weight:700;color:#94a3b8;min-width:34px;text-align:right;white-space:nowrap}
 .bmw-fs-stage{position:relative;flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:stretch;justify-content:center;overflow:hidden;background:#070b14}
 #bmwCanvas{display:block;width:100%;height:100%;touch-action:none;cursor:pointer}
-.bmw-fs-modal{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(6,10,18,.76);backdrop-filter:blur(4px);z-index:5}
+.bmw-fs-modal{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(6,10,18,.86);z-index:5}
 .bmw-fs-modal.show{display:flex}
 .bmw-fs-card{width:100%;max-width:380px;padding:18px;border-radius:18px;background:linear-gradient(155deg,#172133,#0f1624);border:1px solid #3c506e;box-shadow:0 18px 46px rgba(0,0,0,.55);text-align:center}
 .bmw-fs-card h3{margin:0 0 8px;font-size:1.28rem;color:#f8fafc}
@@ -464,6 +464,123 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 }
 
 .hub-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 12px}.hub-tab{padding:10px 4px;font-weight:800;font-size:.86rem;border-radius:12px;background:#1a2332;border:1px solid #2e3b50;color:var(--text);min-height:46px}.hub-tab.active{background:linear-gradient(180deg,#f6cf68,#d89b1f);color:#14120c;border-color:#ffe394}.hub-pane{display:none}.hub-pane.active{display:block}#tab-bmw .bmw-garage-grid{display:none}.emp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}.emp-card{padding:12px;border-radius:12px;background:linear-gradient(145deg,#1a2332,#121822);border:1px solid #2e3b50;display:flex;flex-direction:column;gap:6px}.emp-card.locked{opacity:.6}.emp-card.owned{border-color:#4ade80}.emp-head{display:flex;justify-content:space-between;gap:6px;font-weight:800}.emp-lvl{color:var(--gold);font-size:.8rem;white-space:nowrap}.emp-desc{font-size:.8rem;color:var(--muted);line-height:1.35}.emp-pips{display:flex;gap:3px}.emp-pips i{flex:1;height:6px;border-radius:3px;background:#2e3b50}.emp-pips i.on{background:var(--gold)}.emp-sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:10px 0}.emp-sum div{padding:8px 10px;border-radius:10px;background:#141c28;border:1px solid #2e3b50;font-size:.8rem}.emp-sum b{display:block;font-size:1rem;color:var(--text)}.emp-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.emp-row input{flex:1 1 140px;min-width:0}.emp-code{width:100%;font-size:.75rem;word-break:break-all}.bmw-express{display:block;margin-top:6px;padding:6px 6px;border-radius:8px;background:linear-gradient(180deg,#1d74d8,#15529a);color:#fff;font-weight:800;font-size:.72rem;text-align:center}.bmw-express.off{background:#2a3040;color:#7f8898}@media (max-width:520px){.hub-tab{font-size:.78rem}.emp-grid{grid-template-columns:1fr}}
+
+/* === BRUNOST WARS 3.0 (KIMI-OPPGRADERING) === */
+.wrap{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
+.tabs{display:none!important}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(13,17,26,.97);border-top:1px solid #2b354a;box-shadow:0 -8px 24px rgba(0,0,0,.45)}
+@media (min-width:760px){.bottom-nav{max-width:680px;left:50%;transform:translateX(-50%);border-radius:18px 18px 0 0;border-left:1px solid #2b354a;border-right:1px solid #2b354a}}
+.bnav-btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 4px;border-radius:12px;background:#171d2b;border:1px solid #273146;color:#9fb0c9;font-weight:800;font-size:.76rem;-webkit-tap-highlight-color:transparent}
+.bnav-btn .bnav-ico{font-size:1.25rem;line-height:1}
+.bnav-btn.active{background:linear-gradient(180deg,#2d2514,#1f1a0f);color:var(--gold);border-color:rgba(244,201,93,.65)}
+.bnav-badge{position:absolute;top:4px;right:6px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--gold);color:#1a1306;font-size:.68rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.bnav-badge.hidden{display:none}
+.market-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.tip-btn{background:linear-gradient(180deg,#2a3b5c,#1c2840);border:1px solid #4c6ea8;color:#dbeafe;font-weight:800;min-height:44px;padding:8px 12px}
+.dame-market-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#271a2d;border:1px solid #7e3a8a;color:#f5d0fe;font-size:.78rem;font-weight:800}
+.cash-warn-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#35191c;border:1px solid #b91c1c;color:#fecaca;font-size:.78rem;font-weight:800}
+.cash-warn-pill.hidden{display:none}
+.tips-box{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.tip-item{padding:8px 10px;border-radius:10px;background:#172236;border:1px solid #35507d;color:#dbeafe;font-size:.82rem;line-height:1.35}
+.tip-item.mangel{background:#2c1d12;border-color:#9a5b1e;color:#fde68a}
+.tip-item.kupp{background:#12291f;border-color:#246a49;color:#bbf7d0}
+.city-tip{display:inline-block;margin-top:4px;padding:2px 6px;border-radius:6px;font-size:.68rem;font-weight:800;line-height:1.25}
+.city-tip.mangel{background:#3b2610;color:#fde047;border:1px solid #9a6518}
+.city-tip.kupp{background:#133524;color:#86efac;border:1px solid #246a49}
+.city-tip.seen{background:#1c2436;color:#94a3b8;border:1px solid #334155}
+.dilemma-inline{margin-bottom:10px;padding:12px;border-radius:12px;background:linear-gradient(180deg,#251f14,#1a1712);border:1px solid rgba(244,201,93,.55)}
+.dilemma-inline .d-title{font-weight:900;color:var(--gold);font-size:.92rem;margin-bottom:4px}
+.dilemma-inline .d-body{font-size:.84rem;color:#e5e7eb;line-height:1.4;margin-bottom:8px}
+.dilemma-inline .d-btns{display:flex;flex-wrap:wrap;gap:8px}
+.dilemma-inline .d-btns button{min-height:42px;font-size:.82rem}
+.more-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.more-tab{padding:10px 4px;font-size:.78rem;font-weight:800;border-radius:10px;background:#1a2030;border:1px solid var(--line);color:var(--muted);min-height:46px}
+.more-tab.active{background:#2a2416;color:var(--gold);border-color:rgba(244,201,93,.6)}
+.more-pane{display:none}
+.more-pane.active{display:block}
+.rival-list{display:flex;flex-direction:column;gap:8px}
+.rival-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:#181e2b;border:1px solid #2b354a}
+.rival-row.me{background:linear-gradient(180deg,#2b2414,#1d1910);border-color:rgba(244,201,93,.65)}
+.rival-left{display:flex;align-items:center;gap:10px;min-width:0}
+.rival-rank{font-weight:900;font-size:1rem;color:var(--gold);width:26px;text-align:center;flex:0 0 auto}
+.rival-name{font-weight:800;font-size:.92rem}
+.rival-note{font-size:.76rem;color:var(--muted)}
+.rival-worth{font-weight:900;font-size:.95rem;white-space:nowrap}
+.arv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.arv-card{padding:12px;border-radius:12px;background:#181f2e;border:1px solid #2c3852;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.arv-card.owned{border-color:#2f855a;background:#13261d}
+.bmw-pill.mult{color:#fde047;border-color:#854d0e;background:rgba(48,30,10,.92);font-weight:900}
+.bmw-pill.mult-hot{color:#fecaca;border-color:#dc2626;background:rgba(70,18,18,.94)}
+.bmw-cashout-btn{padding:6px 10px;min-height:36px;border-radius:999px;font-weight:900;font-size:.78rem;white-space:nowrap;background:linear-gradient(180deg,#22c55e,#15803d);border:1px solid #86efac;color:#052e16;box-shadow:0 2px 10px rgba(34,197,94,.3)}
+@media (max-width:420px){.bmw-cashout-btn{padding:5px 8px;font-size:.72rem}}
+#toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))!important;z-index:70!important}
+.bmw-fs-top{flex-wrap:wrap!important;row-gap:4px!important}
+.bmw-fs-pills{flex:1 1 auto!important;flex-wrap:wrap!important;gap:4px!important;min-width:0!important;overflow:visible!important}
+.bmw-fs-icons{flex:0 0 auto!important;margin-left:auto!important}
+.goals-card{margin-bottom:12px;padding:10px 12px}
+.goals-head{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;user-select:none}
+.goals-head h2{margin:0;font-size:.96rem;display:flex;align-items:center;gap:6px}
+.goals-toggle{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:var(--text);border-radius:999px;padding:4px 10px;font-size:.74rem;font-weight:700;min-height:28px}
+.goals-list{display:grid;gap:7px;margin-top:9px}
+.goals-card.collapsed .goals-list{display:none}
+.goal-row{background:rgba(15,23,42,.55);border:1px solid rgba(148,163,184,.18);border-radius:10px;padding:7px 10px;display:grid;gap:4px}
+.goal-row.done{border-color:rgba(74,222,128,.55);background:rgba(22,163,74,.14)}
+.goal-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.82rem}
+.goal-title{font-weight:800;color:#f8fafc}
+.goal-reward{font-size:.74rem;font-weight:800;color:var(--gold);white-space:nowrap}
+.goal-row.done .goal-reward{color:#4ade80}
+.goal-bar{height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.goal-bar>span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#fde047);transition:width .25s ease}
+.goal-row.done .goal-bar>span{background:linear-gradient(90deg,#22c55e,#4ade80)}
+.goal-sub{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);gap:8px}
+.bmw-model-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0 10px}
+.bmw-model-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 9px;border-radius:10px;background:rgba(15,23,42,.72);border:1px solid rgba(148,163,184,.25);color:#e2e8f0;text-align:left;cursor:pointer;min-height:56px}
+.bmw-model-btn.active{border-color:#fde047;background:rgba(251,191,36,.16);box-shadow:inset 0 0 0 1px rgba(253,224,71,.35)}
+.bmw-model-btn.locked{opacity:.72;border-style:dashed}
+.bmw-model-name{font-size:.79rem;font-weight:900;color:#fff;line-height:1.15}
+.bmw-model-btn.active .bmw-model-name{color:#fde047}
+.bmw-model-tag{font-size:.68rem;font-weight:700;color:#94a3b8;line-height:1.2}
+.bmw-model-btn.active .bmw-model-tag{color:#fef08a}
+.share-card-btn{background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff;border:0;font-weight:800;border-radius:10px;padding:10px 14px;cursor:pointer}
+@media (max-width:460px){.bmw-model-row{grid-template-columns:1fr}.bmw-model-btn{flex-direction:row;align-items:center;justify-content:space-between;min-height:46px}}
+/* Brunost Wars 3.2 — Mobile touch, Lyd-knapp & Casino-polering (GPU-vennlig) */
+button, .btn, .tab, .bottom-nav button, .bmw-btn, .bmw-model-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.sound-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: .8rem;
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  background: linear-gradient(135deg, #1f273a, #121726);
+  color: #fde047;
+  cursor: pointer;
+}
+.sound-toggle-btn.is-muted {
+  border-color: rgba(248, 113, 113, 0.55);
+  color: #fca5a5;
+  background: linear-gradient(135deg, #271a20, #161117);
+}
+.reels {
+  border: 1.5px solid rgba(251, 191, 36, 0.42);
+  border-radius: 14px;
+  padding: 10px 8px;
+  background: linear-gradient(180deg, #0b101b, #141c2e);
+}
+.reels span {
+  border: 1.5px solid rgba(251, 191, 36, 0.38);
+  border-radius: 12px;
+  background: #090d16;
+}
+.reels.win-flash span {
+  border-color: #4ade80;
+  background: #0d2418;
+}
 </style>
 </head>
 <body>
@@ -500,16 +617,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     <div class="stat"><div class="label">Rykte</div><div class="value" id="statRep">0/100</div><div class="sub" id="statRepTier">Ny i byen</div><div class="rep-bar"><span id="repBar"></span></div></div>
   </div>
 
-  <div class="tabs" id="tabs">
-    <button class="tab active" data-tab="market">Marked</button>
-    <button class="tab" data-tab="missions">Oppdrag <span id="missionTabBadge"></span></button>
-    <button class="tab" data-tab="bank">Bank & gjeld</button>
-    <button class="tab" data-tab="casino">🎰 Flues Casino</button>
-    <button class="tab" data-tab="rank">Grader & prestasjoner</button>
-    <button class="tab" data-tab="bmw">🚘 Doggis BMW</button>
-  </div>
+  <div class="tabs" id="tabs" aria-hidden="true"></div>
 
   <div class="section active" id="tab-market">
+    <div class="panel goals-card" id="marketGoalsCard">
+      <div class="goals-head" id="marketGoalsToggle">
+        <h2>🎯 Rundemål <span class="hint" id="marketGoalsCount">0/3 klart</span></h2>
+        <button type="button" class="goals-toggle" id="marketGoalsToggleBtn">Skjul</button>
+      </div>
+      <div class="goals-list" id="marketGoalsList"></div>
+    </div>
     <div class="grid">
       <div class="panel">
         <h2>Bykart <span class="hint">Trykk på en by for å reise</span></h2>
@@ -566,104 +683,30 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       <div class="panel">
         <h2>Markedet i <span id="marketCityName">Oslo</span> <span class="hint" id="marketMood"></span></h2>
+        <div class="market-toolbar">
+          <button type="button" class="tip-btn" id="buyTipBtn">🕵️ Kjøp tips (500 kr)</button>
+          <span class="dame-market-pill" id="marketDamePill">🕶️ Dame-status: +1 % salgspris</span>
+          <span class="cash-warn-pill hidden" id="cashRiskPill">🚨 Mye kontanter i lomma!</span>
+        </div>
+        <div class="tips-box" id="activeTipsBox"></div>
         <div class="goods" id="goodsList"></div>
       </div>
     </div>
 
     <div class="panel" style="margin-top:12px">
       <h2>Hendelseslogg <span class="hint">Siste nytt fra gata</span></h2>
+      <div id="inlineDilemmaBox"></div>
       <div class="log" id="log"></div>
     </div>
   </div>
 
-  <div class="section" id="tab-missions">
-    <div class="panel">
-      <h2>Oppdragstavle <span class="hint">Maks 3 aktive samtidig</span></h2>
-      <div id="missionOffers" class="stack" style="margin-bottom:14px"></div>
-      <h2 style="margin-top:6px">Aktive oppdrag <span class="hint" id="activeMissionCount">0/3</span></h2>
-      <div id="activeMissions" class="stack"></div>
-    </div>
-  </div>
-
-  <div class="section" id="tab-bank">
-    <div class="grid">
-      <div class="panel">
-        <h2>Banken <span class="hint">Trygt, men kjedelig</span></h2>
-        <div class="kpi">
-          <div class="card"><div class="muted">På konto</div><div class="num" id="bankBalance">0 kr</div></div>
-          <div class="card"><div class="muted">Kontanter</div><div class="num" id="bankCash">0 kr</div></div>
-          <div class="card"><div class="muted">Rente på gjeld</div><div class="num" id="bankInterest">8% / dag</div></div>
-        </div>
-        <div class="field"><label for="bankAmount">Beløp</label><input id="bankAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
-        <div class="row">
-          <button class="good" id="depositBtn">Sett inn</button>
-          <button id="withdrawBtn">Ta ut</button>
-          <button class="small ghost" id="depositAllBtn">Sett inn alt</button>
-        </div>
-        <p class="muted" style="margin-top:12px;font-size:.85rem;line-height:1.45">Banken holder pengene unna lommetyver. De spør ikke hvor osten kommer fra. Det er hele poenget.</p>
-      </div>
-      <div class="panel">
-        <h2>Gjeld & frakk <span class="hint">Høy risiko, høy kapasitet</span></h2>
-        <div class="kpi">
-          <div class="card"><div class="muted">Gjeld</div><div class="num" id="debtBalance">0 kr</div></div>
-          <div class="card"><div class="muted">Frakk-plass</div><div class="num" id="coatSize">50</div></div>
-          <div class="card"><div class="muted">Oppgradering</div><div class="num" id="coatUpgradeCost">8 000 kr</div></div>
-        </div>
-        <div class="field"><label for="loanAmount">Låne/betale beløp</label><input id="loanAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
-        <div class="row" style="margin-bottom:10px">
-          <button class="danger" id="takeLoanBtn">Ta lån</button>
-          <button class="good" id="repayLoanBtn">Betal gjeld</button>
-        </div>
-        <div class="card">
-          <h3>Oppgrader frakken</h3>
-          <p class="muted" style="margin:0 0 10px;font-size:.85rem;line-height:1.45">Mer plass betyr flere oster. Flere oster betyr flere dårlige valg.</p>
-          <button class="primary" id="upgradeCoatBtn">Kjøp større frakk (+10 plass)</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <div class="section" id="tab-casino">
-    <div class="grid">
-      <div class="panel">
-        <h2>🎲 Terningduell <span class="hint">Raskt minispill</span></h2>
-        <p class="muted" style="margin-top:0;line-height:1.45">Velg innsats. Du og huset kaster en terning. Høyest vinner dobbelt. Lik gir pengene tilbake.</p>
-        <div class="field"><label for="diceBet">Innsats</label><input id="diceBet" type="number" inputmode="numeric" min="100" step="100" value="1000"></div>
-        <div class="row">
-          <button class="primary" id="dicePlayBtn">Kast terning</button>
-          <button class="small ghost" data-bet="diceBet" data-amt="500">500</button>
-          <button class="small ghost" data-bet="diceBet" data-amt="1000">1000</button>
-          <button class="small ghost" data-bet="diceBet" data-amt="5000">5000</button>
-        </div>
-        <div class="card" style="margin-top:12px">
-          <div id="diceResult" style="font-size:1rem;line-height:1.5">Klar når du er.</div>
-        </div>
-      </div>
-      <div class="panel">
-        <h2>🪙 Myntkast: Høy/Lav <span class="hint">Raskt minispill</span></h2>
-        <p class="muted" style="margin-top:0;line-height:1.45">Se husets tall og tipp om neste blir høyere eller lavere. Jo dristigere tips, jo større gevinst.</p>
-        <div class="field"><label for="coinBet">Innsats</label><input id="coinBet" type="number" inputmode="numeric" min="100" step="100" value="1000"></div>
-        <div class="row">
-          <button class="primary" id="highBtn">📈 Høyere</button>
-          <button class="primary" id="lowBtn">📉 Lavere</button>
-        </div>
-        <div class="row" style="margin-top:8px">
-          <button class="small ghost" data-bet="coinBet" data-amt="500">500</button>
-          <button class="small ghost" data-bet="coinBet" data-amt="1000">1000</button>
-          <button class="small ghost" data-bet="coinBet" data-amt="5000">5000</button>
-        </div>
-        <div class="card" style="margin-top:12px">
-          <div id="coinCardNow" style="font-weight:900;margin-bottom:6px"></div>
-          <div id="coinResult" style="font-size:1rem;line-height:1.5">Klar når du er.</div>
-        </div>
-      </div>
-    </div>
+    <div id="casinoSlotMount"></div>
     <div class="panel" style="margin-top:12px">
-      <h2>🎰 Flues Casino – Notat</h2>
-      <p class="muted" style="margin:0;line-height:1.5">Flues Casino er en rask måte å fikse eller ødelegge en dag på. Gevinster gir litt varme i gata (heat), fordi folk snakker. Tap gir bare stillhet og dårlig humør.</p>
+      <h2>🎰 Flues Casino – Husregler</h2>
+      <p class="muted" style="margin:0;line-height:1.45">Kun Osteautomaten gjelder i Flues Casino. Raskt, rent og uten dikkedarer. Storgevinster øker oppmerksomheten litt.</p>
     </div>
   </div>
-
 
   <div class="section" id="tab-bmw">
     <div class="panel">
@@ -697,37 +740,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
           </div>
           <div style="font-weight:800;color:var(--gold)" id="bmwGarageGold">🪙 0 gullbarrer i banken</div>
         </div>
-        <p class="muted" style="margin-top:4px">Alle 8 BMW-oppgraderinger finner du i 🔧 Garasje-fanen.</p>
-        <div class="bmw-garage-grid">
-          <div class="bmw-upg">
-            <div>
-              <div class="bmw-upg-head"><span class="bmw-upg-title">🏎️ Motor</span><span class="bmw-upg-lvl" id="bmwMotorLvl">Nivå 1/5</span></div>
-              <div class="bmw-upg-desc">Høyere toppfart, raskere poeng og sterkere flukt fra politiet.</div>
-            </div>
-            <button type="button" id="bmwUpgMotor" class="small">Oppgrader – 8 gull</button>
-          </div>
-          <div class="bmw-upg">
-            <div>
-              <div class="bmw-upg-head"><span class="bmw-upg-title">🔥 Turbo / Nitro</span><span class="bmw-upg-lvl" id="bmwTurboLvl">Nivå 1/5</span></div>
-              <div class="bmw-upg-desc">Lader Nitro raskere og gir lengre Turbo-boost under politijakt.</div>
-            </div>
-            <button type="button" id="bmwUpgTurbo" class="small">Oppgrader – 6 gull</button>
-          </div>
-          <div class="bmw-upg">
-            <div>
-              <div class="bmw-upg-head"><span class="bmw-upg-title">✨ Styling & Sjarm</span><span class="bmw-upg-lvl" id="bmwStyleLvl">Nivå 1/5</span></div>
-              <div class="bmw-upg-desc">Ny metallisk BMW-lakk + ekstra poeng fra damer og gullbarrer.</div>
-            </div>
-            <button type="button" id="bmwUpgStyle" class="small">Oppgrader – 6 gull</button>
-          </div>
-          <div class="bmw-upg">
-            <div>
-              <div class="bmw-upg-head"><span class="bmw-upg-title">🛡️ Støtfanger</span><span class="bmw-upg-lvl" id="bmwArmorLvl">Nivå 1/3</span></div>
-              <div class="bmw-upg-desc">Tål flere smeller i trafikken før runden er over (opptil 3 liv).</div>
-            </div>
-            <button type="button" id="bmwUpgArmor" class="small">Oppgrader – 12 gull</button>
-          </div>
-        </div>
+        <p class="muted" style="margin:6px 0 10px">Alle 8 visuelle BMW-oppgraderinger og 5 gratis lakkfarger finner du på én plass i Garasje-showroomet.</p>
+        <button type="button" class="primary" data-hub="garasje">🔧 Åpne Garasje-showroom</button>
       </div>
       </div>
       <div class="hub-pane" id="hub-garasje">
@@ -739,6 +753,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
             </div>
             <button type="button" class="bmw-paint-btn" id="bmwPaintBtn" data-emp="paint"><span class="bmw-paint-dot" id="bmwPaintDot"></span><span id="bmwPaintLabel">Lakk: Oslo Svart</span></button>
           </div>
+          <div class="bmw-model-row" id="bmwModelRow" aria-label="Velg BMW-modell"></div>
           <div class="bmw-showroom-stage" id="bmwShowroomStage">
             <canvas id="bmwShowroomCanvas" aria-label="Visuell Doggis BMW i garasjen"></canvas>
           </div>
@@ -749,30 +764,112 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         <div class="emp-grid" id="empGarage"></div>
       </div>
       <div class="hub-pane" id="hub-hq"><div class="bmw-msg" id="empHqMsg">Hovedkvarteret gir lagerplass, daglig inntekt, lavere tollrisiko, bedre priser og flere BMW-turer.</div><div class="emp-grid" id="empHq"></div></div>
-      <div class="hub-pane" id="hub-klubb"><div class="bmw-msg" id="empClubMsg">Klubbhuset gir klubbinntekt, flere damer i BMW-kjøringen og plass til gjengen din.</div><div class="emp-grid" id="empClub"></div><h3 style="margin:14px 0 6px">👥 Gjeng / Mannskap <span class="hint" id="empCrewSlots"></span></h3><div class="emp-grid" id="empCrew"></div><h3 style="margin:14px 0 6px">🤝 Vennegjeng</h3><div id="empGang"></div></div>
+      <div class="hub-pane" id="hub-klubb"><div class="bmw-msg" id="empClubMsg">Klubbhuset gir klubbinntekt, flere damer i BMW-kjøringen og plass til 3 skarpe gjengroller.</div><div class="emp-grid" id="empClub"></div><h3 style="margin:14px 0 6px">👥 Gjeng / Mannskap (3 roller) <span class="hint" id="empCrewSlots"></span></h3><div class="emp-grid" id="empCrew"></div></div>
     </div>
   </div>
 
-  <div class="section" id="tab-rank">
-    <div class="grid">
-      <div class="panel">
-        <h2>Grader <span class="hint">Ranger etter formue og oppdrag</span></h2>
-        <div class="card" style="margin-bottom:10px">
-          <div class="muted">Din status</div>
-          <div style="font-size:1.3rem;font-weight:900;margin:6px 0" id="rankTitle">Gatekrabbe</div>
-          <div class="muted" id="rankDetail"></div>
+  <div class="section" id="tab-more">
+    <div class="more-tabs" id="moreTabs">
+      <button type="button" class="more-tab active" data-more="bank">🏦 Bank</button>
+      <button type="button" class="more-tab" data-more="rivals">🏆 Toppliste</button>
+      <button type="button" class="more-tab" data-more="missions">📦 Oppdrag <span id="missionTabBadge"></span></button>
+      <button type="button" class="more-tab" data-more="rank">👑 Grader & Arv</button>
+    </div>
+    <div class="more-pane active" id="more-bank">
+      <div class="grid">
+        <div class="panel">
+          <h2>Banken <span class="hint">100 % trygg mot lommetyver</span></h2>
+          <div class="kpi">
+            <div class="card"><div class="muted">Kontanter i lomma</div><div class="num" id="bankCash">0 kr</div></div>
+            <div class="card"><div class="muted">På bok (trygt)</div><div class="num" id="bankBalance">0 kr</div></div>
+          </div>
+          <div class="field"><label for="bankAmount">Beløp</label><input id="bankAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
+          <div class="row">
+            <button class="primary" id="depositBtn">Sett inn</button>
+            <button id="withdrawBtn">Ta ut</button>
+            <button class="small ghost" id="depositAllBtn">Sett inn alt</button>
+          </div>
+          <p class="muted" style="margin-top:12px;font-size:.85rem;line-height:1.45">Reiser du med over <strong>15 000 kr</strong> i lomma kan lommetyver ta 10–20 %. Penger i banken er 100 % trygge.</p>
         </div>
-        <div id="rankList" class="stack"></div>
+        <div class="panel">
+          <h2>Gjeld & frakk <span class="hint">4 % rente/dag · mer plass</span></h2>
+          <div class="kpi">
+            <div class="card"><div class="muted">Gjeld (4 %/dag)</div><div class="num" id="debtBalance">0 kr</div></div>
+            <div class="card"><div class="muted">Frakk-plass</div><div class="num" id="coatSize">100</div></div>
+            <div class="card"><div class="muted">Oppgradering</div><div class="num" id="coatUpgradeCost">8 000 kr</div></div>
+          </div>
+          <div class="field"><label for="loanAmount">Låne/betale beløp</label><input id="loanAmount" type="number" inputmode="numeric" min="0" step="100" value="1000"></div>
+          <div class="row" style="margin-bottom:10px">
+            <button class="danger" id="takeLoanBtn">Ta lån</button>
+            <button class="good" id="repayLoanBtn">Betal gjeld</button>
+          </div>
+          <div class="card">
+            <h3>Oppgrader frakken</h3>
+            <p class="muted" style="margin:0 0 10px;font-size:.85rem;line-height:1.45">Mer plass betyr flere oster og større profitt når du treffer et kupp.</p>
+            <button class="primary" id="upgradeCoatBtn">Kjøp større frakk (+10 plass)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="more-pane" id="more-rivals">
+      <div class="panel">
+        <h2>🏆 Lokal toppliste & NPC-rivaler <span class="hint">Levende konkurrenter</span></h2>
+        <div class="row" style="margin-bottom:12px">
+          <input id="playerNameInput" type="text" maxlength="20" placeholder="Ditt navn (f.eks. Doggis)" style="max-width:220px">
+          <button type="button" class="small primary" id="savePlayerNameBtn">Lagre navn</button>
+        </div>
+        <div id="rivalsLeaderboard" class="rival-list"></div>
+        <p class="muted" style="margin-top:12px;font-size:.82rem">Rivalene handler hver dag og kan drive opp eller presse ned priser i byene.</p>
+      </div>
+    </div>
+    <div class="more-pane" id="more-missions">
+      <div class="panel" style="margin-bottom:12px">
+        <h2>🎯 Rundemål <span class="hint" id="moreGoalsCount">0/3 klart</span></h2>
+        <div class="goals-list" id="moreGoalsList"></div>
       </div>
       <div class="panel">
-        <h2>Prestasjoner <span class="hint">Låses opp automatisk</span></h2>
-        <div id="achievementList" class="stack"></div>
+        <h2>Oppdragstavle <span class="hint">Maks 3 aktive samtidig</span></h2>
+        <div id="missionOffers" class="stack" style="margin-bottom:14px"></div>
+        <h2 style="margin-top:6px">Aktive oppdrag <span class="hint" id="activeMissionCount">0/3</span></h2>
+        <div id="activeMissions" class="stack"></div>
+      </div>
+    </div>
+    <div class="more-pane" id="more-rank">
+      <div class="panel" style="margin-bottom:12px">
+        <h2>🏛️ Arv (Meta-progressjon) <span class="hint" id="arvPointsLabel">0 Ryktepoeng</span></h2>
+        <p class="muted" style="margin:0 0 8px;font-size:.85rem;line-height:1.4">Fullfør 30-dagers runder for å tjene permanente Ryktepoeng og låse opp varige fordeler for alle fremtidige spill.</p>
+        <div class="arv-grid" id="arvGrid"></div>
+      </div>
+      <div class="grid">
+        <div class="panel">
+          <h2>Grader <span class="hint">Ranger etter formue og oppdrag</span></h2>
+          <div class="card" style="margin-bottom:10px">
+            <div class="muted">Din status</div>
+            <div style="font-size:1.3rem;font-weight:900;margin:6px 0" id="rankTitle">Gatekrabbe</div>
+            <div class="muted" id="rankDetail"></div>
+            <div class="row" style="margin-top:10px">
+              <button type="button" class="share-card-btn" id="shareResultMoreBtn">📋 Del resultat</button>
+            </div>
+          </div>
+          <div id="rankList" class="stack"></div>
+        </div>
+        <div class="panel">
+          <h2>Prestasjoner <span class="hint">Låses opp automatisk</span></h2>
+          <div id="achievementList" class="stack"></div>
+        </div>
       </div>
     </div>
   </div>
 
   <div class="footer-note">Fremdrift lagres automatisk i nettleseren (localStorage). Lykke til, osteselger.</div>
 </div>
+
+<nav class="bottom-nav" id="bottomNav" aria-label="Hovedmeny">
+  <button type="button" class="bnav-btn active" data-tab="market"><span class="bnav-ico">🛒</span><span>Marked</span></button>
+  <button type="button" class="bnav-btn" data-tab="bmw"><span class="bnav-ico">🚗</span><span>Doggis BMW</span></button>
+  <button type="button" class="bnav-btn" data-tab="casino"><span class="bnav-ico">🎰</span><span>Casino</span></button>
+  <button type="button" class="bnav-btn" data-tab="more"><span class="bnav-ico">📊</span><span>Mer</span><span class="bnav-badge hidden" id="moreTabBadge"></span></button>
+</nav>
 
 <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -787,15 +884,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   <div class="bmw-fs-top">
     <div class="bmw-fs-pills">
       <span class="bmw-pill">⭐ <span id="bmwScore">0</span></span>
+      <span class="bmw-pill mult" id="bmwMult">🔥 ×1.0</span>
       <span class="bmw-pill gold">🪙 <span id="bmwGold">0</span></span>
       <span class="bmw-pill pink">💃 <span id="bmwPassengers">0</span></span>
       <span class="bmw-pill" id="bmwLives">❤️</span>
       <span class="bmw-pill dame" id="bmwHudDame">🕶️ Ukjent</span>
     </div>
     <div class="bmw-fs-icons">
+      <button type="button" id="bmwCashOut" class="bmw-cashout-btn" aria-label="Cash out og sikre gevinst" title="Sikre gevinsten nå">💰 Ta 0 kr</button>
       <button type="button" id="bmwMuteBtn" class="bmw-icon-btn" aria-label="Lyd av/på" title="Lyd av/på">🔊</button>
       <button type="button" id="bmwPause" class="bmw-icon-btn" aria-label="Pause" title="Pause">⏸️</button>
-      <button type="button" id="bmwCashOut" class="bmw-icon-btn danger" aria-label="Avslutt og ta gevinst" title="Avslutt og ta gevinst">✕</button>
     </div>
   </div>
   <div class="bmw-fs-meters">
@@ -876,7 +974,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     {id:'prim', name:'Prim', min:150, max:550, avg:320},
     {id:'rakfisk', name:'Rakfisk', min:900, max:3000, avg:1800},
     {id:'lossnus', name:'Løssnus', min:250, max:850, avg:500},
-    {id:'luksuskaffe', name:'Luksuskaffe', min:400, max:1400, avg:820}
+    {id:'luksuskaffe', name:'Luksuskaffe', min:400, max:1400, avg:820},
+    {id:'farikal', name:'Ekte Fårikål-boks', min:180, max:520, avg:320},
+    {id:'kvikklunsj', name:'Kvikklunsj-pall', min:90, max:310, avg:185},
+    {id:'fjordvann', name:'Fjord-vann (Luksus)', min:1100, max:3200, avg:1950}
   ];
   const RANKS = [
     {name:'Gatekrabbe', minNet:0, minMissions:0},
@@ -912,6 +1013,67 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   const uid = () => 'm_' + Math.random().toString(36).slice(2,10) + Date.now().toString(36).slice(-4);
   const todayStr = () => new Date().toLocaleTimeString('no-NO', {hour:'2-digit', minute:'2-digit'});
 
+  // ===================== HAPTIKK, ARV (META) & NPC-RIVALER =====================
+  const LEGACY_KEY = 'brunost_wars_legacy_v1';
+  const ARV_PERKS = [
+    { id: 'start_cash', icon: '💰', name: 'Startkapital +10 %', cost: 15, desc: 'Start hver ny runde med +10 % ekstra kontanter.' },
+    { id: 'start_cap',  icon: '🎒', name: 'Lagerplass +5',      cost: 15, desc: 'Start hver ny runde med +5 ekstra frakk-plass.' },
+    { id: 'free_tip',   icon: '🕵️', name: '1 gratis start-tips', cost: 20, desc: 'Få 1 gratis markedstips i starten av hver runde.' },
+    { id: 'free_toll',  icon: '🚨', name: '1 gratis tollflukt',  cost: 25, desc: 'Slipp unna første tollkontroll gratis hver runde.' }
+  ];
+  const RIVAL_TEMPLATES = [
+    { id: 'bjorn', name: 'Blakke-Bjørn', icon: '🐻', goods: ['prim', 'gudbrandsdalsost'], vol: 0.14, note: 'Jakter billig prim over hele landet' },
+    { id: 'tina',  name: 'Toll-Tina',    icon: '🛃', goods: ['luksuskaffe', 'lossnus'],   vol: 0.11, note: 'Kjenner alle vaktene på kaia' },
+    { id: 'flues', name: 'Frøken Flues', icon: '🎰', goods: ['rakfisk', 'ekte_geitost'],  vol: 0.24, note: 'Svinger vilt mellom gull og grus' },
+    { id: 'lars',  name: 'Løkka-Lars',   icon: '☕', goods: ['luksuskaffe', 'flotemysost'], vol: 0.13, note: 'Smugler spesialkaffe fra Grünerløkka' }
+  ];
+  function vibrate(pattern) {
+    try { if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') navigator.vibrate(pattern); } catch (e) {}
+  }
+  function loadLegacy() {
+    const def = { points: 0, perks: {}, runsCompleted: 0, bestWorth: 0 };
+    try {
+      const raw = localStorage.getItem(LEGACY_KEY);
+      if (!raw) return def;
+      const p = JSON.parse(raw);
+      return {
+        points: Math.max(0, Math.floor(Number(p.points) || 0)),
+        perks: (p && p.perks && typeof p.perks === 'object') ? p.perks : {},
+        runsCompleted: Math.max(0, Math.floor(Number(p.runsCompleted) || 0)),
+        bestWorth: Math.max(0, Math.floor(Number(p.bestWorth) || 0))
+      };
+    } catch (e) { return def; }
+  }
+  function saveLegacy(leg) { try { localStorage.setItem(LEGACY_KEY, JSON.stringify(leg)); } catch (e) {} }
+  function buyArvPerk(id) {
+    const perk = ARV_PERKS.find(x => x.id === id);
+    if (!perk) return;
+    const leg = loadLegacy();
+    if (leg.perks[id]) return;
+    if (leg.points < perk.cost) { feedback('Trenger ' + (perk.cost - leg.points) + ' flere Ryktepoeng.', 'bad'); return; }
+    leg.points -= perk.cost;
+    leg.perks[id] = true;
+    saveLegacy(leg);
+    feedback('🏛️ Låste opp Arv-bonus: ' + perk.name + '! Gjelder fra neste nye runde.', 'good');
+    renderRank();
+  }
+  function defaultRivals(baseCash) {
+    const startW = Math.max(3000, Math.round((baseCash || 5000) * 0.95));
+    return RIVAL_TEMPLATES.map((t, i) => ({
+      id: t.id, name: t.name, icon: t.icon,
+      worth: Math.round(startW * (0.9 + i * 0.12)),
+      lastAction: t.note, city: CITIES[(i + 1) % CITIES.length]
+    }));
+  }
+  function ensureRivals(s) {
+    if (!Array.isArray(s.rivals) || s.rivals.length !== RIVAL_TEMPLATES.length) s.rivals = defaultRivals(s.cash || 5000);
+    return s.rivals;
+  }
+  function getDameSellBonusPct() {
+    if (!state || !state.bmw) return 1;
+    return getDameStatus(state.bmw.totalPassengers || 0).level;
+  }
+
   function defaultState() {
     return {
       version: 1,
@@ -929,8 +1091,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       inventory: Object.fromEntries(GOODS.map(g => [g.id, 0])),
       avgCost: Object.fromEntries(GOODS.map(g => [g.id, 0])),
       prices: {},
+      cityPrices: {},
+      tips: [],
+      rivals: defaultRivals(5000),
+      pendingDilemma: null,
+      freeTipsLeft: 0,
+      freeTollEscapeLeft: 0,
       missions: [],
-      stats: {missionsCompleted: 0, totalEarned: 0, totalTravel: 0, casinoWon: 0, casinoLost: 0},
+      stats: {missionsCompleted: 0, totalEarned: 0, totalSellProfit: 0, totalTravel: 0, casinoWon: 0, casinoLost: 0},
+      roundLadies: 0,
+      roundGoalsDone: {},
       achievements: {},
       log: [],
       gameOver: false,
@@ -949,7 +1119,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         totalPassengers: 0,
         totalEscapes: 0,
         totalCashEarned: 0,
-        paint: 'oslo_svart'
+        paint: 'oslo_svart',
+        model: 'e36',
+        ownedModels: { e36: true }
       }
     };
   }
@@ -962,18 +1134,28 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     base.difficulty = diff;
     base.mode = mode;
     base.maxDays = mode === 'inf' ? Infinity : 30;
-    base.cash = d.startCash;
+    const leg = loadLegacy();
+    base.cash = Math.round(d.startCash * (leg.perks.start_cash ? 1.10 : 1.0));
     base.debt = d.startDebt;
+    base.capacity = 100 + (leg.perks.start_cap ? 5 : 0);
+    base.freeTipsLeft = leg.perks.free_tip ? 1 : 0;
+    base.freeTollEscapeLeft = leg.perks.free_toll ? 1 : 0;
     base.city = 'Oslo';
     base.log = [];
-    base.prices = rollPrices('Oslo', diff);
+    base.cityPrices = initAllCityPrices(diff);
+    base.cityPrices['Oslo']._seenDay = 1;
+    base.prices = base.cityPrices['Oslo'];
     base.lastPriceCity = 'Oslo';
+    base.tips = [];
+    base.rivals = defaultRivals(base.cash);
+    base.pendingDilemma = null;
     ensureInitialOffers(base);
     addLog(base, `Ny runde startet (${d.label}, ${mode === 'inf' ? 'uendelig' : '30 dager'}). Lykke til i ${base.city}.`, 'warn');
     return base;
   }
   function save() {
     checkAchievements();
+    checkRoundGoals();
     syncGarageMirror();
     try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch (e) { /* ignore */ }
   }
@@ -1022,17 +1204,32 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       totalPassengers: Math.max(0, Math.floor(Number(rawBmw.totalPassengers) || 0)),
       totalEscapes: Math.max(0, Math.floor(Number(rawBmw.totalEscapes) || 0)),
       totalCashEarned: Math.max(0, Math.floor(Number(rawBmw.totalCashEarned) || 0)),
-      paint: (typeof rawBmw.paint === 'string' && BMW_PAINTS.some(p => p.id === rawBmw.paint)) ? rawBmw.paint : 'oslo_svart'
+      paint: (typeof rawBmw.paint === 'string' && BMW_PAINTS.some(p => p.id === rawBmw.paint)) ? rawBmw.paint : 'oslo_svart',
+      model: (typeof rawBmw.model === 'string' && BMW_MODELS.some(m => m.id === rawBmw.model)) ? rawBmw.model : 'e36',
+      ownedModels: Object.assign({ e36: true }, (rawBmw.ownedModels && typeof rawBmw.ownedModels === 'object') ? rawBmw.ownedModels : {})
     };
+    if (!out.bmw.ownedModels[out.bmw.model]) out.bmw.model = 'e36';
+    out.stats.totalSellProfit = Math.max(0, Math.floor(Number(out.stats.totalSellProfit) || 0));
+    out.roundLadies = Math.max(0, Math.floor(Number(s.roundLadies) || 0));
+    out.roundGoalsDone = (s.roundGoalsDone && typeof s.roundGoalsDone === 'object') ? Object.assign({}, s.roundGoalsDone) : {};
     migrateEmpire(out, s);
     out.heat = Math.round(clamp(Number(out.heat) || 0, 0, 100));
     out.reputation = clamp(Number(out.reputation) || 0, 0, 100);
     const cc = Math.floor(Number(out.coinCard));
     out.coinCard = (cc >= 2 && cc <= 9) ? cc : rand(2, 9);
-    if (!out.prices || !out.lastPriceCity || GOODS.some(g => !out.prices[g.id])) {
-      out.prices = rollPrices(out.city, out.difficulty);
-      out.lastPriceCity = out.city;
+    if (!out.cityPrices || typeof out.cityPrices !== 'object' || CITIES.some(c => !out.cityPrices[c] || GOODS.some(g => !out.cityPrices[c][g.id]))) {
+      const freshCities = initAllCityPrices(out.difficulty);
+      if (out.prices && out.city && !GOODS.some(g => !out.prices[g.id])) freshCities[out.city] = out.prices;
+      out.cityPrices = freshCities;
     }
+    out.cityPrices[out.city]._seenDay = out.cityPrices[out.city]._seenDay || out.day || 1;
+    out.prices = out.cityPrices[out.city];
+    out.lastPriceCity = out.city;
+    if (!Array.isArray(out.tips)) out.tips = [];
+    ensureRivals(out);
+    if (!out.pendingDilemma || typeof out.pendingDilemma !== 'object') out.pendingDilemma = null;
+    out.freeTipsLeft = Math.max(0, Math.floor(Number(out.freeTipsLeft) || 0));
+    out.freeTollEscapeLeft = Math.max(0, Math.floor(Number(out.freeTollEscapeLeft) || 0));
     return out;
   }
 
@@ -1092,44 +1289,174 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     if (heat >= 25) return 'Lunken. Noen kikker.';
     return 'Lav profil';
   }
+  const CITY_BIAS = {
+    'Oslo': {luksuskaffe:1.08, lossnus:1.05, prim:0.95},
+    'Bergen': {rakfisk:1.10, gudbrandsdalsost:0.94},
+    'Trondheim': {lossnus:1.08, flotemysost:0.94},
+    'Stavanger': {luksuskaffe:1.12, ekte_geitost:1.05},
+    'Tromsø': {rakfisk:1.12, prim:1.08},
+    'Kristiansand': {flotemysost:1.05, luksuskaffe:0.95}
+  };
+  const CITY_MOODS = [
+    'prisene driver rolig gjennom gata',
+    'rolig dag, gode marginer for den som husker priser',
+    'ryktene går fortere enn varen',
+    'noen hvisker om mangel nordpå',
+    'markedet lukter ost og muligheter'
+  ];
   function rollPrices(city, difficulty) {
-    const d = DIFFICULTY[difficulty || state.difficulty];
     const out = {};
-    const cityBias = {
-      'Oslo': {luksuskaffe:1.1, lossnus:1.05, prim:0.95},
-      'Bergen': {rakfisk:1.15, gudbrandsdalsost:0.95},
-      'Trondheim': {lossnus:1.1, flotemysost:0.95},
-      'Stavanger': {luksuskaffe:1.2, ekte_geitost:1.05},
-      'Tromsø': {rakfisk:1.2, prim:1.1},
-      'Kristiansand': {flotemysost:1.05, luksuskaffe:0.95}
-    };
     for (const g of GOODS) {
-      const bias = (cityBias[city] && (cityBias[city][g.id] || 1)) || 1;
-      let price = g.avg * bias * (0.75 + Math.random() * 0.7) * d.priceVol;
-      price = clamp(price, g.min, g.max);
-      // occasional special events
-      let special = null;
-      const roll = Math.random();
-      if (roll < 0.10) {
-        price = clamp(g.min * (0.85 + Math.random() * 0.15), g.min * 0.7, g.max);
-        special = 'kupp';
-      } else if (roll > 0.92) {
-        price = clamp(g.max * (0.95 + Math.random() * 0.15), g.min, g.max * 1.2);
-        special = 'dyrt';
-      }
-      out[g.id] = {price: Math.round(price), special};
+      const bias = (CITY_BIAS[city] && (CITY_BIAS[city][g.id] || 1)) || 1;
+      let price = g.avg * bias * (0.85 + Math.random() * 0.40);
+      price = clamp(price, Math.round(g.avg * 0.80), Math.round(g.avg * 1.28));
+      out[g.id] = { price: Math.round(price), special: null, trendDays: 0 };
     }
-    // city mood text
-    out._mood = pick([
-      'prisene hopper som en stresset geit',
-      'rolig dag, mistenksomt rolig',
-      'ryktene går fortere enn varen',
-      'noen hvisker om toll i fjæra',
-      'markedet lukter ost og muligheter'
-    ]);
+    out._mood = pick(CITY_MOODS);
+    out._seenDay = 0;
     return out;
   }
-
+  function seedCityTrend(cityPrices, city, goodId, kind, days) {
+    const g = GOODS.find(x => x.id === goodId) || pick(GOODS);
+    const entry = cityPrices[city][g.id];
+    const d = days || rand(2, 3);
+    if (kind === 'kupp') {
+      entry.price = Math.round(clamp(g.avg * (0.64 + Math.random() * 0.14), g.min * 0.85, g.avg * 0.82));
+      entry.special = 'kupp';
+      entry.trendDays = d;
+    } else {
+      entry.price = Math.round(clamp(g.avg * (1.36 + Math.random() * 0.22), g.avg * 1.30, g.max * 1.15));
+      entry.special = 'mangel';
+      entry.trendDays = d;
+    }
+    return { city, good: g, kind: entry.special, price: entry.price, days: d };
+  }
+  function ensureActiveTrends(cityPrices) {
+    let active = 0;
+    for (const c of CITIES) for (const g of GOODS) if (cityPrices[c][g.id].trendDays > 0) active++;
+    let guard = 0;
+    while (active < 3 && guard < 12) {
+      guard++;
+      const c = pick(CITIES), g = pick(GOODS);
+      if (cityPrices[c][g.id].trendDays > 0) continue;
+      seedCityTrend(cityPrices, c, g.id, Math.random() < 0.5 ? 'kupp' : 'mangel', rand(2, 3));
+      active++;
+    }
+  }
+  function initAllCityPrices(difficulty) {
+    const all = {};
+    for (const c of CITIES) all[c] = rollPrices(c, difficulty);
+    ensureActiveTrends(all);
+    return all;
+  }
+  function driftAllCityPrices() {
+    if (!state.cityPrices) state.cityPrices = initAllCityPrices(state.difficulty);
+    for (const c of CITIES) {
+      const cp = state.cityPrices[c];
+      for (const g of GOODS) {
+        const item = cp[g.id];
+        const bias = (CITY_BIAS[c] && (CITY_BIAS[c][g.id] || 1)) || 1;
+        const target = g.avg * bias;
+        if (item.trendDays > 0) {
+          item.trendDays -= 1;
+          item.price = Math.round(item.price * (0.97 + Math.random() * 0.06));
+          if (item.trendDays <= 0) item.special = null;
+        } else {
+          const pull = (target - item.price) * 0.28;
+          const step = target * ((Math.random() - 0.5) * 0.14);
+          item.price = Math.round(clamp(item.price + pull + step, g.avg * 0.85, g.avg * 1.25));
+          item.special = null;
+        }
+      }
+      cp._mood = pick(CITY_MOODS);
+    }
+    ensureActiveTrends(state.cityPrices);
+    state.tips = (state.tips || []).filter(t => t.expiresDay >= state.day);
+    state.cityPrices[state.city]._seenDay = state.day;
+    state.prices = state.cityPrices[state.city];
+    state.lastPriceCity = state.city;
+  }
+  function tipCost() {
+    if (state && state.freeTipsLeft > 0) return 0;
+    return hasCrew('speider') ? 250 : 500;
+  }
+  function buyMarketTip() {
+    if (modalOpen || state.gameOver) return;
+    const cost = tipCost();
+    if (cost > 0 && state.cash < cost) {
+      addLog(state, 'Du trenger ' + fmt(cost) + ' for å kjøpe et markedstips.', 'bad');
+      render(); return;
+    }
+    const candidates = [];
+    for (const c of CITIES) {
+      if (c === state.city) continue;
+      for (const g of GOODS) {
+        const it = state.cityPrices[c][g.id];
+        if (it.trendDays > 0 && (it.special === 'kupp' || it.special === 'mangel')) {
+          const already = (state.tips || []).some(t => t.city === c && t.goodId === g.id && t.expiresDay >= state.day);
+          if (!already) candidates.push({ city: c, good: g, item: it });
+        }
+      }
+    }
+    let chosen = candidates.length ? pick(candidates) : null;
+    if (!chosen) {
+      const other = pick(CITIES.filter(c => c !== state.city));
+      const g = pick(GOODS);
+      seedCityTrend(state.cityPrices, other, g.id, Math.random() < 0.5 ? 'mangel' : 'kupp', rand(2, 3));
+      chosen = { city: other, good: g, item: state.cityPrices[other][g.id] };
+    }
+    if (cost === 0 && state.freeTipsLeft > 0) state.freeTipsLeft -= 1;
+    else state.cash -= cost;
+    const { city, good, item } = chosen;
+    const pct = Math.round(((item.price - good.avg) / good.avg) * 100);
+    const days = Math.max(1, item.trendDays);
+    const text = item.special === 'mangel'
+      ? (city + ' har MANGEL på ' + good.name.toLowerCase() + ' i ' + days + ' dager – selges for ' + fmt(item.price) + ' (+' + Math.abs(pct) + ' %)!')
+      : (city + ' har KUPP på ' + good.name.toLowerCase() + ' i ' + days + ' dager – kun ' + fmt(item.price) + ' (' + pct + ' %)!');
+    state.tips = (state.tips || []).filter(t => !(t.city === city && t.goodId === good.id));
+    state.tips.unshift({ city, goodId: good.id, goodName: good.name, kind: item.special, price: item.price, expiresDay: state.day + days, text });
+    if (state.tips.length > 5) state.tips.length = 5;
+    addLog(state, '🕵️ Markedstips: ' + text, 'good');
+    save(); render();
+  }
+  function advanceRivals() {
+    const rivals = ensureRivals(state);
+    const diffScale = state.difficulty === 'hard' ? 1.25 : state.difficulty === 'lett' ? 0.85 : 1.0;
+    for (const r of rivals) {
+      const tpl = RIVAL_TEMPLATES.find(x => x.id === r.id) || RIVAL_TEMPLATES[0];
+      const swing = (Math.random() - 0.34) * tpl.vol * 2;
+      const baseGain = Math.round((700 + state.day * 220) * diffScale);
+      const delta = Math.round(r.worth * swing + baseGain * (0.4 + Math.random() * 0.9));
+      r.worth = Math.max(1500, r.worth + delta);
+      r.city = pick(CITIES);
+    }
+    if (Math.random() < 0.50) {
+      const r = pick(rivals);
+      const tpl = RIVAL_TEMPLATES.find(x => x.id === r.id) || RIVAL_TEMPLATES[0];
+      const targetCity = pick(CITIES);
+      const g = GOODS.find(x => x.id === pick(tpl.goods)) || pick(GOODS);
+      if (Math.random() < 0.58) {
+        seedCityTrend(state.cityPrices, targetCity, g.id, 'mangel', 2);
+        r.lastAction = 'Kjøpte opp ' + g.name.toLowerCase() + ' i ' + targetCity;
+        addLog(state, r.icon + ' ' + r.name + ' kjøpte opp ' + g.name.toLowerCase() + ' i ' + targetCity + ' – prisen skjøt i været!', 'warn');
+      } else {
+        seedCityTrend(state.cityPrices, targetCity, g.id, 'kupp', 2);
+        r.lastAction = 'Dumpet ' + g.name.toLowerCase() + ' i ' + targetCity;
+        addLog(state, r.icon + ' ' + r.name + ' dumpet ' + g.name.toLowerCase() + ' i ' + targetCity + ' – priskupp!', 'good');
+      }
+      if (targetCity === state.city) state.prices = state.cityPrices[state.city];
+    }
+  }
+  function maybePickpocket(city) {
+    if (state.cash <= 15000) return;
+    const chance = state.cash > 40000 ? 0.32 : 0.22;
+    if (Math.random() < chance) {
+      const stolen = Math.max(500, Math.round(state.cash * (0.10 + Math.random() * 0.10)));
+      state.cash = Math.max(0, state.cash - stolen);
+      addLog(state, '🚨 Lommetyv på stasjonen i ' + city + '! Du mistet ' + fmt(stolen) + ' fra lomma. Sett penger i banken for 100 % trygghet!', 'bad');
+      vibrate(90);
+    }
+  }
   function ensureInitialOffers(s) {
     const diff = DIFFICULTY[s.difficulty];
     const hasOffer = s.missions.some(m => m.status === 'offer');
@@ -1368,32 +1695,29 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     state.stats.totalTravel += 1;
     empireNewDay();
 
-    // daily debt interest
+    // daily debt interest (4% per day)
     if (state.debt > 0) {
-      const rate = 0.08;
-      const interest = Math.ceil(state.debt * rate);
+      const interest = Math.ceil(state.debt * 0.04);
       state.debt += interest;
-      addLog(state, `Renter tikker: gjelden økte med ${fmt(interest)}.`, 'bad');
+      addLog(state, 'Renter (4 %): gjelden økte med ' + fmt(interest) + '.', 'bad');
     }
-
-    // natural heat decay
     state.heat = Math.round(clamp(state.heat - (3 * DIFFICULTY[state.difficulty].heatDrop), 0, 100));
-
-    // new prices for destination
-    state.prices = rollPrices(city, state.difficulty);
-    state.lastPriceCity = city;
-    addLog(state, `Du reiste fra ${from} til ${city}. Markedet er nytt.`, '');
-
-    // random market event flavor
+    driftAllCityPrices();
+    advanceRivals();
+    addLog(state, 'Du reiste fra ' + from + ' til ' + city + '. Prisene oppdatert.', '');
+    maybePickpocket(city);
     marketEvent(city);
-
     failExpiredMissions();
     maybeGenerateMissionOffers();
 
     // Toll check
     const finishTravel = () => { if (needsEscape) startTollEscape(() => afterTravelEvents(city)); else afterTravelEvents(city); };
     const toll = rollTollCheck(city);
-    if (toll) {
+    if (toll && state.freeTollEscapeLeft > 0) {
+      state.freeTollEscapeLeft -= 1;
+      addLog(state, '🚨 Arv-bonus brukt! Du gled rett forbi tollkontrollen i ' + city + ' uten bot.', 'good');
+      finishTravel();
+    } else if (toll) {
       state.pendingToll = toll;
       save();
       showTollModal(toll, finishTravel);
@@ -1407,20 +1731,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     state.day += 1;
     empireNewDay();
     if (state.debt > 0) {
-      const interest = Math.ceil(state.debt * 0.08);
+      const interest = Math.ceil(state.debt * 0.04);
       state.debt += interest;
-      addLog(state, `En dag gikk. Rentene la på ${fmt(interest)} gjeld.`, 'bad');
+      addLog(state, 'En dag gikk. Rentene (4 %) la på ' + fmt(interest) + ' gjeld.', 'bad');
     }
     state.heat = Math.round(clamp(state.heat - (5 * DIFFICULTY[state.difficulty].heatDrop), 0, 100));
-    state.prices = rollPrices(state.city, state.difficulty);
-    state.lastPriceCity = state.city;
-    addLog(state, `Du holdt lav profil i ${state.city} en dag.`, '');
+    driftAllCityPrices();
+    advanceRivals();
+    addLog(state, 'Du holdt lav profil i ' + state.city + ' en dag.', '');
     failExpiredMissions();
     maybeGenerateMissionOffers();
     checkEndCondition();
     save(); render();
   }
-
   function marketEvent(city) {
     const roll = Math.random();
     if (roll < 0.12) {
@@ -1606,121 +1929,75 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   }
 
   function afterTravelEvents(city) {
-    // 28% chance for dilemma per travel
     if (!(state.mode === '30' && state.day > 30) && Math.random() < 0.28) {
-      showDilemma(() => {
-        checkEndCondition();
-        save(); render();
-      });
-      return;
+      triggerInlineDilemma(city);
     }
     checkEndCondition();
     save(); render();
   }
-
-  function showDilemma(onDone) {
-    const dilemmas = [
-      {
-        title: 'Ung gutt lurt av falsk snus-forhandler',
-        body: `<p>En ung gutt står på hjørnet i ${state.city} med tårer i øynene. Han har brukt sparepengene på "luksussnus" som viste seg å være teposer med grus.</p><p>Hva gjør du?</p>`,
-        choices: [
-          {label:'Hjelp ham (+6 rykte, −3 000 kr)', className:'primary', effect: () => {
-            if (state.cash < 3000) {
-              // allow going into negative? no, clamp to 0 and add debt
-              const missing = 3000 - state.cash;
-              state.cash = 0; state.debt += missing;
-              addLog(state, `Du dekket gutten, men måtte ta ${fmt(missing)} på gjeld.`, 'warn');
-            } else {
-              state.cash -= 3000;
-            }
-            state.reputation = clamp(state.reputation + 6, 0, 100);
-            addLog(state, 'Du hjalp gutten som ble lurt. Gata husker sånt. (+6 rykte, -3 000 kr)', 'good');
-          }},
-          {label:'Gå forbi (0)', className:'ghost', effect: () => {
-            addLog(state, 'Du gikk forbi gutten. Ingen endring, men du kjenner det litt.', '');
-          }}
-        ]
-      },
-      {
-        title: 'Drikkekonkurranse på vertshuset',
-        body: `<p>Vertshuset i ${state.city} brøler. En lokal helt utfordrer deg til drikkekonkurranse. Publikum vil ha show.</p><p>Hva gjør du?</p>`,
-        choices: [
-          {label:'Drikk dem under bordet (+5 rykte, −2 000 kr, +3 heat)', className:'primary', effect: () => {
-            if (state.cash >= 2000) state.cash -= 2000; else { state.debt += (2000 - state.cash); state.cash = 0; }
-            state.reputation = clamp(state.reputation + 5, 0, 100);
-            state.heat = clamp(state.heat + 3, 0, 100);
-            addLog(state, 'Du vant drikkekonkurransen. Folket jubler, politiet rynker på nesen. (+5 rykte, -2 000 kr, +3 heat)', 'good');
-          }},
-          {label:'Bestill melk (−3 rykte)', className:'ghost', effect: () => {
-            state.reputation = clamp(state.reputation - 3, 0, 100);
-            addLog(state, 'Du bestilte melk. Publikum buet. (-3 rykte)', 'bad');
-          }}
-        ]
-      },
-      {
-        title: 'Annen smugler i trøbbel med tollen',
-        body: `<p>En annen smugler får panikk når tollen nærmer seg. Han ser på deg med "vi-er-i-samme-bransje"-øyne.</p><p>Hva gjør du?</p>`,
-        choices: [
-          {label:'Skjul pakken, led tollen på ville veier (+8 rykte, +4 heat)', className:'primary', effect: () => {
-            state.reputation = clamp(state.reputation + 8, 0, 100);
-            state.heat = clamp(state.heat + 4, 0, 100);
-            addLog(state, 'Du ledet tollen på ville veier. Smugleren skylder deg en tjeneste. (+8 rykte, +4 heat)', 'good');
-          }},
-          {label:'Stikk og lat som ingenting (−2 rykte)', className:'ghost', effect: () => {
-            state.reputation = clamp(state.reputation - 2, 0, 100);
-            addLog(state, 'Du stakk av. Gata så det. (-2 rykte)', 'bad');
-          }}
-        ]
-      },
-      {
-        title: 'Vertshusholder vil ha en uautorisert selger skremt bort',
-        body: `<p>Vertshusholderen i ${state.city} er lei av en uautorisert selger som tar kundene hans. Han nikker mot deg: "Kan du fikse det?"</p><p>Hva gjør du?</p>`,
-        choices: [
-          {label:'Skrem ham bort (+5 rykte, +2 000 kr, +6 heat)', className:'primary', effect: () => {
-            state.cash += 2000;
-            state.reputation = clamp(state.reputation + 5, 0, 100);
-            state.heat = clamp(state.heat + 6, 0, 100);
-            addLog(state, 'Du skremte bort selgeren. Vertshusholderen betalte kontant. (+5 rykte, +2 000 kr, +6 heat)', 'good');
-          }},
-          {label:'Nekt — «du selger ikke vold» (−4 rykte)', className:'ghost', effect: () => {
-            state.reputation = clamp(state.reputation - 4, 0, 100);
-            addLog(state, 'Du nektet. "Jeg selger ost, ikke vold." (-4 rykte)', 'bad');
-          }}
-        ]
-      },
-      {
-        title: 'Bestemor Bergit trenger medisiner fra apoteket',
-        body: `<p>Bestemor Bergit står og fryser utenfor apoteket. Hun trenger medisiner, men rekker ikke køen før bussen går.</p><p>Hva gjør du?</p>`,
-        choices: [
-          {label:'Hent dem på vei (+4 rykte, −1 000 kr)', className:'primary', effect: () => {
-            if (state.cash >= 1000) state.cash -= 1000; else { state.debt += (1000 - state.cash); state.cash = 0; }
-            state.reputation = clamp(state.reputation + 4, 0, 100);
-            addLog(state, 'Du hentet medisiner til Bestemor Bergit. Hun kaller deg "en snill unge". (+4 rykte, -1 000 kr)', 'good');
-          }},
-          {label:'Du har booket Flues Casino (−1 rykte)', className:'ghost', effect: () => {
-            state.reputation = clamp(state.reputation - 1, 0, 100);
-            addLog(state, 'Du prioriterte Flues Casino. Bestemor Bergit husker alt. (-1 rykte)', 'bad');
-          }}
-        ]
-      }
-    ];
-
-    const d = pick(dilemmas);
-    showModal({
-      title: d.title,
-      bodyHTML: d.body,
-      meta: 'Dilemma: velg ett alternativ. Effekten skjer umiddelbart.',
-      choices: d.choices.map(c => ({
-        label: c.label,
-        className: c.className,
-        onClick: () => {
-          c.effect();
-          closeModal();
-          checkAchievements();
-          onDone && onDone();
-        }
-      }))
-    });
+  const INLINE_DILEMMAS = [
+    {
+      id: 'snus_boy', title: 'Ung gutt lurt av falsk snus-forhandler',
+      text: (c) => 'En ung gutt i ' + c + ' ble lurt for sparepengene på falsk snus.',
+      a: { label: 'Hjelp (−3 000 kr, +6 rykte)', cls: 'primary', run: () => {
+        if (state.cash < 3000) { state.debt += (3000 - state.cash); state.cash = 0; } else state.cash -= 3000;
+        state.reputation = clamp(state.reputation + 6, 0, 100);
+        addLog(state, 'Du hjalp gutten som ble lurt. Gata husker sånt. (+6 rykte, −3 000 kr)', 'good');
+      }},
+      b: { label: 'Gå forbi', cls: 'ghost', run: () => { addLog(state, 'Du gikk forbi gutten.', ''); } }
+    },
+    {
+      id: 'pub_drink', title: 'Utfordring på vertshuset',
+      text: (c) => 'En lokal helt på vertshuset i ' + c + ' utfordrer deg foran hele puben.',
+      a: { label: 'Ta utfordringen (−2 000 kr, +5 rykte, +3 heat)', cls: 'primary', run: () => {
+        if (state.cash >= 2000) state.cash -= 2000; else { state.debt += (2000 - state.cash); state.cash = 0; }
+        state.reputation = clamp(state.reputation + 5, 0, 100);
+        state.heat = clamp(state.heat + 3, 0, 100);
+        addLog(state, 'Du vant pub-utfordringen! (+5 rykte, −2 000 kr, +3 heat)', 'good');
+      }},
+      b: { label: 'Bestill melk (−3 rykte)', cls: 'ghost', run: () => { state.reputation = clamp(state.reputation - 3, 0, 100); addLog(state, 'Du bestilte melk. Publikum buet. (−3 rykte)', 'bad'); } }
+    },
+    {
+      id: 'smuggler_help', title: 'Annen smugler i trøbbel med tollen',
+      text: () => 'En annen smugler får panikk når tollen nærmer seg og ber om avledning.',
+      a: { label: 'Led tollen bort (+8 rykte, +4 heat)', cls: 'primary', run: () => {
+        state.reputation = clamp(state.reputation + 8, 0, 100);
+        state.heat = clamp(state.heat + 4, 0, 100);
+        addLog(state, 'Du ledet tollen på ville veier. (+8 rykte, +4 heat)', 'good');
+      }},
+      b: { label: 'Stikk unna (−2 rykte)', cls: 'ghost', run: () => { state.reputation = clamp(state.reputation - 2, 0, 100); addLog(state, 'Du stakk av. Gata så det. (−2 rykte)', 'bad'); } }
+    },
+    {
+      id: 'innkeeper', title: 'Vertshusholder trenger hjelp',
+      text: (c) => 'Vertshusholderen i ' + c + ' tilbyr kontanter for å skremme bort en frekk konkurrent.',
+      a: { label: 'Skrem ham bort (+2 000 kr, +5 rykte, +6 heat)', cls: 'primary', run: () => {
+        state.cash += 2000; state.reputation = clamp(state.reputation + 5, 0, 100); state.heat = clamp(state.heat + 6, 0, 100);
+        addLog(state, 'Du skremte bort konkurrenten. (+2 000 kr, +5 rykte, +6 heat)', 'good');
+      }},
+      b: { label: 'Nekt (−4 rykte)', cls: 'ghost', run: () => { state.reputation = clamp(state.reputation - 4, 0, 100); addLog(state, 'Du nektet. «Jeg selger ost, ikke vold.» (−4 rykte)', 'bad'); } }
+    },
+    {
+      id: 'grandma', title: 'Bestemor Bergit ved apoteket',
+      text: () => 'Bestemor Bergit fryser utenfor apoteket og rekker ikke køen før bussen går.',
+      a: { label: 'Hent medisiner (−1 000 kr, +4 rykte)', cls: 'primary', run: () => {
+        if (state.cash >= 1000) state.cash -= 1000; else { state.debt += (1000 - state.cash); state.cash = 0; }
+        state.reputation = clamp(state.reputation + 4, 0, 100);
+        addLog(state, 'Du hjalp Bestemor Bergit. (+4 rykte, −1 000 kr)', 'good');
+      }},
+      b: { label: 'Gå til Flues Casino (−1 rykte)', cls: 'ghost', run: () => { state.reputation = clamp(state.reputation - 1, 0, 100); addLog(state, 'Du prioriterte Flues Casino. (−1 rykte)', 'bad'); } }
+    }
+  ];
+  function triggerInlineDilemma(city) {
+    const d = pick(INLINE_DILEMMAS);
+    state.pendingDilemma = { id: d.id, city: city || state.city };
+  }
+  function resolveInlineDilemma(choiceKey) {
+    if (!state || !state.pendingDilemma) return;
+    const d = INLINE_DILEMMAS.find(x => x.id === state.pendingDilemma.id);
+    state.pendingDilemma = null;
+    if (d) (choiceKey === 'a' ? d.a : d.b).run();
+    checkAchievements();
+    save(); render();
   }
   // --- Trading ---
   function buy(goodId, qty) {
@@ -1746,6 +2023,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     state.inventory[goodId] = newQty;
     state.cash -= cost;
     state.heat = clamp(state.heat + (actual >= 10 ? 1 : 0), 0, 100);
+    sound('coin');
     addLog(state, `Kjøpte ${actual} ${g.name.toLowerCase()} for ${fmt(cost)}.`, '');
     save(); render();
   }
@@ -1766,7 +2044,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     state.cash += revenue;
     state.stats.totalEarned += revenue;
     const profit = (price - avg) * actual;
-    if (profit > 0) addLog(state, `Solgte ${actual} ${g.name.toLowerCase()} for ${fmt(revenue)} (fortjeneste ca ${fmt(profit)}).`, 'good');
+    if (profit > 0) {
+      state.stats.totalSellProfit = (state.stats.totalSellProfit || 0) + Math.round(profit);
+      vibrate(12);
+      sound('kaching');
+      addLog(state, 'Solgte ' + actual + ' ' + g.name.toLowerCase() + ' for ' + fmt(revenue) + ' (fortjeneste ca ' + fmt(profit) + ').', 'good');
+    }
     else addLog(state, `Solgte ${actual} ${g.name.toLowerCase()} for ${fmt(revenue)}.`, profit < 0 ? 'bad' : '');
     if (revenue >= 15000) state.heat = clamp(state.heat + 1, 0, 100);
     checkAchievements();
@@ -1853,62 +2136,6 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     if (amount > state.cash) { addLog(state, 'Du har ikke så mye kontanter.', 'bad'); renderLog(); return false; }
     return true;
   }
-  function playDice() {
-    if (modalOpen || state.gameOver) return;
-    const bet = getBet('diceBet');
-    if (!canBet(bet)) return;
-    const player = rand(1,6);
-    const house = rand(1,6);
-    let msg = `Du kastet 🎲 ${player}. Huset kastet 🎲 ${house}. `;
-    if (player > house) {
-      const win = bet;
-      state.cash += win;
-      state.stats.casinoWon += win;
-      state.heat = clamp(state.heat + 1, 0, 100);
-      msg += `Du vant ${fmt(win)}!`;
-      addLog(state, `Terningduell: vant ${fmt(win)}.`, 'good');
-    } else if (player < house) {
-      state.cash -= bet;
-      state.stats.casinoLost += bet;
-      msg += `Du tapte ${fmt(bet)}.`;
-      addLog(state, `Terningduell: tapte ${fmt(bet)}.`, 'bad');
-    } else {
-      msg += `Lik! Du får tilbake ${fmt(bet)}.`;
-      addLog(state, 'Terningduell: likt, pengene tilbake.', '');
-    }
-    el('diceResult').textContent = msg;
-    checkAchievements(); save(); render();
-  }
-
-  function playHighLow(choice) {
-    if (modalOpen || state.gameOver) return;
-    const bet = getBet('coinBet');
-    if (!canBet(bet)) return;
-    const first = state.coinCard || 5;
-    let second = rand(1,10);
-    while (second === first) second = rand(1,10);
-    const higher = second > first;
-    const win = (choice === 'high' && higher) || (choice === 'low' && !higher);
-    const chance = (choice === 'high' ? 10 - first : first - 1) / 9;
-    const prize = Math.max(1, Math.round(bet * (0.95 / chance - 1)));
-    state.coinCard = rand(2,9);
-    let msg = `Huset viser ${first}. Du tippet ${choice === 'high' ? 'høyere' : 'lavere'}. Neste tall ble ${second}. `;
-    if (win) {
-      state.cash += prize;
-      state.stats.casinoWon += prize;
-      state.heat = clamp(state.heat + 1, 0, 100);
-      msg += `Du vant ${fmt(prize)}!`;
-      addLog(state, `Høy/Lav: vant ${fmt(prize)}.`, 'good');
-    } else {
-      state.cash -= bet;
-      state.stats.casinoLost += bet;
-      msg += `Du tapte ${fmt(bet)}.`;
-      addLog(state, `Høy/Lav: tapte ${fmt(bet)}.`, 'bad');
-    }
-    el('coinResult').textContent = msg;
-    checkAchievements(); save(); render();
-  }
-  // --- Achievements / rank / end ---
   function checkAchievements() {
     const unlock = (id) => {
       if (!state.achievements[id]) {
@@ -1948,6 +2175,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
   function endGame(reason) {
     state.gameOver = true;
+    if (state.mode === '30' && !state.legacyAwarded) {
+      const net = Math.max(0, netWorth());
+      const pts = Math.max(10, Math.round(net / 15000) + Math.round((state.reputation || 0) / 10) + (state.stats.missionsCompleted || 0) * 3);
+      const leg = loadLegacy();
+      leg.points += pts;
+      leg.runsCompleted += 1;
+      if (net > leg.bestWorth) leg.bestWorth = net;
+      saveLegacy(leg);
+      state.legacyAwarded = pts;
+    }
     save(); render();
     showEndModal(reason);
   }
@@ -1969,12 +2206,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         try { localStorage.setItem(key, String(net)); } catch (e) {}
       }
       lines.push(`<p>🏆 Rekord (${DIFFICULTY[state.difficulty].label}): <strong>${fmt(Number(best))}</strong></p>`);
+      if (state.legacyAwarded) lines.push('<p>🏛️ Arv-belønning: <strong>+' + state.legacyAwarded + ' Ryktepoeng</strong> (bruk dem under Mer → Grader & Arv)!</p>');
     }
     showModal({
       title: 'Slutt på runden',
       bodyHTML: lines.join(''),
       meta: 'Start et nytt spill for å prøve igjen. Fremdriften din er lagret.',
       choices: [
+        {label:'📋 Del resultat', className:'share-card-btn', onClick: () => { shareResultCard(); }},
         {label:'Start nytt spill', className:'primary', onClick: () => { closeModal(); startNewGame(); }},
         {label:'Bli på skjermen', className:'ghost', onClick: () => { closeModal(); render(); }}
       ]
@@ -1988,8 +2227,6 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     // ensure select values reflect state
     el('difficultySelect').value = state.difficulty;
     el('modeSelect').value = state.mode;
-    setText('diceResult', 'Klar når du er.');
-    setText('coinResult', 'Klar når du er.');
     setText('slotResult', 'Prøv lykken.');
     checkAchievements();
     save();
@@ -2019,7 +2256,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       escapeObstacles=escapeObstacles.filter(o=>{if(o.y>road.clientHeight+5){o.node.remove();return false;}return true;});
       if(elapsed>=10000){finish(true);return;} escapeFrame=requestAnimationFrame(tick);
     }
-    escapeFrame=requestAnimationFrame(tick);
+    cancelAnimationFrame(escapeFrame); escapeFrame=requestAnimationFrame(tick);
     function setLane(l){if(escapeEnded)return;escapeLane=clamp(l,0,2);el('escapeRunner').style.left=(escapeLane*33.333+4.5)+'%';updateEscapeUI();}
     window._escapeSetLane=setLane;
     function updateEscapeUI(){setText('escapeLaneLabel','Fil '+(escapeLane+1)+' av 3');el('escapeRunner').style.left=(escapeLane*33.333+4.5)+'%';}
@@ -2031,7 +2268,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   // ===================== RENDERING =====================
   function setText(id, txt) { const e = el(id); if (e) e.textContent = txt; }
 
+  function renderInlineDilemma() {
+    const box = el('inlineDilemmaBox');
+    if (!box || !state) return;
+    if (!state.pendingDilemma) { box.innerHTML = ''; return; }
+    const d = INLINE_DILEMMAS.find(x => x.id === state.pendingDilemma.id);
+    if (!d) { state.pendingDilemma = null; box.innerHTML = ''; return; }
+    box.innerHTML = '<div class="dilemma-inline"><div class="d-title">⚡ ' + esc(d.title) + '</div><div class="d-body">' + esc(d.text(state.pendingDilemma.city || state.city)) + '</div><div class="d-btns"><button type="button" class="' + d.a.cls + '" data-dilemma="a">' + esc(d.a.label) + '</button><button type="button" class="' + d.b.cls + '" data-dilemma="b">' + esc(d.b.label) + '</button></div></div>';
+  }
   function renderLog() {
+    renderInlineDilemma();
     const box = el('log');
     if (!box || !state) return;
     box.innerHTML = '';
@@ -2106,12 +2352,50 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const m = document.createElement('span'); m.className = 'meta';
       m.textContent = (c === state.city ? 'Du er her' : CITY_INFO[c].region + ' · ' + CITY_INFO[c].vibe);
       b.appendChild(n); b.appendChild(m);
+      if (c !== state.city) {
+        const activeTip = (state.tips || []).find(t => t.city === c && t.expiresDay >= state.day);
+        if (activeTip) {
+          const tp = document.createElement('span');
+          tp.className = 'city-tip ' + (activeTip.kind === 'mangel' ? 'mangel' : 'kupp');
+          tp.textContent = (activeTip.kind === 'mangel' ? '🔥 Mangel: ' : '💚 Kupp: ') + activeTip.goodName + ' ' + fmt(activeTip.price);
+          b.appendChild(tp);
+        } else if (state.cityPrices && state.cityPrices[c] && state.cityPrices[c]._seenDay > 0) {
+          const cp = state.cityPrices[c];
+          let bestG = null, bestRatio = 99;
+          for (const g of GOODS) { const r = cp[g.id].price / g.avg; if (r < bestRatio) { bestRatio = r; bestG = g; } }
+          if (bestG) {
+            const sp = document.createElement('span');
+            sp.className = 'city-tip seen';
+            sp.textContent = '👀 Dag ' + cp._seenDay + ': ' + bestG.name + ' ' + fmt(cp[bestG.id].price);
+            b.appendChild(sp);
+          }
+        }
+      }
       if (c !== state.city) { const left = fastTripsLeft(); const x = document.createElement('span'); x.className = 'bmw-express' + (left > 0 ? '' : ' off'); x.setAttribute('data-bmwcity', c); x.textContent = left > 0 ? ('🚘 Kjør BMW (Spar 1 dag!) · ' + left + ' igjen') : '🚘 BMW-turer brukt opp i dag'; b.appendChild(x); }
       list.appendChild(b);
     }
   }
 
+  function renderMarketHeader() {
+    const tipBtn = el('buyTipBtn');
+    if (tipBtn) {
+      const c = tipCost();
+      tipBtn.textContent = c === 0 ? ('🕵️ Gratis tips (' + state.freeTipsLeft + ' igjen)') : ('🕵️ Kjøp tips (' + fmt(c) + ')');
+      tipBtn.disabled = (c > 0 && state.cash < c);
+    }
+    const dm = getDameStatus(state.bmw ? state.bmw.totalPassengers : 0);
+    const damePill = el('marketDamePill');
+    if (damePill) damePill.textContent = dm.tier.icon + ' Dame-status: ' + dm.tier.short + ' (+' + dm.level + ' % salgspris)';
+    const warn = el('cashRiskPill');
+    if (warn) warn.classList.toggle('hidden', state.cash <= 15000);
+    const tipsBox = el('activeTipsBox');
+    if (tipsBox) {
+      const active = (state.tips || []).filter(t => t.expiresDay >= state.day);
+      tipsBox.innerHTML = active.map(t => '<div class="tip-item ' + (t.kind === 'mangel' ? 'mangel' : 'kupp') + '">🕵️ ' + esc(t.text) + '</div>').join('');
+    }
+  }
   function renderGoods() {
+    renderMarketHeader();
     const box = el('goodsList');
     box.innerHTML = '';
     for (const g of GOODS) {
@@ -2123,7 +2407,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const avg = state.avgCost[g.id] || 0;
       const cls = p.price <= g.avg * 0.85 ? 'green' : (p.price >= g.avg * 1.2 ? 'red' : '');
       const tag = p.special === 'kupp' ? '<span class="price-tag" style="background:#1e4a33;color:#bff0d2">KUPP</span>'
-                : p.special === 'dyrt' ? '<span class="price-tag">DYRT</span>' : '';
+                : (p.special === 'mangel' || p.special === 'dyrt') ? '<span class="price-tag">MANGEL</span>' : '';
       const mb = maxBuy(g.id);
       const d = document.createElement('div');
       d.className = 'good';
@@ -2198,13 +2482,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     active.forEach(function (m) { aBox.appendChild(missionCard(m, false)); });
     setText('activeMissionCount', active.length + '/3');
     const badge = el('missionTabBadge');
-    badge.textContent = offers.length ? ('(' + offers.length + ')') : '';
+    if (badge) badge.textContent = offers.length ? ('(' + offers.length + ')') : '';
+    const mb = el('moreTabBadge');
+    if (mb) { const ready = active.filter(canDeliver).length; mb.textContent = ready ? String(ready) : ''; mb.classList.toggle('hidden', !ready); }
   }
 
   function renderBank() {
     setText('bankBalance', fmt(state.bank));
     setText('bankCash', fmt(state.cash));
-    setText('bankInterest', '8% / dag');
+    setText('bankInterest', '4% / dag');
     setText('debtBalance', fmt(state.debt));
     setText('coatSize', String(state.capacity));
     const maxed = state.capacity >= 200;
@@ -2215,7 +2501,29 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     btn.textContent = maxed ? 'Maks oppgradert (' + state.capacity + ' plass)' : ('Kjøp større frakk (+10 plass) – ' + fmt(cost));
   }
 
+  function renderRivals() {
+    const box = el('rivalsLeaderboard');
+    if (!box || !state) return;
+    const pn = el('playerNameInput');
+    if (pn && document.activeElement !== pn) pn.value = state.playerName || 'Doggis';
+    const rivals = ensureRivals(state);
+    const rows = [{ id: '__me', name: state.playerName || 'Doggis', icon: '👑', worth: Math.round(netWorth()), lastAction: 'Deg · ' + state.city + ' · Dag ' + state.day, isMe: true }].concat(rivals.map(r => Object.assign({}, r, { isMe: false })));
+    rows.sort((a, b) => b.worth - a.worth);
+    box.innerHTML = rows.map((r, i) => '<div class="rival-row' + (r.isMe ? ' me' : '') + '"><div class="rival-left"><div class="rival-rank">#' + (i + 1) + '</div><div><div class="rival-name">' + r.icon + ' ' + esc(r.name) + (r.isMe ? ' (Deg)' : '') + '</div><div class="rival-note">' + esc(r.lastAction || '') + '</div></div></div><div class="rival-worth">' + fmt(r.worth) + '</div></div>').join('');
+  }
+  function renderArv() {
+    const leg = loadLegacy();
+    setText('arvPointsLabel', leg.points + ' Ryktepoeng · ' + leg.runsCompleted + ' fullførte runder');
+    const grid = el('arvGrid');
+    if (!grid) return;
+    grid.innerHTML = ARV_PERKS.map(p => {
+      const owned = !!leg.perks[p.id];
+      const can = !owned && leg.points >= p.cost;
+      return '<div class="arv-card' + (owned ? ' owned' : '') + '"><div><strong>' + p.icon + ' ' + p.name + '</strong><div class="muted" style="font-size:.8rem;margin-top:4px">' + p.desc + '</div></div>' + (owned ? '<span class="badge green">Aktiv i nye runder</span>' : '<button type="button" class="small ' + (can ? 'primary' : 'ghost') + '" data-arv="' + p.id + '"' + (can ? '' : ' disabled') + '>Lås opp · ' + p.cost + ' poeng</button>') + '</div>';
+    }).join('');
+  }
   function renderRank() {
+    renderArv();
     const info = currentRank();
     setText('rankTitle', info.current.name);
     let detail = 'Formue ' + fmt(info.net) + ' · ' + info.done + ' oppdrag fullført.';
@@ -2251,27 +2559,35 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     renderLog();
     renderMissions();
     renderBank();
+    renderRivals();
+    renderRoundGoals();
     renderRank();
     renderExtras();
     if (bmwGame && typeof bmwGame.syncUI === 'function') bmwGame.syncUI();
     renderEmpire();
-    if (!state.coinCard) { state.coinCard = rand(2,9); save(); }
-    const c = state.coinCard;
-    el('highBtn').textContent = '📈 Høyere (gevinst ×' + (0.95 * 9 / (10 - c) - 1).toFixed(2) + ')';
-    el('lowBtn').textContent = '📉 Lavere (gevinst ×' + (0.95 * 9 / (c - 1) - 1).toFixed(2) + ')';
-    setText('coinCardNow', 'Husets tall nå: ' + c);
   }
 
   // ===================== EVENTS =====================
+  function showMorePane(sub) {
+    document.querySelectorAll('.more-tab').forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-more') === sub); });
+    document.querySelectorAll('.more-pane').forEach(function (p) { p.classList.toggle('active', p.id === 'more-' + sub); });
+  }
   function switchTab(name) {
-    document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-tab') === name); });
+    if (name === 'bank' || name === 'missions' || name === 'rank' || name === 'rivals') { showMorePane(name); name = 'more'; }
+    document.querySelectorAll('.bnav-btn').forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-tab') === name); });
     document.querySelectorAll('.section').forEach(function (s) { s.classList.toggle('active', s.id === 'tab-' + name); });
     if (typeof window.__bmwOnTabChange === 'function') window.__bmwOnTabChange(name);
+    if (name !== 'bmw' && typeof window.__stopShowroomLoop === 'function') window.__stopShowroomLoop();
+    if (name === 'bmw' && el('hub-garasje') && el('hub-garasje').classList.contains('active')) {
+      setTimeout(function () { if (typeof drawGarageShowroom === 'function') { renderShowroomMeta(); drawGarageShowroom(performance.now()); startShowroomLoop(); } }, 30);
+    }
   }
-
   function bindEvents() {
-    document.querySelectorAll('.tab').forEach(function (t) {
+    document.querySelectorAll('.bnav-btn').forEach(function (t) {
       t.addEventListener('click', function () { switchTab(t.getAttribute('data-tab')); });
+    });
+    document.querySelectorAll('.more-tab').forEach(function (t) {
+      t.addEventListener('click', function () { showMorePane(t.getAttribute('data-more')); });
     });
 
     // delegated clicks: map nodes, city buttons, goods, missions, bet presets
@@ -2317,9 +2633,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     el('repayLoanBtn').addEventListener('click', function () { repayLoan(el('loanAmount').value); });
     el('upgradeCoatBtn').addEventListener('click', upgradeCoat);
 
-    el('dicePlayBtn').addEventListener('click', playDice);
-    el('highBtn').addEventListener('click', function () { playHighLow('high'); });
-    el('lowBtn').addEventListener('click', function () { playHighLow('low'); });
+    const tipBtn = el('buyTipBtn');
+    if (tipBtn) tipBtn.addEventListener('click', buyMarketTip);
+    const saveNm = el('savePlayerNameBtn');
+    if (saveNm) saveNm.addEventListener('click', function () {
+      const inp = el('playerNameInput');
+      state.playerName = (inp && inp.value ? inp.value : 'Doggis').trim().slice(0, 20) || 'Doggis';
+      save(); renderRivals(); feedback('Navn lagret: ' + state.playerName, 'good');
+    });
+    document.addEventListener('click', function (ev) {
+      const t = ev.target && ev.target.closest ? ev.target : null; if (!t) return;
+      const dil = t.closest('[data-dilemma]'); if (dil) { resolveInlineDilemma(dil.getAttribute('data-dilemma')); return; }
+      const arv = t.closest('[data-arv]'); if (arv && !arv.disabled) { buyArvPerk(arv.getAttribute('data-arv')); return; }
+    });
 
     document.addEventListener('keydown', function (ev) {
       if (modalOpen) return;
@@ -2334,23 +2660,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     });
   }
 
-  // ===================== LYD OG EKSTRA =====================
+  // ===================== LYD OG EKSTRA (BW_AUDIO v3.2) =====================
   let audio = null, muted = false, toastTimer = 0, queued = null, spinning = false;
+  let _noiseBuf = null;
+  let _engineNodes = null;
+  let _lastSoundAt = {};
+  const _muteSyncCbs = [];
   try { muted = localStorage.getItem('brunost_wars_muted') === '1'; } catch (e) {}
-  const TUNES = {good:[523,659,784], bad:[220,165], warn:[440,440], '':[330], spin:[300,400,500,600,700], jackpot:[523,659,784,1047,784,1047]};
 
-  function sound(name) {
-    if (muted || !audio) return;
-    (TUNES[name] || TUNES['']).forEach((freq, i) => {
-      const o = audio.createOscillator(), g = audio.createGain();
-      const t = audio.currentTime + i * 0.09;
-      o.type = 'triangle'; o.frequency.value = freq;
-      g.gain.setValueAtTime(0.12, t);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
-      o.connect(g); g.connect(audio.destination);
-      o.start(t); o.stop(t + 0.13);
-    });
-  }
   function unlockAudio() {
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
@@ -2358,6 +2675,218 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       if (audio && audio.state === 'suspended') audio.resume();
     } catch (e) {}
   }
+
+  function _getNoiseBuf() {
+    if (!audio) return null;
+    if (_noiseBuf && _noiseBuf.sampleRate === audio.sampleRate) return _noiseBuf;
+    try {
+      const len = Math.floor(audio.sampleRate * 0.45);
+      const buf = audio.createBuffer(1, len, audio.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+      _noiseBuf = buf;
+      return buf;
+    } catch (e) { return null; }
+  }
+
+  function _tone(freq, startOffset, dur, type, vol, endFreq) {
+    if (muted || !audio || audio.state !== 'running') return;
+    try {
+      const t = audio.currentTime + (startOffset || 0);
+      const o = audio.createOscillator();
+      const g = audio.createGain();
+      o.type = type || 'triangle';
+      o.frequency.setValueAtTime(Math.max(30, freq), t);
+      if (endFreq && endFreq !== freq) {
+        o.frequency.exponentialRampToValueAtTime(Math.max(30, endFreq), t + dur);
+      }
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(vol || 0.09, t + Math.min(0.012, dur * 0.25));
+      g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+      o.connect(g);
+      g.connect(audio.destination);
+      o.onended = () => { try { o.disconnect(); g.disconnect(); } catch (e) {} };
+      o.start(t);
+      o.stop(t + dur + 0.015);
+    } catch (e) {}
+  }
+
+  function _noise(startOffset, dur, filterType, filterFreq, vol, endFilterFreq) {
+    if (muted || !audio || audio.state !== 'running') return;
+    try {
+      const buf = _getNoiseBuf();
+      if (!buf) return;
+      const t = audio.currentTime + (startOffset || 0);
+      const src = audio.createBufferSource();
+      src.buffer = buf;
+      const flt = audio.createBiquadFilter();
+      flt.type = filterType || 'bandpass';
+      flt.frequency.setValueAtTime(filterFreq || 900, t);
+      if (endFilterFreq) flt.frequency.exponentialRampToValueAtTime(Math.max(60, endFilterFreq), t + dur);
+      flt.Q.value = 1.4;
+      const g = audio.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(vol || 0.08, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+      src.connect(flt);
+      flt.connect(g);
+      g.connect(audio.destination);
+      src.onended = () => { try { src.disconnect(); flt.disconnect(); g.disconnect(); } catch (e) {} };
+      src.start(t);
+      src.stop(t + dur + 0.015);
+    } catch (e) {}
+  }
+
+  function stopBmwEngine() {
+    if (!_engineNodes) return;
+    const nodes = _engineNodes;
+    _engineNodes = null;
+    try {
+      if (audio && nodes.gain) {
+        const now = audio.currentTime;
+        nodes.gain.gain.cancelScheduledValues(now);
+        nodes.gain.gain.setValueAtTime(Math.max(0.0001, nodes.gain.gain.value || 0.0001), now);
+        nodes.gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.04);
+      }
+      setTimeout(() => {
+        try { nodes.o1.stop(); } catch (e) {}
+        try { nodes.o2.stop(); } catch (e) {}
+        try { nodes.o1.disconnect(); nodes.o2.disconnect(); nodes.flt.disconnect(); nodes.gain.disconnect(); } catch (e) {}
+      }, 55);
+    } catch (e) {}
+  }
+
+  function startBmwEngine() {
+    stopBmwEngine();
+    if (muted || !audio || audio.state !== 'running') return;
+    try {
+      const now = audio.currentTime;
+      const o1 = audio.createOscillator();
+      const o2 = audio.createOscillator();
+      const flt = audio.createBiquadFilter();
+      const gain = audio.createGain();
+      o1.type = 'triangle';
+      o2.type = 'sawtooth';
+      o1.frequency.setValueAtTime(58, now);
+      o2.frequency.setValueAtTime(116, now);
+      flt.type = 'lowpass';
+      flt.frequency.setValueAtTime(210, now);
+      flt.Q.value = 1.8;
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(0.032, now + 0.18);
+      o1.connect(flt);
+      o2.connect(flt);
+      flt.connect(gain);
+      gain.connect(audio.destination);
+      o1.start(now);
+      o2.start(now);
+      _engineNodes = { o1, o2, flt, gain, lastUpd: 0 };
+    } catch (e) { _engineNodes = null; }
+  }
+
+  function updateBmwEngine(curSpeed, isTurbo) {
+    if (muted || !audio || audio.state !== 'running') {
+      if (_engineNodes) stopBmwEngine();
+      return;
+    }
+    if (!_engineNodes) return;
+    const nowMs = performance.now();
+    if (nowMs - _engineNodes.lastUpd < 65) return;
+    _engineNodes.lastUpd = nowMs;
+    try {
+      const now = audio.currentTime;
+      const norm = clamp((curSpeed - 200) / 360, 0, 1.35);
+      const baseHz = 54 + norm * 42 + (isTurbo ? 26 : 0);
+      _engineNodes.o1.frequency.setTargetAtTime(baseHz, now, 0.06);
+      _engineNodes.o2.frequency.setTargetAtTime(baseHz * 1.99, now, 0.06);
+      _engineNodes.flt.frequency.setTargetAtTime(195 + norm * 160 + (isTurbo ? 170 : 0), now, 0.06);
+      _engineNodes.gain.gain.setTargetAtTime(isTurbo ? 0.044 : 0.03, now, 0.06);
+    } catch (e) {}
+  }
+
+  function setMuted(nextMuted) {
+    muted = !!nextMuted;
+    try { localStorage.setItem('brunost_wars_muted', muted ? '1' : '0'); } catch (e) {}
+    if (muted) stopBmwEngine();
+    else unlockAudio();
+    for (const cb of _muteSyncCbs) { try { cb(muted); } catch (e) {} }
+  }
+
+  function sound(name) {
+    if (muted || !audio) return;
+    if (audio.state === 'suspended') { try { audio.resume(); } catch (e) {} }
+    if (audio.state !== 'running') return;
+    const nowMs = performance.now();
+    if (_lastSoundAt[name] && nowMs - _lastSoundAt[name] < 45) return;
+    _lastSoundAt[name] = nowMs;
+    try {
+      if (name === 'kaching') {
+        _tone(1046, 0, 0.07, 'triangle', 0.11);
+        _tone(1568, 0.055, 0.16, 'sine', 0.12);
+        _tone(2093, 0.09, 0.22, 'sine', 0.08);
+        return;
+      }
+      if (name === 'coin') {
+        _tone(880, 0, 0.055, 'triangle', 0.085);
+        _tone(1318, 0.05, 0.11, 'sine', 0.09);
+        return;
+      }
+      if (name === 'goal') {
+        _tone(523, 0, 0.08, 'triangle', 0.11);
+        _tone(659, 0.08, 0.08, 'triangle', 0.11);
+        _tone(784, 0.16, 0.09, 'triangle', 0.12);
+        _tone(1047, 0.25, 0.24, 'sine', 0.13);
+        return;
+      }
+      if (name === 'slotSpin') {
+        for (let i = 0; i < 6; i++) _tone(260 + i * 55, i * 0.075, 0.045, 'triangle', 0.065);
+        _tone(190, 0.48, 0.05, 'sine', 0.08);
+        _tone(220, 0.57, 0.05, 'sine', 0.08);
+        _tone(250, 0.66, 0.06, 'sine', 0.09);
+        return;
+      }
+      if (name === 'jackpot') {
+        const notes = [523, 659, 784, 1047, 1319, 1568];
+        notes.forEach((f, i) => _tone(f, i * 0.075, i === notes.length - 1 ? 0.34 : 0.11, 'triangle', 0.13));
+        return;
+      }
+      if (name === 'slotWin') {
+        _tone(587, 0, 0.08, 'triangle', 0.11);
+        _tone(880, 0.075, 0.16, 'sine', 0.12);
+        return;
+      }
+      if (name === 'slotLose') {
+        _tone(240, 0, 0.11, 'sine', 0.075, 165);
+        return;
+      }
+      if (name === 'good') {
+        _tone(523, 0, 0.07, 'triangle', 0.09);
+        _tone(659, 0.065, 0.08, 'triangle', 0.095);
+        _tone(784, 0.13, 0.13, 'sine', 0.1);
+        return;
+      }
+      if (name === 'bad') {
+        _tone(230, 0, 0.11, 'sawtooth', 0.07, 155);
+        _tone(155, 0.11, 0.16, 'sawtooth', 0.065, 110);
+        return;
+      }
+      if (name === 'warn') {
+        _tone(540, 0, 0.07, 'triangle', 0.09);
+        _tone(440, 0.09, 0.1, 'triangle', 0.09);
+        return;
+      }
+      _tone(420, 0, 0.05, 'sine', 0.055);
+    } catch (e) {}
+  }
+
+  window.__bwAudio = {
+    isMuted: () => muted,
+    setMuted,
+    sound,
+    startBmwEngine,
+    stopBmwEngine,
+    isEngineRunning: () => !!_engineNodes
+  };
   // én lyd og én melding per handling; det viktigste vinner
   function feedback(text, tone) {
     const rank = {bad:3, good:2, warn:1};
@@ -2412,7 +2941,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       state.stats.casinoLost -= change;
     }
     save();
-    sound('spin');
+    sound('slotSpin');
+    reels.classList.remove('win-flash');
     setText('slotResult', 'Hjulene snurrer …');
     setTimeout(() => {
       spinning = false;
@@ -2422,8 +2952,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       [...reels.children].forEach((r, i) => r.textContent = roll[i]);
       const msg = change >= 0 ? (same === 1 ? 'JACKPOT! ' : 'To like. ') + '+' + fmt(change) : 'Ingen like. −' + fmt(bet);
       setText('slotResult', msg);
+      if (change > 0) {
+        reels.classList.add('win-flash');
+        setTimeout(() => reels.classList.remove('win-flash'), 900);
+        if (same === 1) sound('jackpot');
+        else sound('slotWin');
+      } else {
+        sound('slotLose');
+      }
       addLog(state, 'Osteautomaten: ' + msg, change >= 0 ? 'good' : 'bad');
-      if (same === 1) sound('jackpot');
       save(); render();
     }, 700);
   }
@@ -2433,8 +2970,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     document.body.appendChild(toast);
 
     const mute = document.createElement('button');
-    const label = () => { mute.textContent = muted ? '🔇' : '🔊'; mute.setAttribute('aria-label', muted ? 'Slå på lyd' : 'Slå av lyd'); };
-    mute.onclick = () => { muted = !muted; try { localStorage.setItem('brunost_wars_muted', muted ? '1' : '0'); } catch (e) {} label(); sound('good'); };
+    mute.id = 'globalSoundBtn';
+    mute.type = 'button';
+    mute.className = 'sound-toggle-btn';
+    const label = () => {
+      mute.textContent = muted ? '🔇 Lyd AV' : '🔊 Lyd PÅ';
+      mute.classList.toggle('is-muted', muted);
+      mute.setAttribute('aria-label', muted ? 'Slå på lyd' : 'Slå av lyd');
+    };
+    _muteSyncCbs.push(label);
+    mute.onclick = () => {
+      setMuted(!muted);
+      if (!muted) sound('coin');
+    };
     label();
     document.querySelector('.top-actions').appendChild(mute);
 
@@ -2459,7 +3007,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       '<div class="field"><label for="slotBet">Innsats</label><input id="slotBet" type="number" inputmode="numeric" min="1" value="500"></div>' +
       '<div class="row"><button class="primary" id="slotBtn">Snurr</button><button class="small ghost" data-bet="slotBet" data-amt="500">500</button><button class="small ghost" data-bet="slotBet" data-amt="1000">1000</button><button class="small ghost" data-bet="slotBet" data-amt="5000">5000</button></div>' +
       '<p id="slotResult">Prøv lykken.</p><div class="muted" id="casinoNet"></div>';
-    el('tab-casino').prepend(panel);
+    (el('casinoSlotMount') || el('tab-casino')).prepend(panel);
     el('slotBtn').onclick = playSlots;
 
     document.addEventListener('pointerdown', unlockAudio);
@@ -2467,6 +3015,245 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   }
 
   
+  // ===================== RUNDEMÅL, BMW-MODELLER & DELINGSKORT =====================
+  const ROUND_GOALS = [
+    {
+      id: 'storselger',
+      icon: '💰',
+      title: 'Storselger',
+      desc: 'Tjen 10 000 kr i samlet salgsfortjeneste',
+      cash: 3500,
+      gold: 3,
+      progress: (s) => {
+        const cur = Math.min(10000, Math.max(0, Math.round((s.stats && s.stats.totalSellProfit) || 0)));
+        return { cur, target: 10000, label: fmt(cur) + ' / 10 000 kr' };
+      }
+    },
+    {
+      id: 'oslo_sjarmor',
+      icon: '💃',
+      title: 'Oslo-sjarmør',
+      desc: 'Plukk opp 5 damer i Doggis BMW',
+      cash: 4000,
+      gold: 5,
+      progress: (s) => {
+        const cur = Math.min(5, Math.max(0, Math.floor(Number(s.roundLadies) || 0)));
+        return { cur, target: 5, label: cur + ' / 5 damer' };
+      }
+    },
+    {
+      id: 'sla_rivalen',
+      icon: '🐻',
+      title: 'Slå rivalen',
+      desc: 'Gå forbi Blakke-Bjørn i nettoformue',
+      cash: 6000,
+      gold: 6,
+      progress: (s) => {
+        const bjorn = Array.isArray(s.rivals) ? s.rivals.find(r => r.id === 'bjorn' || (r.name && r.name.indexOf('Blakke-Bjørn') >= 0)) : null;
+        const bw = bjorn ? Math.round(bjorn.worth) : 5000;
+        const targetW = Math.max(1000, bw + 1);
+        const myW = Math.max(0, Math.round(netWorth()));
+        return { cur: Math.min(targetW, myW), target: targetW, done: myW > bw, label: fmt(myW) + ' vs ' + fmt(bw) };
+      }
+    }
+  ];
+
+  function checkRoundGoals() {
+    if (!state || state.gameOver) return false;
+    if (!state.roundGoalsDone || typeof state.roundGoalsDone !== 'object') state.roundGoalsDone = {};
+    if (!state.bmw) return false;
+    let changed = false;
+    for (const g of ROUND_GOALS) {
+      if (state.roundGoalsDone[g.id]) continue;
+      const p = g.progress(state);
+      const reached = typeof p.done === 'boolean' ? p.done : (p.cur >= p.target);
+      if (reached) {
+        state.roundGoalsDone[g.id] = true;
+        state.cash += g.cash;
+        state.bmw.goldBank = (state.bmw.goldBank || 0) + g.gold;
+        changed = true;
+        vibrate([20, 40, 20]);
+        sound('goal');
+        addLog(state, '🎯 Rundemål klart: ' + g.title + '! Belønning: +' + fmt(g.cash) + ' og +' + g.gold + ' gullbarrer.', 'good');
+      }
+    }
+    return changed;
+  }
+
+  function renderRoundGoalsHtml() {
+    if (!state) return { done: 0, html: '' };
+    const doneMap = state.roundGoalsDone || {};
+    let doneCount = 0;
+    const h = ROUND_GOALS.map(g => {
+      const done = !!doneMap[g.id];
+      if (done) doneCount++;
+      const p = g.progress(state);
+      const pct = done ? 100 : clamp((p.cur / Math.max(1, p.target)) * 100, 0, 100);
+      return '<div class="goal-row' + (done ? ' done' : '') + '">' +
+        '<div class="goal-top"><span class="goal-title">' + (done ? '✅ ' : g.icon + ' ') + g.title + '</span><span class="goal-reward">' + (done ? 'Hentet!' : '+' + fmt(g.cash) + ' · 🪙' + g.gold) + '</span></div>' +
+        '<div class="goal-bar"><span style="width:' + pct.toFixed(1) + '%"></span></div>' +
+        '<div class="goal-sub"><span>' + g.desc + '</span><span>' + (done ? 'Fullført' : p.label) + '</span></div>' +
+      '</div>';
+    }).join('');
+    return { done: doneCount, html: h };
+  }
+
+  function renderRoundGoals() {
+    if (!state) return;
+    const res = renderRoundGoalsHtml();
+    setText('marketGoalsCount', res.done + '/3 klart');
+    setText('moreGoalsCount', res.done + '/3 klart');
+    const ml = el('marketGoalsList'); if (ml) ml.innerHTML = res.html;
+    const mrl = el('moreGoalsList'); if (mrl) mrl.innerHTML = res.html;
+  }
+
+  function getRivalPlacement() {
+    if (!state) return { rank: 1, total: 5 };
+    const list = [{ id: 'player', worth: netWorth() }].concat(ensureRivals(state).map(r => ({ id: r.id, worth: r.worth })));
+    list.sort((a, b) => b.worth - a.worth);
+    const idx = list.findIndex(x => x.id === 'player');
+    return { rank: (idx >= 0 ? idx + 1 : list.length), total: list.length };
+  }
+
+  function buildShareCardText() {
+    const net = netWorth();
+    const dm = getDameStatus((state && state.bmw && state.bmw.totalPassengers) || 0);
+    const model = getCarModel();
+    const place = getRivalPlacement();
+    const doneGoals = ROUND_GOALS.filter(g => state && state.roundGoalsDone && state.roundGoalsDone[g.id]).length;
+    const daysTxt = state.mode === 'inf' ? ('Dag ' + state.day + ' (uendelig)') : (state.day + '/30 dager');
+    return [
+      '🧀 BRUNOST WARS – DOGGIS BMW 🚘',
+      dm.tier.icon + ' ' + dm.tier.name + ' · ' + fmt(net) + ' på ' + daysTxt,
+      '🏎️ Bil: ' + model.name + ' · 🏆 Plass #' + place.rank + ' av ' + place.total + ' · 🎯 Rundemål: ' + doneGoals + '/3',
+      'Prøv selv: https://hakanerdogan-hash.github.io/brunost-wars/'
+    ].join('\n');
+  }
+
+  function copyFallbackText(text) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function shareResultCard() {
+    const text = buildShareCardText();
+    window.__lastShareText = text;
+    vibrate(15);
+    const doneToast = () => feedback('✅ Resultatkort kopiert!', 'good');
+    if (navigator.share) {
+      navigator.share({ title: 'Brunost Wars – Doggis BMW', text }).then(doneToast).catch(() => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(doneToast).catch(() => { copyFallbackText(text); doneToast(); });
+        } else {
+          copyFallbackText(text);
+          doneToast();
+        }
+      });
+      return text;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(doneToast).catch(() => { copyFallbackText(text); doneToast(); });
+    } else {
+      copyFallbackText(text);
+      doneToast();
+    }
+    return text;
+  }
+
+  const BMW_MODELS = [
+    {
+      id: 'e36',
+      name: 'E36 Gate-BMW',
+      short: 'E36',
+      badge: 'Standard',
+      cashCost: 0,
+      goldCost: 0,
+      speedMul: 1.0,
+      scoreMul: 1.0,
+      goldMul: 1.0,
+      unlockText: 'Opplåst fra start',
+      isUnlocked: () => true
+    },
+    {
+      id: 'e46',
+      name: 'E46 M3',
+      short: 'E46 M3',
+      badge: '+8 % fart/poeng',
+      cashCost: 8000,
+      goldCost: 6,
+      speedMul: 1.08,
+      scoreMul: 1.08,
+      goldMul: 1.0,
+      unlockText: 'Krever 25 000 kr formue el. 10 gull',
+      isUnlocked: (s) => netWorth() >= 25000 || ((s.bmw && s.bmw.goldBank) || 0) >= 10
+    },
+    {
+      id: 'm5_gull',
+      name: 'M5 Gull-Edition',
+      short: 'M5 Gull',
+      badge: '+15 % poeng/gull',
+      cashCost: 18000,
+      goldCost: 12,
+      speedMul: 1.12,
+      scoreMul: 1.15,
+      goldMul: 1.15,
+      unlockText: 'Krever 65 000 kr formue el. Oslo VIP',
+      isUnlocked: (s) => netWorth() >= 65000 || getDameStatus((s.bmw && s.bmw.totalPassengers) || 0).level >= 4
+    }
+  ];
+
+  function getCarModel() {
+    const id = state && state.bmw && state.bmw.model ? state.bmw.model : 'e36';
+    return BMW_MODELS.find(m => m.id === id) || BMW_MODELS[0];
+  }
+
+  function selectOrBuyCarModel(id) {
+    if (!state || !state.bmw) return;
+    const m = BMW_MODELS.find(x => x.id === id);
+    if (!m) return;
+    if (!state.bmw.ownedModels || typeof state.bmw.ownedModels !== 'object') state.bmw.ownedModels = { e36: true };
+    if (state.bmw.ownedModels[m.id]) {
+      state.bmw.model = m.id;
+      empMsg('empGarageMsg', '🚘 Valgt bilmodell: ' + m.name + ' (' + m.badge + ')!');
+      triggerShowroomFlash('model');
+      save(); render();
+      return;
+    }
+    if (!m.isUnlocked(state)) {
+      empMsg('empGarageMsg', '🔒 ' + m.name + ': ' + m.unlockText + '.');
+      return;
+    }
+    if (state.cash < m.cashCost) {
+      empMsg('empGarageMsg', 'Du trenger ' + fmt(m.cashCost - state.cash) + ' mer for ' + m.name + '.');
+      return;
+    }
+    if ((state.bmw.goldBank || 0) < m.goldCost) {
+      empMsg('empGarageMsg', 'Du mangler ' + (m.goldCost - (state.bmw.goldBank || 0)) + ' gullbarrer for ' + m.name + '.');
+      return;
+    }
+    state.cash -= m.cashCost;
+    state.bmw.goldBank -= m.goldCost;
+    state.bmw.ownedModels[m.id] = true;
+    state.bmw.model = m.id;
+    vibrate([20, 30, 20]);
+    addLog(state, '🚘 Ny bil i garasjen: ' + m.name + ' (' + m.badge + ')!', 'good');
+    empMsg('empGarageMsg', '🎉 ' + m.name + ' er kjøpt og parkert i showroomet!');
+    triggerShowroomFlash('model');
+    save(); render();
+  }
+
   // ===================== DOGGIS BMW LAKK & DAME-STATUS =====================
   const BMW_PAINTS = [
     { id: 'oslo_svart',  name: 'Oslo Svart',   body: '#161d2b', hi: '#4b5a73', dark: '#090d16', trim: '#38bdf8', swatch: '#1c2433' },
@@ -2505,9 +3292,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
   function renderDameBoxHtml(total) {
     const dm = getDameStatus(total);
-    const bonusTxt = dm.tier.bonusPct > 0
-      ? ('+' + dm.tier.bonusPct + ' % dame/gull · +' + dm.tier.magnetPx + 'px magnet')
-      : 'Plukk opp 3 damer for første bonus';
+    const bonusTxt = '+' + dm.level + ' % salgspris i markedet' + (dm.tier.bonusPct > 0 ? (' · +' + dm.tier.bonusPct + ' % BMW-bonus') : '');
     const progressTxt = dm.next
       ? (dm.total + ' / ' + dm.next.min + ' damer til ' + dm.next.icon + ' ' + dm.next.name)
       : ('👑 MAKS DAME-STATUS! (' + dm.total + ' damer totalt)');
@@ -2570,6 +3355,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     let inputQueue = [];
     let objects = [], popups = [], sparks = [], speedLines = [], tireTrails = [];
     let lastDistrictIdx = 0, districtBannerTimer = 0;
+    let runTime = 0, nextEventTimer = 14, upWarnTimer = 0, upWarnLane = 1, goldConvoyTimer = 0, cameraFlashTimer = 0;
+    const RAIN_DISTRICTS = { 1: true, 3: true, 6: true };
+    let rainActive = false;
+    const rainDrops = Array.from({ length: 22 }, (_, i) => ({ x: (i * 37) % 440, y: (i * 67) % 760, len: 12 + (i % 4) * 3 }));
     let score = 0, runGold = 0, runPassengers = 0, runEscapes = 0, runNearMiss = 0, combo = 1, comboTimer = 0;
     let distance = 0, speed = 215, roadOffset = 0, spawnTimer = 0, ladyTimer = 0;
     let lives = 3, maxLives = 3, invuln = 0, shakeTimer = 0, shakeAmp = 0, hitStop = 0;
@@ -2602,7 +3391,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const r = stage.getBoundingClientRect();
       viewW = Math.max(280, Math.floor(r.width));
       viewH = Math.max(300, Math.floor(r.height));
-      dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+      dpr = Math.min(window.devicePixelRatio || 1, 1.75);
       canvas.width = Math.floor(viewW * dpr);
       canvas.height = Math.floor(viewH * dpr);
 
@@ -2622,62 +3411,80 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       if (isOpen) { resizeCanvas(); paint(); }
     });
 
+    const _lastSnd = {};
     function bmwSound(type) {
-      if (muted || !audio) return;
+      if (muted || !audio || audio.state !== 'running') return;
+      const tMs = performance.now();
+      if (_lastSnd[type] && tMs - _lastSnd[type] < 50) return;
+      _lastSnd[type] = tMs;
       try {
-        const now = audio.currentTime;
         if (type === 'whoosh') {
-          const o = audio.createOscillator(), g = audio.createGain();
-          o.type = 'sine';
-          o.frequency.setValueAtTime(520, now);
-          o.frequency.exponentialRampToValueAtTime(160, now + 0.14);
-          g.gain.setValueAtTime(0.09, now);
-          g.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-          o.connect(g); g.connect(audio.destination);
-          o.start(now); o.stop(now + 0.15);
+          _noise(0, 0.13, 'bandpass', 1100, 0.055, 380);
+          _tone(520, 0, 0.13, 'sine', 0.065, 190);
           return;
         }
         if (type === 'turbo') {
-          const o = audio.createOscillator(), g = audio.createGain();
-          o.type = 'sawtooth';
-          o.frequency.setValueAtTime(140, now);
-          o.frequency.exponentialRampToValueAtTime(640, now + 0.28);
-          g.gain.setValueAtTime(0.09, now);
-          g.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-          o.connect(g); g.connect(audio.destination);
-          o.start(now); o.stop(now + 0.31);
+          _noise(0, 0.34, 'bandpass', 420, 0.095, 2200);
+          _tone(135, 0, 0.3, 'sawtooth', 0.075, 580);
+          _tone(270, 0.05, 0.25, 'triangle', 0.06, 860);
           return;
         }
         if (type === 'hit') {
-          const o = audio.createOscillator(), g = audio.createGain();
-          o.type = 'sawtooth';
-          o.frequency.setValueAtTime(150, now);
-          o.frequency.exponentialRampToValueAtTime(42, now + 0.24);
-          g.gain.setValueAtTime(0.18, now);
-          g.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
-          o.connect(g); g.connect(audio.destination);
-          o.start(now); o.stop(now + 0.26);
+          _noise(0, 0.28, 'lowpass', 950, 0.18, 120);
+          _tone(145, 0, 0.26, 'sawtooth', 0.16, 38);
+          _tone(82, 0.02, 0.22, 'sine', 0.14, 34);
           return;
         }
-        const seqs = {
-          gold: [[988, 0.055], [1319, 0.09]],
-          lady: [[587, 0.06], [784, 0.06], [1047, 0.11]],
-          siren: [[780, 0.12], [580, 0.12]],
-          escape: [[523, 0.07], [659, 0.07], [784, 0.07], [1047, 0.15]],
-          upgrade: [[440, 0.06], [660, 0.06], [880, 0.13]]
-        };
-        const notes = seqs[type];
-        if (!notes) return;
-        let offset = 0;
-        for (const [freq, dur] of notes) {
-          const o = audio.createOscillator(), g = audio.createGain();
-          o.type = type === 'siren' ? 'square' : 'triangle';
-          o.frequency.value = freq;
-          g.gain.setValueAtTime(type === 'siren' ? 0.045 : 0.11, now + offset);
-          g.gain.exponentialRampToValueAtTime(0.001, now + offset + dur);
-          o.connect(g); g.connect(audio.destination);
-          o.start(now + offset); o.stop(now + offset + dur + 0.01);
-          offset += dur * 0.85;
+        if (type === 'gold') {
+          const pitchMul = 1 + Math.min(6, Math.max(0, combo - 1)) * 0.055;
+          _tone(988 * pitchMul, 0, 0.065, 'triangle', 0.11);
+          _tone(1319 * pitchMul, 0.05, 0.12, 'sine', 0.11);
+          return;
+        }
+        if (type === 'lady') {
+          _tone(523, 0, 0.08, 'sine', 0.095);
+          _tone(659, 0.05, 0.09, 'triangle', 0.095);
+          _tone(784, 0.10, 0.11, 'sine', 0.1);
+          _tone(988, 0.15, 0.16, 'sine', 0.09);
+          return;
+        }
+        if (type === 'dameUp') {
+          [523, 659, 784, 1047, 1319].forEach((f, i) => _tone(f, i * 0.07, 0.16, 'triangle', 0.11));
+          return;
+        }
+        if (type === 'upWarn') {
+          _tone(1480, 0, 0.075, 'square', 0.055);
+          _tone(1480, 0.12, 0.075, 'square', 0.055);
+          return;
+        }
+        if (type === 'upDodge') {
+          _tone(660, 0, 0.06, 'triangle', 0.09);
+          _tone(990, 0.055, 0.12, 'sine', 0.1);
+          return;
+        }
+        if (type === 'convoy') {
+          [784, 988, 1175, 1568].forEach((f, i) => _tone(f, i * 0.065, 0.15, 'triangle', 0.1));
+          return;
+        }
+        if (type === 'siren') {
+          _tone(640, 0, 0.22, 'sine', 0.055, 860);
+          _tone(860, 0.22, 0.24, 'sine', 0.05, 620);
+          return;
+        }
+        if (type === 'cashout') {
+          _tone(523, 0, 0.07, 'triangle', 0.11);
+          _tone(659, 0.065, 0.07, 'triangle', 0.11);
+          _tone(784, 0.13, 0.08, 'triangle', 0.12);
+          _tone(1047, 0.20, 0.14, 'sine', 0.12);
+          _tone(1568, 0.27, 0.22, 'sine', 0.11);
+          return;
+        }
+        if (type === 'escape') {
+          [523, 659, 784, 1047].forEach((f, i) => _tone(f, i * 0.065, 0.14, 'triangle', 0.11));
+          return;
+        }
+        if (type === 'upgrade') {
+          [440, 660, 880].forEach((f, i) => _tone(f, i * 0.06, 0.13, 'triangle', 0.11));
         }
       } catch (e) {}
     }
@@ -2686,6 +3493,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const mb = el('bmwMuteBtn');
       if (mb) mb.textContent = muted ? '🔇' : '🔊';
     }
+    _muteSyncCbs.push(syncMuteBtn);
 
     function addPopup(x, y, text, color, size) {
       popups.push({ x, y, text, color: color || '#fde047', size: size || 17, life: 1.05 });
@@ -2739,9 +3547,103 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
     }
 
+    const _hudCache = {};
+    let _lastHudSync = 0;
+    function getDistrictMultiplier() {
+      if (distance >= 4800) return 3.0;
+      if (distance >= 3300) return 2.5;
+      if (distance >= 2000) return 2.0;
+      if (distance >= 900) return 1.5;
+      return 1.0;
+    }
+    function calcLiveCashReward() {
+      const bmw = getBmw();
+      const finalScore = Math.floor(score);
+      if (finalScore <= 0) return 0;
+      const liveDm = getDameStatus(bmw.totalPassengers + runPassengers);
+      const dameBonusMul = 1 + liveDm.tier.bonusPct / 100;
+      return Math.min(45000, Math.round((finalScore * 0.55 + (runGold * 120 + runPassengers * 200) * dameBonusMul + runEscapes * 400) * empireBonus().rewardMul * getDistrictMultiplier()));
+    }
+    function _setCachedText(id, val) {
+      if (_hudCache[id] === val) return;
+      _hudCache[id] = val;
+      setText(id, val);
+    }
+
+    function syncHudUI(force) {
+      const nowMs = performance.now();
+      if (!force && nowMs - _lastHudSync < 80) return;
+      _lastHudSync = nowMs;
+      const bmw = getBmw();
+
+      _setCachedText('bmwScore', fmtNum(Math.floor(score)));
+      const curMult = getDistrictMultiplier();
+      _setCachedText('bmwMult', '🔥 ×' + curMult.toFixed(1));
+      if (_hudCache.multHot !== (curMult >= 2.5)) {
+        _hudCache.multHot = (curMult >= 2.5);
+        const mp = el('bmwMult');
+        if (mp) mp.classList.toggle('mult-hot', curMult >= 2.5);
+      }
+      const liveCash = running ? calcLiveCashReward() : 0;
+      _setCachedText('bmwCashOut', running ? (liveCash > 0 ? ('💰 Ta ' + fmtNum(liveCash) + ' kr') : '💰 Cash out') : '✕ Lukk');
+      _setCachedText('bmwGold', String(runGold));
+      _setCachedText('bmwPassengers', String(runPassengers));
+      const livesTxt = maxLives <= 4 ? ('❤️'.repeat(Math.max(0, lives)) + '🖤'.repeat(Math.max(0, maxLives - lives))) : ('❤️ ' + Math.max(0, lives) + '/' + maxLives);
+      _setCachedText('bmwLives', livesTxt);
+
+      const liveDm = getDameStatus(bmw.totalPassengers + (running ? runPassengers : 0));
+      const dameKey = liveDm.tier.icon + ' ' + liveDm.tier.short;
+      if (_hudCache.hudDame !== dameKey) {
+        _hudCache.hudDame = dameKey;
+        const hudDame = el('bmwHudDame');
+        if (hudDame) {
+          hudDame.textContent = dameKey;
+          hudDame.style.color = liveDm.tier.color;
+          hudDame.style.borderColor = liveDm.tier.color;
+        }
+      }
+
+      const turboPct = Math.round(clamp(nitro, 0, 100));
+      if (_hudCache.turboPct !== turboPct) {
+        _hudCache.turboPct = turboPct;
+        const turboBar = el('bmwTurboBar');
+        if (turboBar) turboBar.style.width = turboPct + '%';
+      }
+      const turboReady = running && !paused && nitro >= 30 && turboTimer <= 0;
+      _setCachedText('bmwTurboText', turboTimer > 0 ? 'AKTIV!' : Math.floor(nitro) + '%');
+      if (_hudCache.turboReady !== turboReady) {
+        _hudCache.turboReady = turboReady;
+        const turboBtn = el('bmwTurboBtn');
+        if (turboBtn) {
+          turboBtn.disabled = !turboReady;
+          turboBtn.classList.toggle('ready', turboReady);
+        }
+      }
+
+      if (chaseActive) {
+        const pct = Math.round(clamp((chaseTimer / Math.max(1, chaseDuration)) * 100, 0, 100));
+        if (_hudCache.chasePct !== pct) {
+          _hudCache.chasePct = pct;
+          const chaseBar = el('bmwChaseBar');
+          if (chaseBar) chaseBar.style.width = pct + '%';
+        }
+        _setCachedText('bmwChaseLabel', '🚨 JAKT!');
+        _setCachedText('bmwChaseText', chaseTimer.toFixed(1) + 's');
+      } else {
+        const pct = Math.round(clamp(wanted, 0, 100));
+        if (_hudCache.chasePct !== pct) {
+          _hudCache.chasePct = pct;
+          const chaseBar = el('bmwChaseBar');
+          if (chaseBar) chaseBar.style.width = pct + '%';
+        }
+        _setCachedText('bmwChaseLabel', '🚓 POLITI');
+        _setCachedText('bmwChaseText', wanted >= 70 ? 'Fare!' : wanted >= 35 ? 'Obs' : 'Rolig');
+      }
+    }
+
     function syncUI() {
       const bmw = getBmw();
-      // Lobby & Garage stats
+      // Lobby & Garage stats (never called at 60fps during driving!)
       setText('bmwBest', fmtNum(bmw.best));
       setText('bmwGoldBank', fmtNum(bmw.goldBank));
       setText('bmwTotalPass', fmtNum(bmw.totalPassengers));
@@ -2752,63 +3654,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const lobbyDame = el('bmwLobbyDame');
       if (lobbyDame) lobbyDame.innerHTML = renderDameBoxHtml(bmw.totalPassengers);
 
-      // Fullscreen top HUD
-      setText('bmwScore', fmtNum(Math.floor(score)));
-      setText('bmwGold', String(runGold));
-      setText('bmwPassengers', String(runPassengers));
-      setText('bmwLives', maxLives <= 4 ? ('❤️'.repeat(Math.max(0, lives)) + '🖤'.repeat(Math.max(0, maxLives - lives))) : ('❤️ ' + Math.max(0, lives) + '/' + maxLives));
-      const hudDame = el('bmwHudDame');
-      if (hudDame) {
-        const liveDm = getDameStatus(bmw.totalPassengers + (running ? runPassengers : 0));
-        hudDame.textContent = liveDm.tier.icon + ' ' + liveDm.tier.short;
-        hudDame.style.color = liveDm.tier.color;
-        hudDame.style.borderColor = liveDm.tier.color;
-      }
       syncMuteBtn();
+      syncHudUI(true);
 
-      // Meters
-      const turboBar = el('bmwTurboBar');
-      if (turboBar) turboBar.style.width = clamp(nitro, 0, 100) + '%';
-      const turboReady = running && !paused && nitro >= 30 && turboTimer <= 0;
-      setText('bmwTurboText', turboTimer > 0 ? 'AKTIV!' : Math.floor(nitro) + '%');
-      const turboBtn = el('bmwTurboBtn');
-      if (turboBtn) {
-        turboBtn.disabled = !turboReady;
-        turboBtn.classList.toggle('ready', turboReady);
-      }
-
-      const chaseBar = el('bmwChaseBar');
-      if (chaseActive) {
-        const pct = clamp((chaseTimer / Math.max(1, chaseDuration)) * 100, 0, 100);
-        if (chaseBar) chaseBar.style.width = pct + '%';
-        setText('bmwChaseLabel', '🚨 JAKT!');
-        setText('bmwChaseText', chaseTimer.toFixed(1) + 's');
-      } else {
-        if (chaseBar) chaseBar.style.width = clamp(wanted, 0, 100) + '%';
-        setText('bmwChaseLabel', '🚓 POLITI');
-        setText('bmwChaseText', wanted >= 70 ? 'Fare!' : wanted >= 35 ? 'Obs' : 'Rolig');
-      }
-
-      const upgRows = [
-        { key: 'motor', max: 5, lvlId: 'bmwMotorLvl', btnId: 'bmwUpgMotor' },
-        { key: 'turbo', max: 5, lvlId: 'bmwTurboLvl', btnId: 'bmwUpgTurbo' },
-        { key: 'style', max: 5, lvlId: 'bmwStyleLvl', btnId: 'bmwUpgStyle' },
-        { key: 'armor', max: 4, lvlId: 'bmwArmorLvl', btnId: 'bmwUpgArmor' }
-      ];
-      for (const u of upgRows) {
-        const cur = bmw[u.key];
-        setText(u.lvlId, 'Nivå ' + cur + '/' + u.max);
-        const btn = el(u.btnId);
-        if (!btn) continue;
-        if (cur >= u.max) {
-          btn.disabled = true;
-          btn.textContent = 'Maks oppgradert';
-        } else {
-          const cost = UPG_COSTS[u.key][cur - 1];
-          btn.disabled = bmw.goldBank < cost;
-          btn.textContent = 'Oppgrader – ' + cost + ' gull';
-        }
-      }
     }
 
     function buyUpgrade(key) {
@@ -2915,11 +3763,13 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         }
         // Subtle neon sign bar or urban tree planter
         if (seedL % 3 === 0) {
+          ctx.save();
           ctx.fillStyle = palL.accent;
-          ctx.shadowColor = palL.accent;
-          ctx.shadowBlur = 8;
+          ctx.globalAlpha = 0.25;
+          ctx.fillRect(bW_L - 6, y + 25, 8, 34);
+          ctx.globalAlpha = 1;
           ctx.fillRect(bW_L - 3, y + 28, 3, 28);
-          ctx.shadowBlur = 0;
+          ctx.restore();
         } else if (seedL % 3 === 1) {
           // Urban tree planter on sidewalk
           ctx.fillStyle = '#0f2922';
@@ -2955,11 +3805,13 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
           }
         }
         if (seedR % 3 === 0) {
+          ctx.save();
           ctx.fillStyle = palR.accent;
-          ctx.shadowColor = palR.accent;
-          ctx.shadowBlur = 8;
+          ctx.globalAlpha = 0.25;
+          ctx.fillRect(bX_R - 2, y + 33, 8, 34);
+          ctx.globalAlpha = 1;
           ctx.fillRect(bX_R, y + 36, 3, 28);
-          ctx.shadowBlur = 0;
+          ctx.restore();
         } else if (seedR % 3 === 2) {
           ctx.fillStyle = '#0f2922';
           ctx.beginPath(); ctx.arc(ROAD_R + 14, y + blockH * 0.52, 9, 0, Math.PI * 2); ctx.fill();
@@ -3005,8 +3857,62 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         ctx.fillRect(ROAD_R + 5, y, 2, curbH);
       }
 
+      // Wet-asphalt neon reflections along Oslo road edges (fast layered ovals, lettvekts glød)
+      const reflStep = 148;
+      const reflShift = roadOffset % reflStep;
+      const reflBase = Math.floor(roadOffset / reflStep);
+      for (let i = -1; i <= Math.ceil(LH / reflStep) + 1; i++) {
+        const rIdx = reflBase - i;
+        const ry = i * reflStep + reflShift + 42;
+        const sL = Math.abs((rIdx * 73 + 19) % 997);
+        if (sL % 3 === 0) {
+          ctx.fillStyle = BLDG_PALETTES[sL % BLDG_PALETTES.length].accent;
+          ctx.globalAlpha = rainActive ? 0.16 : 0.09;
+          ctx.beginPath();
+          ctx.ellipse(ROAD_L + 18, ry, 24, 34, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        const sR = Math.abs((rIdx * 97 + 41) % 991);
+        if (sR % 3 === 0) {
+          ctx.fillStyle = BLDG_PALETTES[sR % BLDG_PALETTES.length].accent;
+          ctx.globalAlpha = rainActive ? 0.16 : 0.09;
+          ctx.beginPath();
+          ctx.ellipse(ROAD_R - 18, ry + 8, 24, 34, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      ctx.globalAlpha = 1;
+
+      // Rain wet-asphalt vertical gloss reflection
+      if (rainActive) {
+        const wetGrad = ctx.createLinearGradient(ROAD_L, 0, ROAD_R, 0);
+        wetGrad.addColorStop(0, 'rgba(56,189,248,0.06)');
+        wetGrad.addColorStop(0.5, 'rgba(186,230,253,0.09)');
+        wetGrad.addColorStop(1, 'rgba(56,189,248,0.06)');
+        ctx.fillStyle = wetGrad;
+        ctx.fillRect(ROAD_L + 8, 0, ROAD_W - 16, LH);
+      }
+
+      // Gullkonvoi golden road-shoulder atmosphere glow
+      if (goldConvoyTimer > 0) {
+        const gp = 0.14 + Math.sin(now * 0.012) * 0.07;
+        ctx.fillStyle = 'rgba(250,204,21,' + gp.toFixed(3) + ')';
+        ctx.fillRect(ROAD_L, 0, 18, LH);
+        ctx.fillRect(ROAD_R - 18, 0, 18, LH);
+      }
+
+      // Active police pursuit red/blue horizon pulse at bottom of road
+      if (chaseActive) {
+        const rPhase = Math.floor(now / 150) % 2 === 0;
+        const pGlow = ctx.createLinearGradient(0, LH - 150, 0, LH);
+        pGlow.addColorStop(0, 'rgba(0,0,0,0)');
+        pGlow.addColorStop(1, rPhase ? 'rgba(239,68,68,0.22)' : 'rgba(59,130,246,0.24)');
+        ctx.fillStyle = pGlow;
+        ctx.fillRect(ROAD_L, LH - 150, ROAD_W, 150);
+      }
+
       // Crisp amber/gold outer shoulder lines
-      ctx.fillStyle = 'rgba(251,191,36,0.85)';
+      ctx.fillStyle = goldConvoyTimer > 0 ? '#fde047' : 'rgba(251,191,36,0.88)';
       ctx.fillRect(ROAD_L + 3, 0, 3, LH);
       ctx.fillRect(ROAD_R - 6, 0, 3, LH);
 
@@ -3084,6 +3990,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const now = performance.now();
       const bmw = getBmw();
       const paint = getCarPaint();
+      const carModel = getCarModel();
+      const isE46 = carModel.id === 'e46';
+      const isM5 = carModel.id === 'm5_gull';
       const motorLvl = gLvl('motor');
       const turboLvl = gLvl('turbo');
       const tiresLvl = gLvl('tires');
@@ -3092,8 +4001,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const magnetLvl = gLvl('magnet');
       const styleLvl = gLvl('style');
       const dameSt = getDameStatus(bmw.totalPassengers + (running ? runPassengers : 0));
-      const wide = armorLvl >= 3 ? 3 : armorLvl >= 2 ? 1.5 : 0;
+      const wide = (armorLvl >= 3 ? 3 : armorLvl >= 2 ? 1.5 : 0) + (isM5 ? 3.5 : isE46 ? 2 : 0);
       const bw = 28 + wide;
+      const bLen = isM5 ? 56 : isE46 ? 54 : 53;
 
       ctx.save();
       ctx.translate(x, y);
@@ -3118,15 +4028,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       // Dame-status VIP respect aura on road (tier 3+)
       if (dameSt.level >= 3) {
-        const auraPulse = 0.14 + Math.sin(now * 0.006) * 0.07;
+        const auraPulse = 0.16 + Math.sin(now * 0.006) * 0.07;
         ctx.save();
-        ctx.globalAlpha = auraPulse;
         ctx.strokeStyle = dameSt.tier.color;
-        ctx.shadowColor = dameSt.tier.color;
-        ctx.shadowBlur = 18;
-        ctx.lineWidth = 3;
+        ctx.globalAlpha = auraPulse * 0.45;
+        ctx.lineWidth = 10;
         ctx.beginPath();
         ctx.ellipse(0, 0, bw + 13, 66, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.globalAlpha = auraPulse;
+        ctx.lineWidth = 3;
         ctx.stroke();
         ctx.restore();
       }
@@ -3155,13 +4066,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       const glowColor = turboTimer > 0 ? '#38bdf8' : (styleLvl >= 4 ? '#f472b6' : styleLvl >= 3 ? '#38bdf8' : paint.trim);
       const glowAlpha = turboTimer > 0 ? 0.62 : (0.12 + styleLvl * 0.11);
       ctx.save();
-      ctx.globalAlpha = glowAlpha;
-      ctx.shadowColor = glowColor;
-      ctx.shadowBlur = 18 + styleLvl * 5;
       ctx.strokeStyle = glowColor;
-      ctx.lineWidth = 3 + styleLvl * 0.6;
       ctx.beginPath();
       ctx.roundRect(-(bw + 1), -51, (bw + 1) * 2, 104, 16);
+      ctx.globalAlpha = glowAlpha * 0.3;
+      ctx.lineWidth = 11 + styleLvl * 1.5;
+      ctx.stroke();
+      ctx.globalAlpha = glowAlpha;
+      ctx.lineWidth = 3 + styleLvl * 0.6;
       ctx.stroke();
       ctx.restore();
 
@@ -3190,8 +4102,23 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       bodyGrad.addColorStop(1, paint.dark);
       ctx.fillStyle = bodyGrad;
       ctx.beginPath();
-      ctx.roundRect(-bw, -53, bw * 2, 106, 16);
+      ctx.roundRect(-bw, -bLen, bw * 2, bLen * 2, isE46 ? 18 : isM5 ? 15 : 12);
       ctx.fill();
+      if (isE46) {
+        ctx.fillStyle = 'rgba(255,255,255,0.12)';
+        ctx.fillRect(-bw - 1.5, -24, 3, 22);
+        ctx.fillRect(bw - 1.5, -24, 3, 22);
+        ctx.fillStyle = '#38bdf8'; ctx.fillRect(-bw + 3, -30, 3, 12);
+        ctx.fillStyle = '#1d4ed8'; ctx.fillRect(-bw + 6, -30, 3, 12);
+        ctx.fillStyle = '#ef4444'; ctx.fillRect(-bw + 9, -30, 3, 12);
+      } else if (isM5) {
+        ctx.strokeStyle = 'rgba(253,224,71,0.72)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(-bw + 3, -38); ctx.lineTo(-bw + 3, 36);
+        ctx.moveTo(bw - 3, -38); ctx.lineTo(bw - 3, 36);
+        ctx.stroke();
+      }
 
       // Carbon hood + glowing intake (Motor lvl 3+)
       if (motorLvl >= 3) {
@@ -3233,12 +4160,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       ctx.roundRect(4, -37, 8, 4, 2);
       ctx.fill();
 
-      // Iconic BMW dual kidney grille (chrome-rimmed)
-      ctx.fillStyle = '#090d16';
-      ctx.strokeStyle = '#e2e8f0';
-      ctx.lineWidth = 1.4;
-      ctx.beginPath(); ctx.roundRect(-11.5, -53.5, 10, 5.5, 2.5); ctx.fill(); ctx.stroke();
-      ctx.beginPath(); ctx.roundRect(1.5, -53.5, 10, 5.5, 2.5); ctx.fill(); ctx.stroke();
+      // Iconic BMW dual kidney grille (gold on M5 Gull-Edition, chrome on E36/E46)
+      ctx.fillStyle = isM5 ? '#451a03' : '#090d16';
+      ctx.strokeStyle = isM5 ? '#fde047' : '#e2e8f0';
+      ctx.lineWidth = isM5 ? 2.1 : 1.4;
+      ctx.beginPath(); ctx.roundRect(-12, -bLen - 0.5, 10.5, 5.8, 2.5); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.roundRect(1.5, -bLen - 0.5, 10.5, 5.8, 2.5); ctx.fill(); ctx.stroke();
 
       // Tiny BMW roundel badge on hood
       ctx.fillStyle = '#f8fafc';
@@ -3300,29 +4227,35 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         ctx.stroke();
       }
 
-      // Rear M-sport / GT spoiler (grows with Armor & Styling)
-      const spW = 50 + (armorLvl >= 3 ? 10 : armorLvl >= 2 ? 4 : 0);
+      // Rear M-sport / GT spoiler (M5 Gull-Edition has signature dual spoiler)
+      const spW = 50 + (armorLvl >= 3 ? 10 : armorLvl >= 2 ? 4 : 0) + (isM5 ? 8 : isE46 ? 4 : 0);
       const spH = armorLvl >= 4 ? 9 : armorLvl >= 3 ? 7.5 : 5.5;
       ctx.fillStyle = '#0f172a';
-      ctx.beginPath(); ctx.roundRect(-spW / 2, 41, spW, spH, 3); ctx.fill();
-      ctx.fillStyle = styleLvl >= 4 ? '#fde047' : paint.trim;
-      ctx.fillRect(-spW / 2 + 3, 43, spW - 6, 2);
+      ctx.beginPath(); ctx.roundRect(-spW / 2, bLen - 12, spW, spH, 3); ctx.fill();
+      ctx.fillStyle = (isM5 || styleLvl >= 4) ? '#fde047' : paint.trim;
+      ctx.fillRect(-spW / 2 + 3, bLen - 10, spW - 6, 2);
+      if (isM5) {
+        ctx.fillStyle = '#1e293b';
+        ctx.beginPath(); ctx.roundRect(-(spW - 8) / 2, bLen - 5, spW - 8, 4.5, 2); ctx.fill();
+        ctx.fillStyle = '#fde047';
+        ctx.fillRect(-(spW - 12) / 2, bLen - 3.5, spW - 12, 1.5);
+      }
 
-      // M-style Angel-Eye LED headlights
+      // M-style Angel-Eye LED headlights (fast halo, no blur)
+      ctx.fillStyle = 'rgba(186,230,253,0.34)';
+      ctx.beginPath(); ctx.roundRect(-27, -55, 17, 11, 5); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(10, -55, 17, 11, 5); ctx.fill();
       ctx.fillStyle = '#f0f9ff';
-      ctx.shadowColor = '#bae6fd';
-      ctx.shadowBlur = 10 + styleLvl * 2;
       ctx.beginPath(); ctx.roundRect(-24, -52, 11, 5, 2.5); ctx.fill();
       ctx.beginPath(); ctx.roundRect(13, -52, 11, 5, 2.5); ctx.fill();
-      ctx.shadowBlur = 0;
 
-      // Bright red LED taillights with soft bloom
+      // Bright red LED taillights with fast soft bloom
+      ctx.fillStyle = 'rgba(239,68,68,0.34)';
+      ctx.beginPath(); ctx.roundRect(-27, 45, 19, 10.5, 4.5); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(8, 45, 19, 10.5, 4.5); ctx.fill();
       ctx.fillStyle = '#ef4444';
-      ctx.shadowColor = '#ef4444';
-      ctx.shadowBlur = 10;
       ctx.beginPath(); ctx.roundRect(-24, 48, 13, 4.5, 2); ctx.fill();
       ctx.beginPath(); ctx.roundRect(11, 48, 13, 4.5, 2); ctx.fill();
-      ctx.shadowBlur = 0;
 
       // Exhaust tips (twin or quad on Turbo lvl 4+) & animated Turbo flames
       ctx.fillStyle = '#cbd5e1';
@@ -3427,16 +4360,20 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       ctx.textAlign = 'center';
       ctx.fillText('POLITI', 0, 14);
 
-      // Lightbar with intense alternating red/blue bulbs
+      // Lightbar with intense alternating red/blue bulbs (fast halo)
       ctx.fillStyle = '#1e293b';
       ctx.beginPath(); ctx.roundRect(-19, -5, 38, 8, 3); ctx.fill();
+      if (redPhase) {
+        ctx.fillStyle = 'rgba(239,68,68,0.36)';
+        ctx.beginPath(); ctx.arc(-9.5, -1, 14, 0, Math.PI * 2); ctx.fill();
+      } else {
+        ctx.fillStyle = 'rgba(59,130,246,0.36)';
+        ctx.beginPath(); ctx.arc(9.5, -1, 14, 0, Math.PI * 2); ctx.fill();
+      }
       ctx.fillStyle = redPhase ? '#ff2a2a' : '#7f1d1d';
-      ctx.shadowColor = '#ef4444'; ctx.shadowBlur = redPhase ? 16 : 0;
       ctx.beginPath(); ctx.roundRect(-17, -4, 15, 6, 2); ctx.fill();
       ctx.fillStyle = !redPhase ? '#3b82f6' : '#1e3a8a';
-      ctx.shadowColor = '#3b82f6'; ctx.shadowBlur = !redPhase ? 16 : 0;
       ctx.beginPath(); ctx.roundRect(2, -4, 15, 6, 2); ctx.fill();
-      ctx.shadowBlur = 0;
 
       // Headlights & taillights
       ctx.fillStyle = '#fef9c3';
@@ -3505,24 +4442,23 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       // Glowing yellow Oslo TAXI roof sign
       if (isTaxi) {
+        ctx.fillStyle = 'rgba(250,204,21,0.22)';
+        ctx.beginPath(); ctx.roundRect(-19, -11, 38, 19, 6); ctx.fill();
         ctx.fillStyle = '#111827';
         ctx.beginPath(); ctx.roundRect(-16, -8, 32, 13, 4); ctx.fill();
         ctx.fillStyle = '#fde047';
-        ctx.shadowColor = '#facc15';
-        ctx.shadowBlur = 10;
         ctx.font = '900 9.5px sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText('TAXI', 0, 2);
-        ctx.shadowBlur = 0;
       }
 
       // Headlights & glowing red taillights
       ctx.fillStyle = '#fef9c3';
       ctx.fillRect(-hw + 5, -hh + 1, 10, 4); ctx.fillRect(hw - 15, -hh + 1, 10, 4);
+      ctx.fillStyle = 'rgba(239,68,68,0.32)';
+      ctx.fillRect(-hw + 3, hh - 7, 15, 8); ctx.fillRect(hw - 18, hh - 7, 15, 8);
       ctx.fillStyle = '#ef4444';
-      ctx.shadowColor = '#ef4444'; ctx.shadowBlur = 7;
       ctx.fillRect(-hw + 5, hh - 5, 11, 4); ctx.fillRect(hw - 16, hh - 5, 11, 4);
-      ctx.shadowBlur = 0;
 
       ctx.restore();
     }
@@ -3562,12 +4498,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
 
       // Pulsing amber hazard beacons
+      ctx.fillStyle = 'rgba(245,158,11,' + (pulse * 0.34).toFixed(2) + ')';
+      ctx.beginPath(); ctx.arc(-20, -15, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(20, -15, 10, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = 'rgba(251,191,36,' + pulse.toFixed(2) + ')';
-      ctx.shadowColor = '#f59e0b';
-      ctx.shadowBlur = 14 * pulse;
       ctx.beginPath(); ctx.arc(-20, -15, 5, 0, Math.PI * 2); ctx.fill();
       ctx.beginPath(); ctx.arc(20, -15, 5, 0, Math.PI * 2); ctx.fill();
-      ctx.shadowBlur = 0;
 
       ctx.restore();
     }
@@ -3776,6 +4712,32 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       // Objects
       for (const o of objects) {
         if (o.type === 'gold') drawGoldBar(o.drawX !== undefined ? o.drawX : LANES[o.lane], o.y, o.seed || 0);
+        else if (o.type === 'speedtrap') {
+          const lx = LANES[o.lane];
+          const pulse = Math.floor(performance.now() / 100) % 2 === 0;
+          ctx.fillStyle = pulse ? 'rgba(239,68,68,0.16)' : 'rgba(250,204,21,0.16)';
+          ctx.fillRect(lx - 52, o.y - 24, 104, 48);
+          ctx.fillStyle = pulse ? 'rgba(239,68,68,0.34)' : 'rgba(250,204,21,0.32)';
+          ctx.fillRect(lx - 48, o.y - 15, 96, 30);
+          ctx.fillStyle = pulse ? 'rgba(248,113,113,0.9)' : 'rgba(253,224,71,0.9)';
+          ctx.fillRect(lx - 50, o.y - 1.5, 100, 3);
+          ctx.strokeStyle = pulse ? '#ef4444' : '#fde047';
+          ctx.lineWidth = 3;
+          ctx.setLineDash([8, 6]);
+          ctx.beginPath();
+          ctx.moveTo(lx - 48, o.y - 15); ctx.lineTo(lx + 48, o.y - 15);
+          ctx.moveTo(lx - 48, o.y + 15); ctx.lineTo(lx + 48, o.y + 15);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.fillStyle = '#090f1d';
+          ctx.strokeStyle = pulse ? '#ef4444' : '#fde047';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath(); ctx.roundRect(lx - 38, o.y - 11, 76, 22, 7); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#fde047';
+          ctx.font = '900 10.5px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('📸 UP LASER', lx, o.y + 4);
+        }
         else if (o.type === 'lady') drawRoadsideLady(o);
         else if (o.type === 'barrier') drawBarrier(LANES[o.lane], o.y);
         else if (o.type === 'police') drawPoliceCar(LANES[o.lane], o.y, false);
@@ -3816,16 +4778,60 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       ctx.restore();
 
+      // Lightweight Oslo night rain (20 slanted strokes, zero blur)
+      if (rainActive) {
+        ctx.strokeStyle = 'rgba(186,230,253,0.34)';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        for (let i = 0; i < 20; i++) {
+          const rd = rainDrops[i];
+          const rx = (rd.x / 440) * viewW;
+          const ry = (rd.y / 760) * viewH;
+          ctx.moveTo(rx, ry);
+          ctx.lineTo(rx - 4, ry + rd.len);
+        }
+        ctx.stroke();
+      }
+
+      if (cameraFlashTimer > 0) {
+        ctx.fillStyle = 'rgba(255,255,255,' + (cameraFlashTimer * 0.65).toFixed(2) + ')';
+        ctx.fillRect(0, 0, viewW, viewH);
+      }
+
       // Screen-space glassmorphism Oslo district pill
       const distIdx = Math.floor(distance / 1100) % DISTRICTS.length;
       ctx.fillStyle = 'rgba(8,13,24,0.78)';
-      ctx.strokeStyle = 'rgba(251,191,36,0.5)';
+      ctx.strokeStyle = rainActive ? 'rgba(56,189,248,0.6)' : 'rgba(251,191,36,0.5)';
       ctx.lineWidth = 1.4;
-      ctx.beginPath(); ctx.roundRect(10, 10, 170, 28, 14); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.roundRect(10, 10, 184, 28, 14); ctx.fill(); ctx.stroke();
       ctx.fillStyle = '#fde047';
       ctx.font = '800 11.5px sans-serif';
       ctx.textAlign = 'left';
-      ctx.fillText(DISTRICTS[distIdx], 21, 28);
+      ctx.fillText(DISTRICTS[distIdx] + (rainActive ? ' 🌧️' : ''), 21, 28);
+
+      // UP speed trap 2-second warning banner + lane indicator
+      if (upWarnTimer > 0) {
+        const flash = Math.floor(performance.now() / 130) % 2 === 0;
+        ctx.fillStyle = flash ? 'rgba(220,38,38,0.92)' : 'rgba(217,119,6,0.92)';
+        ctx.beginPath(); ctx.roundRect(viewW / 2 - 146, 46, 292, 30, 15); ctx.fill();
+        ctx.fillStyle = '#fff';
+        ctx.font = '900 11.5px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('📸 UP-KONTROLL FORUT — BYTT FIL!', viewW / 2, 65);
+        const warnScreenX = roadOffX + LANES[upWarnLane] * scale;
+        ctx.fillStyle = flash ? '#ef4444' : '#fde047';
+        ctx.font = '900 14px sans-serif';
+        ctx.fillText('⚠️ FIL ' + (upWarnLane + 1), warnScreenX, 94);
+      } else if (goldConvoyTimer > 0) {
+        ctx.fillStyle = 'rgba(180,83,9,0.92)';
+        ctx.strokeStyle = '#fde047';
+        ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.roundRect(viewW / 2 - 134, 46, 268, 28, 14); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#fef08a';
+        ctx.font = '900 11.5px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('✨ GULLKONVOI! 2× GULL (' + goldConvoyTimer.toFixed(1) + 's)', viewW / 2, 64);
+      }
 
       // Sleek fading district entry banner
       if (districtBannerTimer > 0) {
@@ -3835,11 +4841,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         ctx.fillStyle = 'rgba(8,13,24,0.84)';
         ctx.strokeStyle = 'rgba(56,189,248,0.65)';
         ctx.lineWidth = 1.8;
-        ctx.beginPath(); ctx.roundRect(viewW / 2 - 115, 50, 230, 34, 17); ctx.fill(); ctx.stroke();
+        const banY = (upWarnTimer > 0 || goldConvoyTimer > 0) ? 84 : 50;
+        ctx.beginPath(); ctx.roundRect(viewW / 2 - 115, banY, 230, 34, 17); ctx.fill(); ctx.stroke();
         ctx.fillStyle = '#f8fafc';
         ctx.font = '900 13px sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillText('📍 ' + DISTRICTS[distIdx], viewW / 2, 72);
+        ctx.fillText('📍 ' + DISTRICTS[distIdx], viewW / 2, banY + 22);
         ctx.restore();
       }
 
@@ -3953,13 +4960,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         policeY = Math.min(LH + 90, policeY + 70);
         chaseTimer = Math.max(0, chaseTimer - 1.6);
       }
-      syncUI();
+      syncHudUI(true);
     }
 
     function finishRun(reasonTitle, cashedOut) {
       running = false;
       paused = false;
       cancelAnimationFrame(raf);
+      raf = 0;
       const bmw = getBmw();
       const finalScore = Math.floor(score);
       const isNewBest = finalScore > bmw.best;
@@ -3970,14 +4978,20 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       bmw.totalGold += runGold;
       bmw.totalPassengers += runPassengers;
       bmw.totalEscapes += runEscapes;
+      if (state) state.roundLadies = (state.roundLadies || 0) + runPassengers;
       const newDame = getDameStatus(bmw.totalPassengers);
       const dameUp = newDame.level > prevDame.level;
       const dameBonusMul = 1 + newDame.tier.bonusPct / 100;
 
       const ex = express; express = null;
       const cashReward = finalScore > 0
-        ? Math.min(25000, Math.round((finalScore * 0.55 + (runGold * 120 + runPassengers * 200) * dameBonusMul + runEscapes * 400) * empireBonus().rewardMul))
+        ? Math.min(45000, Math.round((finalScore * 0.55 + (runGold * 120 + runPassengers * 200) * dameBonusMul + runEscapes * 400) * empireBonus().rewardMul * getDistrictMultiplier()))
         : 0;
+      stopBmwEngine();
+      if (cashedOut && cashReward > 0) {
+        vibrate([20, 30, 20]);
+        bmwSound('cashout');
+      }
       let exOk = false;
       if (ex) { exOk = !!cashedOut && reasonTitle.indexOf('🏁') === 0; try { ex.done(exOk); } catch (e) { console.error(e); } }
 
@@ -4030,17 +5044,19 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       addSparks(carX, PLAYER_Y - 16, '#f97316', 18, 200);
       addSparks(carX, PLAYER_Y - 16, '#fde047', 10, 140);
       bmwSound('hit');
+      vibrate(90);
       if (lives <= 0) {
         finishRun(reason || '💥 Krasj i Oslo-trafikken!', false);
       } else {
         invuln = 2.5;
         combo = 1;
         addPopup(carX, PLAYER_Y - 76, '🛡️ SKJOLD AKTIVT! (' + lives + ' liv igjen)', '#38bdf8', 16);
-        syncUI();
+        syncHudUI(true);
       }
     }
 
     function step(ts) {
+      raf = 0;
       if (!running || paused) return;
       if (!lastTs) lastTs = ts;
       const dt = Math.min(0.05, Math.max(0.001, (ts - lastTs) / 1000));
@@ -4062,20 +5078,70 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
 
       const bmw = getBmw();
+      const carModel = getCarModel();
       const E = empireBonus();
       const boost = turboTimer > 0 ? (165 + bmw.motor * 14) : 0;
-      const curSpeed = speed + boost;
+      const curSpeed = (speed + boost) * carModel.speedMul;
+      runTime += dt;
+      if (cameraFlashTimer > 0) cameraFlashTimer = Math.max(0, cameraFlashTimer - dt * 2.4);
+      if (rainActive) {
+        for (let i = 0; i < rainDrops.length; i++) {
+          const rd = rainDrops[i];
+          rd.y += (curSpeed * 1.35 + 220) * dt;
+          rd.x -= 65 * dt;
+          if (rd.y > 760) { rd.y = -20; rd.x = (rd.x + 173) % 440; }
+          if (rd.x < 0) rd.x += 440;
+        }
+      }
 
+      const prevMult = getDistrictMultiplier();
       distance += curSpeed * dt;
       roadOffset = (roadOffset + curSpeed * dt) % 10000;
+      const nextMult = getDistrictMultiplier();
+      if (nextMult > prevMult) {
+        addPopup(RW / 2, PLAYER_Y - 110, '🔥 MULTIPLIKATOR ×' + nextMult.toFixed(1) + '!', '#fde047', 20);
+        addSparks(carX, PLAYER_Y - 20, '#fde047', 16, 180);
+      }
       const curDistIdx = Math.floor(distance / 1100) % DISTRICTS.length;
       if (curDistIdx !== lastDistrictIdx) {
         lastDistrictIdx = curDistIdx;
         districtBannerTimer = 2.2;
+        rainActive = !!RAIN_DISTRICTS[curDistIdx];
+        if (rainActive) addPopup(RW / 2, PLAYER_Y - 125, '🌧️ OSLO-NATTREGN!', '#7dd3fc', 16);
       }
       if (districtBannerTimer > 0) districtBannerTimer = Math.max(0, districtBannerTimer - dt);
 
-      score += (30 + bmw.motor * 9 + (turboTimer > 0 ? 45 : 0)) * E.scoreMul * dt;
+      // Periodic special road events: UP-fartskontroll & Gullkonvoi
+      if (upWarnTimer > 0) {
+        upWarnTimer -= dt;
+        if (upWarnTimer <= 0) {
+          upWarnTimer = 0;
+          objects.push({ type: 'speedtrap', lane: upWarnLane, y: -40, speedFactor: 1.0, checked: false });
+        }
+      } else if (goldConvoyTimer > 0) {
+        goldConvoyTimer = Math.max(0, goldConvoyTimer - dt);
+        if (Math.random() < dt * 2.2 && !objects.some(o => o.type === 'gold' && o.y < 110)) {
+          objects.push({ type: 'gold', lane: Math.floor(Math.random() * 3), y: -36, seed: Math.random() * 6 });
+        }
+      } else if (runTime >= 14) {
+        nextEventTimer -= dt;
+        if (nextEventTimer <= 0) {
+          if (Math.random() < 0.52) {
+            upWarnLane = lane;
+            upWarnTimer = 2.0;
+            bmwSound('upWarn');
+            vibrate([15, 25, 15]);
+          } else {
+            goldConvoyTimer = 8.0;
+            bmwSound('convoy');
+            addPopup(RW / 2, PLAYER_Y - 108, '✨ GULLKONVOI! 2× GULL I 8 SEK', '#fde047', 18);
+            vibrate([20, 30, 20]);
+          }
+          nextEventTimer = 18 + Math.random() * 8;
+        }
+      }
+
+      score += (30 + bmw.motor * 9 + (turboTimer > 0 ? 45 : 0)) * E.scoreMul * carModel.scoreMul * dt;
       if (express) { express.t += dt; if (express.t >= express.dur) { finishRun('🏁 Fremme i ' + express.to + '!', true); return; } }
       // Gentle, enjoyable acceleration curve
       speed = Math.min(395 + bmw.motor * 20, speed + 2.4 * dt);
@@ -4118,7 +5184,8 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       // Gentler Police radar & active pursuit
       if (!chaseActive) {
-        wanted = Math.min(100, wanted + (1.8 + (turboTimer > 0 ? 1.8 : 0)) * E.heatMul * dt);
+        const heatScale = 0.85 + getDistrictMultiplier() * 0.35;
+        wanted = Math.min(100, wanted + (1.8 + (turboTimer > 0 ? 1.8 : 0)) * E.heatMul * heatScale * dt);
         policeY = Math.min(LH + 120, policeY + 110 * dt);
         if (wanted >= 100) startPoliceChase();
       } else {
@@ -4174,13 +5241,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
           if (Math.abs(gx - carX) < 64 + E.magnet * 16 && distY < 74 + E.magnet * 12) {
             const dmLive = getDameStatus(bmw.totalPassengers + runPassengers);
             const dameMul = 1 + dmLive.tier.bonusPct / 100;
-            const gain = bmw.style >= 4 && Math.random() < 0.25 ? 2 : 1;
-            const pts = Math.round((150 + bmw.style * 30) * gain * E.scoreMul * dameMul);
+            let gain = bmw.style >= 4 && Math.random() < 0.25 ? 2 : 1;
+            if (goldConvoyTimer > 0) gain *= 2;
+            const pts = Math.round((150 + bmw.style * 30) * gain * E.scoreMul * dameMul * carModel.scoreMul * carModel.goldMul);
             runGold += gain;
             score += pts;
             nitro = Math.min(100, nitro + 14);
             wanted = Math.min(100, wanted + 3);
             bmwSound('gold');
+            vibrate(10);
             addSparks(gx, o.y, '#fde047', 12, 160);
             addPopup(gx, o.y - 18, '+' + gain + ' GULL (+' + pts + ')', '#fde047', 17);
             continue;
@@ -4199,13 +5268,31 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
             score += pts;
             nitro = Math.min(100, nitro + 18);
             bmwSound('lady');
+            vibrate([15, 30, 15]);
             addSparks(LANES[o.lane], o.y, '#f472b6', 14, 170);
             addPopup(LANES[o.lane], o.y - 24, '💃 DAME ×' + combo + '! (+' + pts + ')', '#f9a8d4', 18);
             if (nextDm.level > prevDm.level) {
+              bmwSound('dameUp');
               addSparks(carX, PLAYER_Y - 24, nextDm.tier.color, 26, 230);
-              addPopup(LW / 2, PLAYER_Y - 96, nextDm.tier.icon + ' NY STATUS: ' + nextDm.tier.name.toUpperCase() + '!', nextDm.tier.color, 20);
+              addPopup(RW / 2, PLAYER_Y - 96, nextDm.tier.icon + ' NY STATUS: ' + nextDm.tier.name.toUpperCase() + '!', nextDm.tier.color, 20);
             }
             continue;
+          }
+        } else if (o.type === 'speedtrap') {
+          if (!o.checked && o.y >= PLAYER_Y - 18) {
+            o.checked = true;
+            if (Math.abs(LANES[o.lane] - carX) < 46) {
+              wanted = Math.min(100, wanted + 25);
+              cameraFlashTimer = 1.0;
+              bmwSound('siren');
+              vibrate([40, 30, 40]);
+              addPopup(carX, PLAYER_Y - 68, '📸 UP-FARTSBOT! +25 POLITI', '#ef4444', 18);
+            } else {
+              score += 120;
+              bmwSound('upDodge');
+              vibrate(12);
+              addPopup(carX, PLAYER_Y - 68, '😎 UNNGIKK UP! +120', '#4ade80', 17);
+            }
           }
         } else {
           // Forgiving ~22% shrunk arcade hitbox for traffic / barrier / patrol police
@@ -4241,12 +5328,14 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       for (const sp of sparks) { sp.x += sp.vx * dt; sp.y += sp.vy * dt; sp.life -= dt; }
       sparks = sparks.filter(sp => sp.life > 0);
 
-      syncUI();
+      updateBmwEngine(curSpeed, turboTimer > 0);
+      syncHudUI(false);
       paint();
       if (running && !paused) raf = requestAnimationFrame(step);
     }
 
     function openFullscreen() {
+      if (typeof window.__stopShowroomLoop === 'function') window.__stopShowroomLoop();
       isOpen = true;
       modalOpen = true;
       overlay.classList.add('open');
@@ -4256,9 +5345,11 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     }
 
     function closeFullscreen(goTab) {
+      stopBmwEngine();
       running = false;
       paused = false;
       cancelAnimationFrame(raf);
+      raf = 0;
       isOpen = false;
       modalOpen = false;
       showFsModal(null);
@@ -4267,6 +5358,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       document.body.classList.remove('bmw-fs-open');
       if (goTab) switchTab(goTab);
       syncUI();
+      if (typeof window.__maybeStartShowroomLoop === 'function') window.__maybeStartShowroomLoop();
     }
 
     function start(keepExpress) {
@@ -4275,6 +5367,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       openFullscreen();
       showFsModal(null);
       cancelAnimationFrame(raf);
+      raf = 0;
       const bmw = getBmw();
       lane = 1;
       carX = LANES[1];
@@ -4296,6 +5389,13 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       distance = 0;
       lastDistrictIdx = 0;
       districtBannerTimer = 1.8;
+      runTime = 0;
+      nextEventTimer = 14;
+      upWarnTimer = 0;
+      upWarnLane = 1;
+      goldConvoyTimer = 0;
+      cameraFlashTimer = 0;
+      rainActive = false;
       speed = 215 + (bmw.motor - 1) * 14;
       spawnTimer = 0.4;
       ladyTimer = 1.2;
@@ -4315,10 +5415,21 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       running = true;
       paused = false;
       lastTs = 0;
+      startBmwEngine();
       syncUI();
       paint();
       raf = requestAnimationFrame(step);
     }
+
+    window.__bmwTest = {
+      triggerUpControl: (targetLane) => { upWarnLane = typeof targetLane === 'number' ? clamp(targetLane, 0, 2) : lane; upWarnTimer = 0.08; },
+      triggerGoldConvoy: () => { goldConvoyTimer = 8.0; addPopup(RW / 2, PLAYER_Y - 108, '✨ GULLKONVOI! 2× GULL I 8 SEK', '#fde047', 18); },
+      setRain: (on) => { rainActive = !!on; },
+      addLadies: (n) => { runPassengers += (n || 1); },
+      getState: () => ({ running, rainActive, upWarnTimer, goldConvoyTimer, wanted, score, runGold, runPassengers, objectsCount: objects.length, model: getCarModel().id }),
+      startRun: () => start(false),
+      finishNow: () => finishRun('🏁 Test ferdig', true)
+    };
 
     function togglePause(forcePause) {
       if (!running) return;
@@ -4326,14 +5437,18 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       if (next === paused) return;
       paused = next;
       if (paused) {
+        stopBmwEngine();
         cancelAnimationFrame(raf);
+        raf = 0;
         showFsModal('pause');
       } else {
+        cancelAnimationFrame(raf);
         showFsModal(null);
+        startBmwEngine();
         lastTs = 0;
         raf = requestAnimationFrame(step);
       }
-      syncUI();
+      syncHudUI(true);
       paint();
     }
 
@@ -4397,15 +5512,12 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     el('bmwBackBtn').addEventListener('click', () => switchTab('market'));
 
     el('bmwMuteBtn').addEventListener('click', () => {
-      muted = !muted;
-      try { localStorage.setItem('brunost_wars_muted', muted ? '1' : '0'); } catch (e) {}
-      syncMuteBtn();
+      setMuted(!muted);
+      if (!muted && running && !paused) startBmwEngine();
     });
+    window.addEventListener('pagehide', () => { stopBmwEngine(); });
 
-    el('bmwUpgMotor').addEventListener('click', () => buyUpgrade('motor'));
-    el('bmwUpgTurbo').addEventListener('click', () => buyUpgrade('turbo'));
-    el('bmwUpgStyle').addEventListener('click', () => buyUpgrade('style'));
-    el('bmwUpgArmor').addEventListener('click', () => buyUpgrade('armor'));
+    /* Alle oppgraderinger er i Garasjen */
 
     // Keyboard controls (active in fullscreen overlay, or Enter on lobby tab)
     document.addEventListener('keydown', (e) => {
@@ -4446,6 +5558,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
     }, { passive: true });
 
+    canvas.addEventListener('touchcancel', () => {
+      tsX = 0; tsY = 0; tsTime = 0;
+    }, { passive: true });
+
     canvas.addEventListener('pointerdown', (e) => {
       if (e.pointerType === 'touch' || !running || paused) return;
       const rect = canvas.getBoundingClientRect();
@@ -4453,8 +5569,17 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       move(relX < 0.5 ? -1 : 1);
     });
 
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        stopBmwEngine();
+        if (running && !paused) togglePause(true);
+      }
+    });
+
+    window.__bmwRafId = () => raf;
+
     window.__bmwDebug = () => ({
-      isOpen, running, paused, lane, score: Math.floor(score), runGold, runPassengers, runEscapes, runNearMiss,
+      isOpen, running, paused, lane, score: Math.floor(score), multiplier: getDistrictMultiplier(), liveCash: calcLiveCashReward(), runGold, runPassengers, runEscapes, runNearMiss,
       lives, maxLives, nitro: Math.floor(nitro), turboTimer, wanted: Math.floor(wanted),
       chaseActive, objectsCount: objects.length, viewW, viewH, dpr,
       hasGold: objects.some(o => o.type === 'gold'),
@@ -4491,21 +5616,17 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     { name: 'Brunost-Imperiets Hovedkvarter', cost: 220000, req: 220000, cap: 150, inc: 6000, trips: 2 }
   ];
   const CLUB_TIERS = [
-    { name: 'Kjellerstue', cost: 4000, req: 0, inc: 200, slots: 1 },
-    { name: 'Bakrom-lounge', cost: 15000, req: 15000, inc: 600, slots: 2 },
-    { name: 'Oslo VIP-Klubb', cost: 40000, req: 45000, inc: 1400, slots: 3 },
-    { name: 'Aker Brygge Takterrasse', cost: 100000, req: 110000, inc: 3000, slots: 4 },
-    { name: 'Doggis Medlemsklubb', cost: 250000, req: 260000, inc: 5000, slots: 6 }
+    { name: 'Kjellerlounge', cost: 15000, inc: 500, slots: 1, desc: '+500 kr/dag, 1 gjengplass, +6 % BMW-belønning og flere damer.' },
+    { name: 'VIP-Bar', cost: 45000, inc: 1300, slots: 2, desc: '+1 300 kr/dag, 2 gjengplasser, +12 % BMW-belønning og flere damer.' },
+    { name: 'Nattklubb på Løkka', cost: 120000, inc: 2800, slots: 3, desc: '+2 800 kr/dag, 3 gjengplasser (alle roller), +18 % BMW-belønning.' },
+    { name: 'Aker Brygge VIP', cost: 300000, inc: 5800, slots: 3, desc: '+5 800 kr/dag, 3 gjengplasser, +24 % BMW-belønning og flere damer.' },
+    { name: 'Oslo Kongesuite', cost: 700000, inc: 11000, slots: 3, desc: '+11 000 kr/dag, 3 gjengplasser, +30 % BMW-belønning og maks damer.' }
   ];
   const CREW_ROLES = [
-    { id: 'utkikk', icon: '👀', name: 'Utkikk', cost: 4000, club: 1, desc: '−15 % tollrisiko og 15 % saktere politijakt i BMW.' },
-    { id: 'kurer', icon: '🎒', name: 'Kurer', cost: 5000, club: 1, desc: '+25 lagerplass i hovedspillet.' },
-    { id: 'mekaniker', icon: '🔧', name: 'Mekaniker', cost: 9000, club: 2, desc: '−20 % på garasjen og 20 % raskere Turbo.' },
-    { id: 'gatefikser', icon: '🤝', name: 'Gatefikser', cost: 8000, club: 2, desc: '+600 kr/dag i passiv inntekt.' },
-    { id: 'flukt', icon: '🏁', name: 'Fluktsjåfør', cost: 15000, club: 3, desc: '+1 daglig BMW-ekspresstur og saktere politijakt.' },
-    { id: 'topp', icon: '💼', name: 'Toppforhandler', cost: 25000, club: 4, desc: '+5 % salgspris, +25 % BMW-belønning og høyere kombo.' }
+    { id: 'speider',     icon: '🔍', name: 'Speider',     cost: 6000,  club: 1, desc: '−50 % på markedstips, −3 % kjøpspris og +3 % salgspris.' },
+    { id: 'fikser',      icon: '🕶️', name: 'Fikser',      cost: 12000, club: 2, desc: '−25 % tollrisiko, −20 % politi-varme i BMW og +1 daglig BMW-ekspresstur.' },
+    { id: 'innkasserer', icon: '💼', name: 'Innkasserer', cost: 20000, club: 3, desc: '+1 200 kr/dag passiv inntekt, +20 lagerplass og +20 % BMW-belønning.' }
   ];
-
   function migrateEmpire(out, s) {
     const g = (s && s.garage && typeof s.garage === 'object') ? s.garage : {};
     out.garage = {};
@@ -4518,7 +5639,9 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     out.clubhouse = clamp(Math.floor(Number(s && s.clubhouse) || 0), 0, 5);
     const crew = (s && s.crew && typeof s.crew === 'object') ? s.crew : {};
     out.crew = {};
-    for (const r of CREW_ROLES) if (crew[r.id]) out.crew[r.id] = true;
+    if (crew.speider || crew.topp) out.crew.speider = true;
+    if (crew.fikser || crew.utkikk || crew.flukt) out.crew.fikser = true;
+    if (crew.innkasserer || crew.gatefikser || crew.kurer || crew.mekaniker) out.crew.innkasserer = true;
     const slots = clubSlotsFor(out.clubhouse);
     let n = 0; for (const r of CREW_ROLES) { if (out.crew[r.id]) { n++; if (n > slots) delete out.crew[r.id]; } }
     out.gang = (s && s.gang && typeof s.gang === 'object' && s.gang.id) ? { id: String(s.gang.id).slice(0, 24), name: String(s.gang.name || 'Gjengen').slice(0, 30), tag: String(s.gang.tag || 'OSLO').slice(0, 6), members: Array.isArray(s.gang.members) ? s.gang.members.slice(0, 30) : [] } : null;
@@ -4540,21 +5663,22 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     const H = hq > 0 ? HQ_TIERS[hq - 1] : { cap: 0, inc: 0, trips: 0 };
     const C = cl > 0 ? CLUB_TIERS[cl - 1] : { inc: 0 };
     const motor = gLvl('motor');
+    const dameSellPct = getDameSellBonusPct() / 100;
     return {
-      cap: (gLvl('trunk') - 1) * 10 + H.cap + (hasCrew('kurer') ? 25 : 0),
-      income: H.inc + C.inc + (hasCrew('gatefikser') ? 600 : 0),
-      tollMul: (1 - hq * 0.05) * (hasCrew('utkikk') ? 0.85 : 1),
-      buyMul: 1 - hq * 0.01,
-      sellMul: 1 + hq * 0.01 + (hasCrew('topp') ? 0.05 : 0),
-      trips: 1 + (motor >= 3 ? 1 : 0) + (motor >= 5 ? 1 : 0) + H.trips + (hasCrew('flukt') ? 1 : 0),
-      garageMul: hasCrew('mekaniker') ? 0.8 : 1,
-      turboMul: hasCrew('mekaniker') ? 1.2 : 1,
+      cap: (gLvl('trunk') - 1) * 10 + H.cap + (hasCrew('innkasserer') ? 20 : 0),
+      income: H.inc + C.inc + (hasCrew('innkasserer') ? 1200 : 0),
+      tollMul: (1 - hq * 0.05) * (hasCrew('fikser') ? 0.75 : 1),
+      buyMul: (1 - hq * 0.01) * (hasCrew('speider') ? 0.97 : 1),
+      sellMul: 1 + hq * 0.01 + (hasCrew('speider') ? 0.03 : 0) + dameSellPct,
+      trips: 1 + (motor >= 3 ? 1 : 0) + (motor >= 5 ? 1 : 0) + H.trips + (hasCrew('fikser') ? 1 : 0),
+      garageMul: 1,
+      turboMul: 1 + (gLvl('turbo') - 1) * 0.05,
       tires: gLvl('tires') - 1,
       magnet: gLvl('magnet') - 1,
-      heatMul: Math.max(0.35, 1 - (gLvl('jammer') - 1) * 0.1 - (hasCrew('flukt') ? 0.1 : 0) - (hasCrew('utkikk') ? 0.15 : 0)),
+      heatMul: Math.max(0.35, 1 - (gLvl('jammer') - 1) * 0.1 - (hasCrew('fikser') ? 0.20 : 0)),
       scoreMul: 1 + (gLvl('style') - 1) * 0.08,
-      rewardMul: 1 + cl * 0.06 + (hasCrew('topp') ? 0.25 : 0),
-      comboMax: 5 + cl + (hasCrew('topp') ? 1 : 0),
+      rewardMul: 1 + cl * 0.06 + (hasCrew('innkasserer') ? 0.20 : 0),
+      comboMax: 5 + cl + (hasCrew('innkasserer') ? 1 : 0),
       ladyEvery: Math.max(1.8, 3.3 - cl * 0.3),
       rep: cl * 0.5
     };
@@ -4586,17 +5710,18 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       if (ok) {
         state.city = city;
         state.stats.totalTravel += 1;
-        state.prices = rollPrices(city, state.difficulty);
+        state.cityPrices[city]._seenDay = state.day;
+        state.prices = state.cityPrices[city];
         state.lastPriceCity = city;
-        addLog(state, '🚘 BMW-ekspress fra ' + from + ' til ' + city + ' – du sparte 1 dag! Markedet er nytt.', 'good');
+        addLog(state, '🚘 BMW-ekspress fra ' + from + ' til ' + city + ' – du sparte 1 dag!', 'good');
       } else {
         state.city = city;
         state.day += 1;
         state.stats.totalTravel += 1;
         empireNewDay();
-        if (state.debt > 0) { const i = Math.ceil(state.debt * 0.08); state.debt += i; addLog(state, 'Renter tikker: gjelden økte med ' + fmt(i) + '.', 'bad'); }
-        state.prices = rollPrices(city, state.difficulty);
-        state.lastPriceCity = city;
+        if (state.debt > 0) { const i = Math.ceil(state.debt * 0.04); state.debt += i; addLog(state, 'Renter (4 %): gjelden økte med ' + fmt(i) + '.', 'bad'); }
+        driftAllCityPrices();
+        advanceRivals();
         addLog(state, '💥 BMW-ekspressen krasjet. Du kom deg til ' + city + ', men det tok 1 dag.', 'bad');
         failExpiredMissions();
         maybeGenerateMissionOffers();
@@ -4657,48 +5782,28 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
   function releaseCrew(id) { if (!hasCrew(id)) return; delete state.crew[id]; empMsg('empClubMsg', 'Gjengmedlem sluttet.'); save(); render(); }
   function empMsg(id, t) { setText(id, t); if (typeof feedback === 'function') feedback(t, t.indexOf('🔒') === 0 || t.indexOf('mangler') >= 0 || t.indexOf('trenger') >= 0 ? 'bad' : 'good'); }
 
-  // ---- Vennegjeng (uten server) ----
-  function b64e(str) { return btoa(unescape(encodeURIComponent(str))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
-  function b64d(str) { str = String(str).trim().replace(/-/g, '+').replace(/_/g, '/'); while (str.length % 4) str += '='; return decodeURIComponent(escape(atob(str))); }
-  function gangCode() { const g = state.gang; return g ? b64e(JSON.stringify({ i: g.id, n: g.name, t: g.tag })) : ''; }
-  function gangLink() { return location.origin + location.pathname + '?gjeng=' + gangCode(); }
-  function decodeGang(code) { try { const c = String(code).trim().replace(/^.*[?&]gjeng=/, '').split('&')[0]; const o = JSON.parse(b64d(c)); if (o && o.i && o.n) return { id: String(o.i).slice(0, 24), name: String(o.n).slice(0, 30), tag: String(o.t || 'OSLO').slice(0, 6), members: [] }; } catch (e) {} return null; }
-  function myCard() { return { n: state.playerName, l: getCareerLevel(), h: state.bmw.best, w: Math.round(netWorth()), g: state.gang ? state.gang.id : '' }; }
-  function cardCode() { return 'BWK-' + b64e(JSON.stringify(myCard())); }
-  function createGang(name, tag) {
-    name = String(name || '').trim().slice(0, 30); tag = String(tag || '').trim().replace(/[\[\]]/g, '').toUpperCase().slice(0, 6);
-    if (!name) return empMsg('empClubMsg', 'Skriv et gjengnavn først (trenger).');
-    state.gang = { id: Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4), name, tag: tag || 'OSLO', members: [] };
-    addLog(state, '🤝 Du startet vennegjengen [' + state.gang.tag + '] ' + name + '.', 'good');
-    empMsg('empClubMsg', '🤝 Gjengen [' + state.gang.tag + '] ' + name + ' er opprettet! Del invitasjonslenken.');
-    save(); render();
+  // ---- Visuelt Garasje-showroom ----
+  let showroomRaf = 0, showroomLastTs = 0, showroomFlash = 0, showroomFlashKey = '', showroomSizedW = 0, showroomSizedH = 0;
+  window.__showroomRafId = () => showroomRaf;
+  function resizeShowroomCanvas() {
+    const cvs = el('bmwShowroomCanvas');
+    const stageEl = el('bmwShowroomStage');
+    if (!cvs || !stageEl) return;
+    const rect = stageEl.getBoundingClientRect();
+    const cssW = Math.max(280, Math.floor(rect.width || 360));
+    const cssH = Math.max(168, Math.floor(rect.height || 210));
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+    const targetW = Math.floor(cssW * dpr), targetH = Math.floor(cssH * dpr);
+    if (cvs.width !== targetW || cvs.height !== targetH) {
+      cvs.width = targetW;
+      cvs.height = targetH;
+    }
+    showroomSizedW = targetW;
+    showroomSizedH = targetH;
   }
-  function joinGang(code) {
-    const g = decodeGang(code); if (!g) return empMsg('empClubMsg', 'Ugyldig gjengkode – sjekk at du kopierte hele (mangler).');
-    if (state.gang && state.gang.id === g.id) return empMsg('empClubMsg', 'Du er allerede med i [' + g.tag + '] ' + g.name + '.');
-    state.gang = g; addLog(state, '🤝 Du ble med i vennegjengen [' + g.tag + '] ' + g.name + '.', 'good');
-    empMsg('empClubMsg', '🤝 Velkommen i [' + g.tag + '] ' + g.name + '!'); save(); render();
-  }
-  function importCard(code) {
-    if (!state.gang) return empMsg('empClubMsg', 'Opprett eller bli med i en gjeng først (mangler).');
-    let o = null; try { o = JSON.parse(b64d(String(code).trim().replace(/^BWK-/, ''))); } catch (e) {}
-    if (!o || !o.n) return empMsg('empClubMsg', 'Ugyldig spillerkort (mangler).');
-    const m = { name: String(o.n).slice(0, 20), level: clamp(Number(o.l) || 1, 1, 3), best: Math.max(0, Math.floor(Number(o.h) || 0)), worth: Math.floor(Number(o.w) || 0), at: state.day };
-    const i = state.gang.members.findIndex(x => x.name === m.name);
-    if (i >= 0) state.gang.members[i] = m; else state.gang.members.push(m);
-    empMsg('empClubMsg', '👤 ' + m.name + ' er lagt til i gjengoversikten.'); save(); render();
-  }
-  function copyText(t) {
-    const fallback = () => { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); };
-    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).catch(fallback); else fallback(); } catch (e) { fallback(); }
-    feedback('📋 Kopiert!', 'good');
-  }
-  function empireUrlJoin() {
-    try { const p = new URLSearchParams(location.search).get('gjeng'); if (p) { const g = decodeGang(p); if (g && (!state.gang || state.gang.id !== g.id)) { state.gang = g; addLog(state, '🤝 Du ble med i vennegjengen [' + g.tag + '] ' + g.name + ' via invitasjon.', 'good'); save(); } } } catch (e) {}
-  }
-
-  // ---- Visuell Doggis BMW Showroom i Garasjen ----
-  let showroomRaf = 0, showroomFlash = 0, showroomFlashKey = '';
+  window.addEventListener('resize', () => {
+    if (showroomRaf) resizeShowroomCanvas();
+  });
   function triggerShowroomFlash(key) {
     showroomFlash = 1.0;
     showroomFlashKey = key || '';
@@ -4711,6 +5816,25 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     const dot = el('bmwPaintDot');
     if (dot) dot.style.background = p.swatch;
     setText('bmwPaintLabel', 'Lakk: ' + p.name);
+
+    const modelRow = el('bmwModelRow');
+    if (modelRow) {
+      const owned = (state.bmw.ownedModels && typeof state.bmw.ownedModels === 'object') ? state.bmw.ownedModels : { e36: true };
+      const curModel = state.bmw.model || 'e36';
+      modelRow.innerHTML = BMW_MODELS.map(m => {
+        const isOwned = !!owned[m.id];
+        const isActive = curModel === m.id;
+        const unlocked = isOwned || m.isUnlocked(state);
+        const tag = isActive ? '✅ Aktiv · ' + m.badge
+          : isOwned ? 'Velg · ' + m.badge
+          : unlocked ? ('Kjøp: ' + fmt(m.cashCost) + ' + 🪙' + m.goldCost)
+          : ('🔒 ' + m.unlockText);
+        return '<button type="button" class="bmw-model-btn' + (isActive ? ' active' : '') + (!unlocked ? ' locked' : '') + '" data-emp="model" data-key="' + m.id + '">' +
+          '<span class="bmw-model-name">' + (m.id === 'm5_gull' ? '👑 ' : m.id === 'e46' ? '🏎️ ' : '🚘 ') + m.name + '</span>' +
+          '<span class="bmw-model-tag">' + tag + '</span>' +
+        '</button>';
+      }).join('');
+    }
 
     const chipsEl = el('bmwShowroomChips');
     if (chipsEl) {
@@ -4734,17 +5858,11 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
   function drawGarageShowroom(ts) {
     const cvs = el('bmwShowroomCanvas');
-    const stageEl = el('bmwShowroomStage');
-    if (!cvs || !stageEl || !state) return;
-    const rect = stageEl.getBoundingClientRect();
-    const cssW = Math.max(280, Math.floor(rect.width || 360));
-    const cssH = Math.max(168, Math.floor(rect.height || 210));
-    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
-    const targetW = Math.floor(cssW * dpr), targetH = Math.floor(cssH * dpr);
-    if (cvs.width !== targetW || cvs.height !== targetH) {
-      cvs.width = targetW;
-      cvs.height = targetH;
+    if (!cvs || !state) return;
+    if (!showroomSizedW || !showroomSizedH || cvs.width !== showroomSizedW || cvs.height !== showroomSizedH) {
+      resizeShowroomCanvas();
     }
+    if (!cvs.width || !cvs.height) return;
     const c = cvs.getContext('2d');
     if (!c) return;
     const now = typeof ts === 'number' ? ts : performance.now();
@@ -4917,32 +6035,101 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
     }
 
-    const bodyGrad = c.createLinearGradient(0, carY - 16, 0, carY + 52);
-    bodyGrad.addColorStop(0, paint.hi);
-    bodyGrad.addColorStop(0.35, paint.body);
-    bodyGrad.addColorStop(0.78, paint.dark);
-    bodyGrad.addColorStop(1, '#070b14');
+    const carModel = getCarModel();
+    const isE46 = carModel.id === 'e46';
+    const isM5 = carModel.id === 'm5_gull';
+
+    if (isM5) {
+      c.fillStyle = '#0f172a';
+      c.fillRect(68, carY - 9, 4, 18);
+      c.fillRect(80, carY - 9, 4, 18);
+      c.beginPath(); c.roundRect(53, carY - 13, 38, 5.5, 2.5); c.fill();
+      c.fillStyle = '#fde047';
+      c.fillRect(55, carY - 11, 34, 2);
+      c.fillStyle = '#1e293b';
+      c.beginPath(); c.roundRect(57, carY - 20, 32, 4.5, 2); c.fill();
+      c.fillStyle = '#fbbf24';
+      c.fillRect(59, carY - 18.5, 28, 1.5);
+    }
+
+    const bodyGrad = c.createLinearGradient(0, carY - 18, 0, carY + 52);
+    if (isM5) {
+      bodyGrad.addColorStop(0, '#fef08a');
+      bodyGrad.addColorStop(0.22, paint.hi);
+      bodyGrad.addColorStop(0.55, paint.body);
+      bodyGrad.addColorStop(0.85, paint.dark);
+      bodyGrad.addColorStop(1, '#070b14');
+    } else {
+      bodyGrad.addColorStop(0, paint.hi);
+      bodyGrad.addColorStop(0.35, paint.body);
+      bodyGrad.addColorStop(0.78, paint.dark);
+      bodyGrad.addColorStop(1, '#070b14');
+    }
 
     c.fillStyle = bodyGrad;
     c.beginPath();
-    c.moveTo(72, carY + 46);
-    c.lineTo(67, carY + 28);
-    c.lineTo(74, carY + 9);
-    c.lineTo(108, carY + 6);
-    c.lineTo(138, carY - 14);
-    c.lineTo(198, carY - 14);
-    c.lineTo(230, carY + 6);
-    c.lineTo(283, carY + 12);
-    c.lineTo(295, carY + 25);
-    c.lineTo(293, carY + 44);
-    c.lineTo(272, carY + 47);
-    c.lineTo(86, carY + 47);
+    if (isE46) {
+      c.moveTo(69, carY + 46);
+      c.lineTo(64, carY + 26);
+      c.lineTo(74, carY + 7);
+      c.lineTo(106, carY + 4);
+      c.lineTo(142, carY - 17);
+      c.lineTo(196, carY - 16);
+      c.lineTo(234, carY + 5);
+      c.lineTo(288, carY + 12);
+      c.lineTo(299, carY + 26);
+      c.lineTo(296, carY + 45);
+      c.lineTo(274, carY + 48);
+      c.lineTo(84, carY + 48);
+    } else if (isM5) {
+      c.moveTo(66, carY + 47);
+      c.lineTo(62, carY + 27);
+      c.lineTo(71, carY + 6);
+      c.lineTo(108, carY + 4);
+      c.lineTo(136, carY - 16);
+      c.lineTo(205, carY - 16);
+      c.lineTo(238, carY + 5);
+      c.lineTo(292, carY + 10);
+      c.lineTo(304, carY + 25);
+      c.lineTo(301, carY + 45);
+      c.lineTo(276, carY + 48);
+      c.lineTo(82, carY + 48);
+    } else {
+      c.moveTo(72, carY + 46);
+      c.lineTo(67, carY + 28);
+      c.lineTo(74, carY + 9);
+      c.lineTo(108, carY + 6);
+      c.lineTo(138, carY - 14);
+      c.lineTo(198, carY - 14);
+      c.lineTo(230, carY + 6);
+      c.lineTo(283, carY + 12);
+      c.lineTo(295, carY + 25);
+      c.lineTo(293, carY + 44);
+      c.lineTo(272, carY + 47);
+      c.lineTo(86, carY + 47);
+    }
     c.closePath();
     c.fill();
 
-    c.strokeStyle = 'rgba(255,255,255,0.34)';
-    c.lineWidth = 1.4;
+    c.strokeStyle = isM5 ? 'rgba(253,224,71,0.75)' : 'rgba(255,255,255,0.34)';
+    c.lineWidth = isM5 ? 1.8 : 1.4;
     c.stroke();
+
+    if (isE46) {
+      c.fillStyle = '#090d16';
+      c.beginPath(); c.roundRect(222, carY + 22, 16, 6, 2); c.fill();
+      c.fillStyle = '#38bdf8'; c.fillRect(224, carY + 30, 5, 3);
+      c.fillStyle = '#1d4ed8'; c.fillRect(229, carY + 30, 5, 3);
+      c.fillStyle = '#ef4444'; c.fillRect(234, carY + 30, 5, 3);
+    } else if (isM5) {
+      c.fillStyle = '#451a03';
+      c.strokeStyle = '#fde047';
+      c.lineWidth = 2;
+      c.beginPath(); c.roundRect(292, carY + 24, 10, 12, 3); c.fill(); c.stroke();
+      c.strokeStyle = 'rgba(253,224,71,0.85)';
+      c.lineWidth = 2;
+      c.beginPath(); c.moveTo(86, carY + 26); c.lineTo(286, carY + 26); c.stroke();
+    }
 
     if (armor >= 2) {
       c.fillStyle = armor >= 4 ? '#334155' : '#0f172a';
@@ -4979,11 +6166,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
       if (motor >= 4) {
         const mp = 0.65 + Math.sin(now * 0.009) * 0.35;
+        c.fillStyle = motor >= 5 ? ('rgba(251,191,36,' + (mp * 0.35).toFixed(2) + ')') : ('rgba(56,189,248,' + (mp * 0.35).toFixed(2) + ')');
+        c.fillRect(242, carY + 2, 24, 8);
         c.fillStyle = motor >= 5 ? ('rgba(251,191,36,' + mp.toFixed(2) + ')') : ('rgba(56,189,248,' + mp.toFixed(2) + ')');
-        c.shadowColor = motor >= 5 ? '#fbbf24' : '#38bdf8';
-        c.shadowBlur = 10;
         c.fillRect(245, carY + 4.5, 18, 3.2);
-        c.shadowBlur = 0;
       }
     }
 
@@ -5009,11 +6195,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     c.beginPath(); c.moveTo(186, carY - 9); c.lineTo(198, carY + 5); c.stroke();
 
     if (turbo >= 3) {
+      c.fillStyle = 'rgba(56,189,248,0.32)';
+      c.beginPath(); c.roundRect(128, carY - 6, 18, 11.5, 5); c.fill();
       c.fillStyle = '#38bdf8';
-      c.shadowColor = '#38bdf8';
-      c.shadowBlur = 7;
       c.beginPath(); c.roundRect(131, carY - 3, 12, 5.5, 2.5); c.fill();
-      c.shadowBlur = 0;
     }
 
     if (trunk >= 2) {
@@ -5063,17 +6248,15 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     c.closePath();
     c.fill();
 
+    c.fillStyle = 'rgba(186,230,253,0.35)';
+    c.beginPath(); c.roundRect(278, carY + 15, 19, 12, 5); c.fill();
     c.fillStyle = '#f0f9ff';
-    c.shadowColor = '#bae6fd';
-    c.shadowBlur = 12;
     c.beginPath(); c.roundRect(281, carY + 18, 13, 6, 3); c.fill();
-    c.shadowBlur = 0;
 
+    c.fillStyle = 'rgba(239,68,68,0.35)';
+    c.beginPath(); c.roundRect(66, carY + 12, 17, 12, 5); c.fill();
     c.fillStyle = '#ef4444';
-    c.shadowColor = '#ef4444';
-    c.shadowBlur = 10;
     c.beginPath(); c.roundRect(69, carY + 15, 11, 6, 2.5); c.fill();
-    c.shadowBlur = 0;
 
     const wheelR = tires >= 4 ? 21.5 : tires >= 3 ? 20.5 : 19.5;
     const rimR = tires >= 4 ? 14.5 : tires >= 3 ? 13 : 11.5;
@@ -5090,14 +6273,11 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
 
       if (tires >= 2) {
         c.fillStyle = calColor;
-        c.shadowColor = calColor;
-        c.shadowBlur = tires >= 4 ? 8 : 4;
         c.beginPath();
         c.arc(wx, wy, rimR - 2, -0.5, 0.75);
         c.lineTo(wx, wy);
         c.closePath();
         c.fill();
-        c.shadowBlur = 0;
       }
 
       c.strokeStyle = rimColor;
@@ -5136,11 +6316,10 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
           const ga = now * 0.0018 + (gi * Math.PI * 2) / glints;
           const gx = 184 + Math.cos(ga) * 124;
           const gy = carY + 24 + Math.sin(ga) * 40;
+          c.fillStyle = 'rgba(251,191,36,0.32)';
+          c.beginPath(); c.arc(gx, gy, 6, 0, Math.PI * 2); c.fill();
           c.fillStyle = '#fde047';
-          c.shadowColor = '#fbbf24';
-          c.shadowBlur = 8;
           c.beginPath(); c.arc(gx, gy, 2.8, 0, Math.PI * 2); c.fill();
-          c.shadowBlur = 0;
         }
       }
     }
@@ -5159,15 +6338,16 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
       }
     }
 
-    c.fillStyle = 'rgba(10,15,26,0.72)';
-    c.beginPath(); c.roundRect(10, 10, 128, 22, 11); c.fill();
-    c.strokeStyle = 'rgba(244,201,93,0.4)';
-    c.lineWidth = 1;
+    const topBadgeTxt = (isM5 ? '👑 ' : '🚘 ') + carModel.short.toUpperCase() + ' · ' + paint.name.toUpperCase();
+    c.fillStyle = 'rgba(10,15,26,0.78)';
+    c.beginPath(); c.roundRect(10, 10, 188, 22, 11); c.fill();
+    c.strokeStyle = isM5 ? 'rgba(253,224,71,0.75)' : 'rgba(244,201,93,0.4)';
+    c.lineWidth = 1.2;
     c.stroke();
     c.fillStyle = '#fde68a';
-    c.font = '800 10px system-ui, sans-serif';
+    c.font = '800 9.5px system-ui, sans-serif';
     c.textAlign = 'left';
-    c.fillText('🚘 ' + paint.name.toUpperCase(), 19, 24.5);
+    c.fillText(topBadgeTxt, 18, 24.5);
 
     c.fillStyle = 'rgba(10,15,26,0.72)';
     c.beginPath(); c.roundRect(W - 146, 10, 136, 22, 11); c.fill();
@@ -5194,28 +6374,60 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     c.restore();
   }
 
+  function isShowroomVisible() {
+    if (document.hidden || modalOpen) return false;
+    const bmwTab = el('tab-bmw');
+    const garPane = el('hub-garasje');
+    const fsOv = el('bmwFsOverlay');
+    if (fsOv && fsOv.classList.contains('open')) return false;
+    return !!(bmwTab && bmwTab.classList.contains('active') && garPane && garPane.classList.contains('active'));
+  }
+
+  function stopShowroomLoop() {
+    if (showroomRaf) {
+      cancelAnimationFrame(showroomRaf);
+      showroomRaf = 0;
+    }
+  }
+
   function startShowroomLoop() {
-    if (showroomRaf) return;
+    if (showroomRaf || !isShowroomVisible()) return;
+    resizeShowroomCanvas();
+    showroomLastTs = 0;
     function tick(ts) {
-      const bmwTab = el('tab-bmw');
-      const garPane = el('hub-garasje');
-      if (!bmwTab || !bmwTab.classList.contains('active') || !garPane || !garPane.classList.contains('active')) {
-        showroomRaf = 0;
-        return;
+      showroomRaf = 0;
+      if (!isShowroomVisible()) return;
+      if (!showroomLastTs || ts - showroomLastTs >= 32) {
+        showroomLastTs = ts;
+        drawGarageShowroom(ts);
       }
-      drawGarageShowroom(ts);
       showroomRaf = requestAnimationFrame(tick);
     }
     showroomRaf = requestAnimationFrame(tick);
   }
+
+  window.__stopShowroomLoop = stopShowroomLoop;
+  window.__maybeStartShowroomLoop = startShowroomLoop;
+  window.__rafAudit = () => ({
+    bmwRaf: typeof window.__bmwRafId === 'function' ? window.__bmwRafId() : 0,
+    showroomRaf
+  });
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopShowroomLoop();
+    else startShowroomLoop();
+  });
 
   function showHub(name) {
     document.querySelectorAll('.hub-tab').forEach(t => t.classList.toggle('active', t.getAttribute('data-hub') === name));
     document.querySelectorAll('.hub-pane').forEach(p => p.classList.toggle('active', p.id === 'hub-' + name));
     if (name === 'garasje') {
       renderShowroomMeta();
+      resizeShowroomCanvas();
       drawGarageShowroom(performance.now());
       startShowroomLoop();
+    } else {
+      stopShowroomLoop();
     }
   }
   function pips(cur, max) { let h = '<div class="emp-pips">'; for (let i = 1; i <= max; i++) h += '<i class="' + (i <= cur ? 'on' : '') + '"></i>'; return h + '</div>'; }
@@ -5235,7 +6447,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     }
     el('empGarage').innerHTML = '<div class="emp-sum" style="grid-column:1/-1;margin:0"><div>🪙 Gullbarrer<b>' + state.bmw.goldBank + '</b></div><div>💵 Kontanter<b>' + fmt(state.cash) + '</b></div></div>' + h;
     renderShowroomMeta();
-    if (el('hub-garasje') && el('hub-garasje').classList.contains('active')) { drawGarageShowroom(performance.now()); startShowroomLoop(); }
+    if (isShowroomVisible()) { resizeShowroomCanvas(); drawGarageShowroom(performance.now()); startShowroomLoop(); }
     const tierCards = (tiers, cur, kind, extra) => tiers.map((t, i) => {
       const lvl = i + 1, owned = cur >= lvl, isNext = cur === i, locked = isNext && worth < t.req;
       const can = isNext && !locked && state.cash >= t.cost;
@@ -5253,23 +6465,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
         (hired ? '<button type="button" class="small ghost" data-emp="release" data-key="' + r.id + '">Si opp</button>' : '<button type="button" class="small" data-emp="hire" data-key="' + r.id + '"' + (can ? '' : ' disabled') + '>' + (lockedClub ? '🔒 Klubbhus nivå ' + r.club : used >= slots ? 'Ingen ledig plass' : 'Lei inn – ' + fmt(r.cost)) + '</button>') + '</div>';
     }).join('');
     const g = state.gang;
-    let gh = '<div class="emp-card"><div class="emp-row"><span class="muted">Ditt spillernavn:</span><input id="empPlayerName" maxlength="20" value="' + esc(state.playerName) + '"><button type="button" class="small" data-emp="setname">Lagre</button></div>';
-    if (!g) {
-      gh += '<div class="emp-row"><input id="empGangName" maxlength="30" placeholder="Gjengnavn, f.eks. Grønland Gutta"><input id="empGangTag" maxlength="6" placeholder="Tag, f.eks. OSLO" style="flex:0 1 90px"><button type="button" class="small" data-emp="creategang">Opprett gjeng</button></div>' +
-        '<div class="emp-row"><input id="empJoinCode" placeholder="Lim inn gjengkode eller invitasjonslenke"><button type="button" class="small" data-emp="joingang">Bli med</button></div>';
-    } else {
-      const members = [{ name: state.playerName + ' (deg)', level: getCareerLevel(), best: state.bmw.best, worth: Math.round(worth) }].concat(g.members);
-      const totW = members.reduce((a, m) => a + (m.worth || 0), 0), totH = members.reduce((a, m) => a + (m.best || 0), 0);
-      gh += '<div class="emp-head"><span>[' + esc(g.tag) + '] ' + esc(g.name) + '</span><span class="emp-lvl">' + members.length + ' medlemmer</span></div>' +
-        '<div class="emp-sum" style="margin:0"><div>Samlet nettoverdi<b>' + fmt(totW) + '</b></div><div>Samlet BMW-highscore<b>' + fmtNum(totH) + '</b></div></div>' +
-        members.map(m => '<div class="emp-desc">👤 ' + esc(m.name) + ' · nivå ' + m.level + ' · 🏆 ' + fmtNum(m.best || 0) + ' · ' + fmt(m.worth || 0) + '</div>').join('') +
-        '<div class="emp-row"><button type="button" class="small" data-emp="copylink">📋 Kopier invitasjonslenke</button><button type="button" class="small" data-emp="copycode">📋 Kopier gjengkode</button></div>' +
-        '<input class="emp-code" id="empGangCodeOut" readonly value="' + esc(gangCode()) + '">' +
-        '<div class="emp-row"><button type="button" class="small" data-emp="copycard">📋 Kopier mitt spillerkort</button></div>' +
-        '<div class="emp-row"><input id="empCardIn" placeholder="Lim inn venns spillerkort (BWK-...)"><button type="button" class="small" data-emp="importcard">Legg til venn</button></div>' +
-        '<div class="emp-row"><button type="button" class="small ghost" data-emp="leavegang">Forlat gjengen</button></div>';
-    }
-    el('empGang').innerHTML = gh + '</div>';
+
   }
   document.addEventListener('click', function (ev) {
     const t = ev.target && ev.target.closest ? ev.target : null; if (!t) return;
@@ -5278,22 +6474,26 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     const k = b.getAttribute('data-emp'), key = b.getAttribute('data-key');
     if (k === 'garage') buyGarage(key);
     else if (k === 'paint') cycleCarPaint();
+    else if (k === 'model') selectOrBuyCarModel(key);
     else if (k === 'hq') buyTier('hq');
     else if (k === 'club') buyTier('club');
     else if (k === 'hire') hireCrew(key);
     else if (k === 'release') releaseCrew(key);
-    else if (k === 'setname') { state.playerName = (el('empPlayerName').value || 'Doggis').trim().slice(0, 20) || 'Doggis'; save(); render(); }
-    else if (k === 'creategang') createGang(el('empGangName').value, el('empGangTag').value);
-    else if (k === 'joingang') joinGang(el('empJoinCode').value);
-    else if (k === 'copylink') copyText(gangLink());
-    else if (k === 'copycode') copyText(gangCode());
-    else if (k === 'copycard') copyText(cardCode());
-    else if (k === 'importcard') importCard(el('empCardIn').value);
-    else if (k === 'leavegang') { state.gang = null; save(); render(); }
   });
+  {
+    const gt = el('marketGoalsToggle');
+    if (gt) gt.addEventListener('click', () => {
+      const card = el('marketGoalsCard');
+      if (!card) return;
+      const collapsed = card.classList.toggle('collapsed');
+      setText('marketGoalsToggleBtn', collapsed ? 'Vis' : 'Skjul');
+    });
+    const sb = el('shareResultMoreBtn');
+    if (sb) sb.addEventListener('click', () => shareResultCard());
+  }
   { const gb = el('bmwGarageBtn'); if (gb) gb.addEventListener('click', () => setTimeout(() => showHub('garasje'), 0)); }
   document.querySelectorAll('.tab[data-tab="bmw"]').forEach(tb => tb.addEventListener('click', () => setTimeout(() => { if (el('hub-garasje') && el('hub-garasje').classList.contains('active')) { renderShowroomMeta(); drawGarageShowroom(performance.now()); startShowroomLoop(); } }, 30)));
-  window.__emp = { empireBonus, getEffectiveCapacity, fastTripsLeft, startExpressDrive, buyGarage, buyTier, hireCrew, createGang, joinGang, importCard, cardCode, gangCode, gangLink, showHub, cycleCarPaint, drawGarageShowroom, getDameStatus, DAME_TIERS, BMW_PAINTS, getState: () => state };
+  window.__emp = { empireBonus, getEffectiveCapacity, fastTripsLeft, startExpressDrive, buyGarage, buyTier, hireCrew, buyMarketTip, buyArvPerk, resolveInlineDilemma, showHub, showMorePane, cycleCarPaint, selectOrBuyCarModel, getCarModel, BMW_MODELS, ROUND_GOALS, checkRoundGoals, buildShareCardText, shareResultCard, drawGarageShowroom, getDameStatus, getDameSellBonusPct, DAME_TIERS, BMW_PAINTS, ARV_PERKS, getState: () => state };
 
   // ===================== START =====================
   function init() {
@@ -5309,7 +6509,7 @@ body.bmw-fs-open{overflow:hidden!important;overscroll-behavior:none}
     failExpiredMissions();
     checkAchievements();
     save();
-    empireUrlJoin();
+    /* v3 */
     render();
     if (bmwGame && typeof bmwGame.paint === 'function') bmwGame.paint();
     if (state.pendingToll) showTollModal(state.pendingToll, () => afterTravelEvents(state.city));
