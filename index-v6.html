@@ -1070,6 +1070,73 @@ body.v6 #tab-casino .fc-betline::after{content:'';display:block;clear:both}
 body.v6c:not(:has(#bmwFsOverlay.open)) #toast{top:calc(44px + env(safe-area-inset-top,0px))!important}
 body.v6c:not(:has(#bmwFsOverlay.open)) .v5-banner{top:calc(44px + env(safe-area-inset-top,0px))}
 
+/* ===== v6d main goal and finish ===== */
+body.v6c.v6d{padding-top:calc(52px + env(safe-area-inset-top,0px))}
+html:has(body.v6d){scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+#v6cCashBar{height:calc(52px + env(safe-area-inset-top,0px))}
+#v6cCashBar .v6c-inner{height:30px}
+#v6cCashValue{font-size:16px}
+#v6dGoal{max-width:1180px;height:21px;margin:0 auto;padding:0 12px 3px;display:flex;align-items:center;gap:10px;white-space:nowrap;color:#fef3c7;font-size:11px;font-weight:700;line-height:1}
+#v6dGoal .v6d-track,.v6d-track{position:relative;flex:1;min-width:45px;height:9px;border-radius:10px;background:#374151;overflow:hidden;border:1px solid rgba(255,255,255,.16)}
+#v6dFill,#v6dEndProgress .v6d-track>div{height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,#d97706,#fbbf24,#fef08a);transition:width .3s ease}
+#v6dGoal .v6d-track i{position:absolute;top:0;bottom:0;width:1px;background:rgba(17,24,39,.7)}
+#v6dGoal.done #v6dFill{background:linear-gradient(90deg,#16a34a,#86efac)}
+body.v6c.v6d:not(:has(#bmwFsOverlay.open)) #toast{top:calc(60px + env(safe-area-inset-top,0px))!important}
+body.v6c.v6d:not(:has(#bmwFsOverlay.open)) .v5-banner{top:calc(60px + env(safe-area-inset-top,0px))}
+@media(max-width:360px){#v6dGoal{gap:6px;padding-left:8px;padding-right:8px;font-size:10px}}
+#v6dMilestone{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(360px,calc(100vw - 32px));z-index:11000;padding:10px 14px;border-radius:14px;background:linear-gradient(135deg,#422006,#713f12);border:1px solid #fde047;box-shadow:0 8px 28px rgba(0,0,0,.5);color:#fffbeb;text-align:center;pointer-events:none;animation:v6dPop .35s ease-out}
+#v6dMilestone[hidden],#v6dFinish[hidden],#v6dTopNote[hidden]{display:none!important}
+#v6dMilestone strong{display:block;font-size:17px;color:#fde047}
+#v6dMilestone>span{display:block;font-size:12px;margin-top:3px}
+.v6d-confetti{position:absolute;inset:0;pointer-events:none}
+.v6d-confetti i{position:absolute;top:0;width:6px;height:9px;border-radius:1px;animation:v6dConfetti 1.4s ease-out forwards}
+@keyframes v6dConfetti{0%{transform:translate(0,0) rotate(0);opacity:1}35%{transform:translate(var(--x),-65px) rotate(150deg);opacity:1}100%{transform:translate(calc(var(--x)*2),30px) rotate(360deg);opacity:0}}
+@keyframes v6dPop{from{opacity:0;transform:translateX(-50%) translateY(12px) scale(.94)}to{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+#v6dFinish{position:fixed;inset:0;z-index:12000;display:flex;align-items:center;justify-content:center;padding:12px;background:radial-gradient(ellipse at 20% 10%,#3b245e 0,transparent 45%),radial-gradient(ellipse at 85% 85%,#123c50 0,transparent 45%),#080d1c;overflow:auto;color:#fff7ed;font-family:inherit}
+#v6dFireworks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#v6dFinish .v6d-card{position:relative;z-index:1;width:min(100%,480px);max-height:calc(100dvh - 24px);overflow:auto;margin:auto;padding:16px;border:1px solid #f6cf65;border-radius:22px;background:linear-gradient(160deg,rgba(40,30,24,.95),rgba(17,24,39,.96) 55%,rgba(20,24,43,.95));box-shadow:0 0 45px rgba(250,204,21,.24),0 20px 50px rgba(0,0,0,.6);text-align:center;animation:v6dCard .45s ease-out}
+@keyframes v6dCard{from{opacity:0;transform:scale(.93) translateY(15px)}to{opacity:1;transform:none}}
+.v6d-crown{font-size:36px;line-height:1.15;filter:drop-shadow(0 0 12px rgba(253,224,71,.65))}
+#v6dKicker{margin-top:5px;color:#fbbf24;font-size:11px;letter-spacing:2px;font-weight:900}
+#v6dFinishTitle{margin:4px 0 6px;font-size:clamp(20px,6vw,26px);line-height:1.12;font-weight:950;color:#fde68a;text-shadow:0 2px 12px rgba(251,191,36,.35)}
+#v6dIntro{margin:0 0 12px;font-size:13px;line-height:1.4;color:#f1f5f9}
+#v6dStats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#v6dStats>div{grid-column:span 2;min-width:0;padding:8px 2px;border-radius:11px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+#v6dStats>div:nth-child(n+4){grid-column:span 3}
+#v6dStats strong{display:block;font-size:20px;line-height:1.2;color:#fde047;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#v6dStats span{display:block;margin-top:2px;font-size:11px;line-height:1.2;color:#e2e8f0}
+.v6d-top{margin-top:12px;text-align:left}
+.v6d-top-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:5px}
+.v6d-top h3{margin:0;font-size:15px;color:#fff}
+.v6d-top-head>span{font-size:11px;color:#cbd5e1}
+#v6dTopList{margin:0;padding:0 0 0 28px;list-style:decimal;font-size:12px;color:#fde68a}
+#v6dTopList li{padding:3px 8px;margin:2px 0;border-radius:6px;background:rgba(255,255,255,.04)}
+#v6dTopList li strong{display:inline-block;min-width:75px;color:#f8fafc}
+#v6dTopList li span{float:right;color:#cbd5e1;padding-top:1px}
+#v6dTopList li.current{background:rgba(250,204,21,.17);outline:1px solid rgba(250,204,21,.45)}
+#v6dTopNote{font-size:11px;margin:4px 0 0;color:#cbd5e1}
+.v6d-actions{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;margin-top:14px}
+.v6d-actions button{min-height:46px;margin:0;padding:10px 8px;border-radius:12px;font-size:15px;font-weight:800;cursor:pointer}
+#v6dContinue{background:linear-gradient(180deg,#fde68a,#f59e0b);border:1px solid #fef3c7;color:#271603}
+#v6dNew{background:#1e293b;border:1px solid #94a3b8;color:#fff}
+.v6d-actions button:focus-visible{outline:3px solid #67e8f9;outline-offset:2px}
+#v6dEndProgress{margin:12px 0;padding:12px;border:1px solid rgba(242,193,78,.6);border-radius:12px;background:rgba(120,83,20,.2);color:#fef3c7}
+#v6dEndProgress p{margin:6px 0}
+#v6dEndProgress .v6d-track{display:block;height:11px}
+@media(min-width:760px){
+ #v6dFinish .v6d-card{width:min(100%,540px);padding:24px}
+ #v6dFinishTitle{font-size:36px}
+ #v6dFinishTitle{font-size:36px}
+ #v6dStats strong{font-size:23px}
+}
+@media(max-height:700px){
+ #v6dFinish .v6d-card{padding:12px}
+ .v6d-crown{font-size:25px}
+ #v6dFinishTitle{font-size:24px}
+ #v6dStats>div{padding:5px 3px}
+}
+@media(prefers-reduced-motion:reduce){#v6dMilestone,#v6dFinish .v6d-card,#v6dFill{animation:none!important;transition:none!important}.v6d-confetti{display:none}}
+
 </style>
 </head>
 <body>
@@ -1624,8 +1691,8 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
   function doText(n) { const cur = n.data; if (LAST.get(n) !== cur) ORIG.set(n, cur); const o = ORIG.get(n); const nv = trStr(o); if (nv !== cur) n.data = nv; LAST.set(n, n.data); }
   function doAttr(el, a) { if (!el.hasAttribute(a)) return; const key = '__i18n_' + a; const cur = el.getAttribute(a); if (el[key + 'L'] !== cur) el[key] = cur; const nv = trStr(el[key]); if (nv !== cur) el.setAttribute(a, nv); el[key + 'L'] = el.getAttribute(a); }
   function walk(root) {
-    if (root.nodeType === 3) { const p = root.parentNode; if (p && /^(SCRIPT|STYLE)$/.test(p.nodeName)) return; doText(root); return; }
-    if (root.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(root.nodeName) || root.id === 'langToggle') return;
+    if (root.nodeType === 3) { const p = root.parentNode; if (p && /^(SCRIPT|STYLE)$/.test(p.nodeName)) return; if (p && p.closest && p.closest('[data-v6d]')) return; doText(root); return; }
+    if (root.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(root.nodeName) || root.id === 'langToggle' || root.hasAttribute('data-v6d')) return;
     ATTRS.forEach(a => doAttr(root, a));
     for (let c = root.firstChild; c; c = c.nextSibling) walk(c);
   }
@@ -1843,6 +1910,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
     return base;
   }
   function save() {
+    if (window.__v6d) window.__v6d.beforeSave();
     checkAchievements();
     checkRoundGoals();
     syncGarageMirror();
@@ -2741,7 +2809,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
     const profit = (price - avg) * actual;
     if (v5BonusUsed) addLog(state, '🚘 Kjørebonus brukt: +10 % på dette salget.', 'good');
     if (profit > 0) {
-      state.stats.totalSellProfit = (state.stats.totalSellProfit || 0) + Math.round(profit);
+      state.stats.totalSellProfit = (state.stats.totalSellProfit || 0) + Math.round(profit); if (window.__v6d) window.__v6d.record('bestTrade', profit);
       vibrate(12);
       sound('kaching');
       addLog(state, 'Solgte ' + actual + ' ' + g.name.toLowerCase() + ' for ' + fmt(revenue) + ' (fortjeneste ca ' + fmt(profit) + ').', 'good');
@@ -2871,6 +2939,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
   }
 
   function endGame(reason) {
+    if (window.__v6d && window.__v6d.preventEnd()) return;
     state.gameOver = true;
     if (false && state.mode === '30' && !state.legacyAwarded) {
       const net = Math.max(0, netWorth());
@@ -2894,6 +2963,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
     lines.push(`<p>Du endte som <strong>${current.name}</strong> med en formue på <strong>${fmt(net)}</strong>.</p>`);
     lines.push(`<p>Reiser: <strong>${state.stats.totalTravel}</strong>. Rykte: <strong>${state.reputation}/100</strong>.</p>`);
     lines.push(`<p class="muted">${net >= 200000 ? 'Gata hvisker navnet ditt. Med respekt. Og litt frykt.' : net >= 0 ? 'Du overlevde. I denne bransjen er det en seier.' : 'Du endte i minus. Brunosten vant denne gangen.'}</p>`);
+    if (window.__v6d && state.mode === '30') lines.push(window.__v6d.endHTML());
     const key = 'brunost_wars_v6_rekord_' + state.difficulty;
     let best = null;
     try { best = localStorage.getItem(key); } catch (e) {}
@@ -3726,7 +3796,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
     const change = factor > 0 ? Math.max(1, Math.round(bet * factor)) : -bet;
     state.cash += change;
     if (change > 0) {
-      state.stats.casinoWon += change;
+      state.stats.casinoWon += change; if (window.__v6d) window.__v6d.record('bestCasino', change);
       state.heat = clamp(state.heat + (same === 1 ? 2 : 1), 0, 100);
     } else {
       state.stats.casinoLost -= change;
@@ -4401,6 +4471,11 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
       if (o.runPassengers !== undefined) runPassengers = o.runPassengers;
       if (o.runEscapes !== undefined) runEscapes = o.runEscapes;
       return { live: calcLiveCashReward(), cap: v6cDriveCap(), level: getCareerLevel() };
+    };
+    window.__v6dPauseDrive = function () { if (running && !paused) togglePause(true); };
+    window.__v6dCloseDrive = function () {
+      if (running) finishRun('🏁 Turen avsluttet', true);
+      closeFullscreen('market');
     };
     function calcLiveCashReward() {
       const bmw = getBmw();
@@ -8086,7 +8161,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
 
   function fcRecord(delta) {
     if (!state) return;
-    if (delta > 0) state.stats.casinoWon = (state.stats.casinoWon || 0) + delta;
+    if (delta > 0) state.stats.casinoWon = (state.stats.casinoWon || 0) + delta; if (window.__v6d) window.__v6d.record('bestCasino', delta);
     else if (delta < 0) state.stats.casinoLost = (state.stats.casinoLost || 0) - delta;
   }
 
@@ -10629,7 +10704,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
           }
           state.cash += win;
           const delta = win - stake;
-          if (delta > 0) { state.stats.casinoWon += delta; hsLast = 'win'; }
+          if (delta > 0) { state.stats.casinoWon += delta; hsLast = 'win'; if (window.__v6d) window.__v6d.record('bestCasino', delta); }
           else { state.stats.casinoLost += -delta; hsLast = 'lose'; }
           hsMsg = text + (delta >= 0 ? '+' : '−') + money(Math.abs(delta));
           if (win > 0) { v6Sound(game === 'jackpot' && win > stake * 3 ? 'jackpot' : 'bigwin'); v6Burst(hs, delta >= 20000 ? 70 : 36); }
@@ -11072,6 +11147,490 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
         void wrap;
         V6.syncCash = safeSync;
         safeSync();
+      })();
+
+      // ---------- v6d: main goal, milestones and millionaire finish ----------
+      (function millionaireInit() {
+        const TARGET = 1000000;
+        const MILESTONES = [100000, 250000, 500000];
+        const TOP_KEY = 'brunost_wars_v6_millionaire_top5';
+        const cashBar = document.getElementById('v6cCashBar');
+        let ready = false, inSync = false, milestoneTimer = 0, currentMilestone = 0;
+        let openState = null, raf = 0, particles = [], previousFocus = null;
+        let soundCount = 0, burstCount = 0, lastFrame = 0, lastBurst = 0;
+
+        const goal = document.createElement('div');
+        goal.id = 'v6dGoal';
+        goal.setAttribute('data-v6d', '');
+        goal.innerHTML = '<span id="v6dGoalText"></span><div class="v6d-track" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="v6dFill"></div><i style="left:10%"></i><i style="left:25%"></i><i style="left:50%"></i></div>';
+        cashBar.appendChild(goal);
+        document.body.classList.add('v6d');
+
+        const milestone = document.createElement('div');
+        milestone.id = 'v6dMilestone';
+        milestone.hidden = true;
+        milestone.setAttribute('data-v6d', '');
+        milestone.setAttribute('role', 'status');
+        milestone.setAttribute('aria-live', 'polite');
+        document.body.appendChild(milestone);
+
+        const overlay = document.createElement('div');
+        overlay.id = 'v6dFinish';
+        overlay.hidden = true;
+        overlay.setAttribute('data-v6d', '');
+        overlay.setAttribute('role', 'dialog');
+        overlay.setAttribute('aria-modal', 'true');
+        overlay.setAttribute('aria-labelledby', 'v6dFinishTitle');
+        overlay.innerHTML = '<canvas id="v6dFireworks" aria-hidden="true"></canvas><div class="v6d-card"><div class="v6d-crown" aria-hidden="true">👑🧀👑</div><div id="v6dKicker"></div><h2 id="v6dFinishTitle"></h2><p id="v6dIntro"></p><div id="v6dStats"></div><div class="v6d-top"><div class="v6d-top-head"><h3 id="v6dTopTitle"></h3><span id="v6dTopSub"></span></div><ol id="v6dTopList"></ol><p id="v6dTopNote"></p></div><div class="v6d-actions"><button type="button" id="v6dContinue"></button><button type="button" id="v6dNew"></button></div></div>';
+        document.body.appendChild(overlay);
+        const q = id => document.getElementById(id);
+        const canvas = q('v6dFireworks');
+
+        function set(node, value) {
+          const str = String(value);
+          if (node && node.textContent !== str) node.textContent = str;
+        }
+        function worth() {
+          const n = Number(netWorth());
+          return Number.isFinite(n) ? n : 0;
+        }
+        function percent(n) {
+          if (n >= TARGET) return 100;
+          return Math.max(0, Math.min(99, Math.floor(n / TARGET * 100)));
+        }
+        function data(s) {
+          s = s || state;
+          if (!s.v6d || typeof s.v6d !== 'object' || Array.isArray(s.v6d)) s.v6d = {};
+          const d = s.v6d;
+          if (!Array.isArray(d.milestones)) d.milestones = [];
+          d.bestTrade = Math.max(0, Number(d.bestTrade) || 0);
+          d.bestCasino = Math.max(0, Number(d.bestCasino) || 0);
+          return d;
+        }
+        function record(kind, amount) {
+          if (!state || !(amount > 0)) return;
+          const d = data();
+          d[kind] = Math.max(d[kind], Math.round(amount));
+        }
+
+        let memoryTop = [];
+        function readTop() {
+          let list = memoryTop;
+          try {
+            const raw = localStorage.getItem(TOP_KEY);
+            if (raw !== null) list = JSON.parse(raw);
+          } catch (e) { list = memoryTop; }
+          if (!Array.isArray(list)) return [];
+          return list.filter(x => x && typeof x === 'object' && Number.isFinite(Number(x.days)) && Number(x.days) >= 1)
+            .sort((a, b) => Number(a.days) - Number(b.days) || Number(a.at) - Number(b.at))
+            .slice(0, 5);
+        }
+        function addTop(entry) {
+          const list = readTop();
+          if (!list.some(x => x.id === entry.id)) list.push(entry);
+          list.sort((a, b) => Number(a.days) - Number(b.days) || Number(a.at) - Number(b.at));
+          memoryTop = list.slice(0, 5);
+          try { localStorage.setItem(TOP_KEY, JSON.stringify(memoryTop)); } catch (e) {}
+        }
+
+        function withAudio(fn) {
+          if (muted) return;
+          try {
+            unlockAudio();
+            if (!audio) return;
+            const run = () => {
+              if (muted || !audio || audio.state !== 'running') return;
+              fn();
+              soundCount++;
+            };
+            if (audio.state === 'running') run();
+            else if (audio.resume) audio.resume().then(run).catch(() => {});
+          } catch (e) {}
+        }
+        function fanfare() {
+          withAudio(() => {
+            const notes = [392, 523.25, 659.25, 783.99, 659.25, 783.99, 1046.5];
+            notes.forEach((f, i) => {
+              const last = i === notes.length - 1;
+              _tone(f, i * .13, last ? 1.25 : .22, 'triangle', .085);
+              _tone(f / 2, i * .13, last ? 1.25 : .2, 'sine', .055);
+            });
+            [523.25, 659.25, 783.99].forEach(f => _tone(f, .78, 1.3, 'triangle', .045));
+            [.15, .7, 1.25, 1.8].forEach(t => _noise(t, .4, 'lowpass', 1400, .055, 250));
+          });
+        }
+
+        function renderMilestone() {
+          if (!currentMilestone) return;
+          const next = MILESTONES.find(m => m > currentMilestone) || TARGET;
+          const title = milestone.querySelector('strong');
+          const sub = milestone.querySelector('span');
+          set(title, '🎉 ' + L('Milepæl: ', 'Milestone: ', 'Mijlpaal: ') + fmt(currentMilestone));
+          set(sub, L('Bli Brunost-millionær · neste mål ', 'Become a Brunost millionaire · next goal ', 'Word Brunost-miljonair · volgend doel ') + fmt(next));
+        }
+        function hideMilestone() {
+          clearTimeout(milestoneTimer);
+          milestone.hidden = true;
+          currentMilestone = 0;
+          milestone.replaceChildren();
+        }
+        function celebrate(m) {
+          hideMilestone();
+          currentMilestone = m;
+          milestone.innerHTML = '<strong></strong><span></span><div class="v6d-confetti" aria-hidden="true"></div>';
+          const conf = milestone.querySelector('.v6d-confetti');
+          const colors = ['#fde047', '#f472b6', '#67e8f9', '#86efac', '#c4b5fd'];
+          for (let i = 0; i < 18; i++) {
+            const p = document.createElement('i');
+            p.style.left = (5 + i * 90 / 17) + '%';
+            p.style.background = colors[i % colors.length];
+            p.style.setProperty('--x', ((i % 5) - 2) * 14 + 'px');
+            p.style.animationDelay = (i % 4) * .06 + 's';
+            conf.appendChild(p);
+          }
+          renderMilestone();
+          milestone.hidden = false;
+          milestone.dataset.milestone = String(m);
+          withAudio(() => [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => _tone(f, i * .09, .3, 'triangle', .065)));
+          milestoneTimer = setTimeout(hideMilestone, 3200);
+        }
+
+        // Update persistent progress without saving, so the base save can call this first.
+        function evaluate() {
+          if (!ready || !state || !state.inventory || !state.prices) return false;
+          const n = worth();
+          let changed = false;
+          if (state.gameOver) return false;
+          let d = state.v6d && typeof state.v6d === 'object' && !Array.isArray(state.v6d) ? state.v6d : null;
+          if (n < MILESTONES[0] && !d) return false;
+          d = data();
+          let reached = 0;
+          for (const m of MILESTONES) {
+            if (n >= m && !d.milestones.includes(m)) {
+              d.milestones.push(m);
+              reached = m;
+              changed = true;
+            }
+          }
+          if (n >= TARGET && !d.won) {
+            const bmw = state.bmw || {};
+            const now = Date.now();
+            d.won = true;
+            d.continued = false;
+            d.finish = {
+              id: now.toString(36) + '-' + Math.random().toString(36).slice(2, 10),
+              at: now,
+              days: Math.max(1, state.mode === '30' ? Math.min(30, Number(state.day) || 1) : (Number(state.day) || 1)),
+              drives: Math.max(0, Number(bmw.totalRuns) || 0),
+              bestTrade: d.bestTrade,
+              bestCasino: d.bestCasino,
+              ladies: Math.max(0, Number(bmw.totalPassengers) || 0),
+              net: Math.round(n),
+              mode: state.mode
+            };
+            addTop({id:d.finish.id, at:now, days:d.finish.days, net:d.finish.net, mode:d.finish.mode});
+            reached = 0;
+            hideMilestone();
+            changed = true;
+          }
+          if (reached && !d.won) celebrate(reached);
+          return changed;
+        }
+
+        function visible(e) {
+          if (!e) return false;
+          const cs = getComputedStyle(e);
+          return cs.display !== 'none' && cs.visibility !== 'hidden' && e.getClientRects().length > 0;
+        }
+        function blocked() {
+          if (spinning || fcRl.spinning || hsBusy) return true;
+          if (document.getElementById('modalOverlay')?.classList.contains('show')) return true;
+          if (document.getElementById('escapeOverlay')?.classList.contains('show')) return true;
+          if ([...document.querySelectorAll('.kiss-overlay')].some(visible)) return true;
+          return false;
+        }
+
+        function dayLabel(n) {
+          return fmtNum(n) + ' ' + (Number(n) === 1 ? L('dag', 'day', 'dag') : L('dager', 'days', 'dagen'));
+        }
+        function renderFinish() {
+          if (!openState || !openState.v6d || !openState.v6d.finish) return;
+          const f = openState.v6d.finish;
+          set(q('v6dKicker'), L('HOVEDMÅLET ER NÅDD', 'MAIN GOAL REACHED', 'HOOFDDOEL BEREIKT'));
+          set(q('v6dFinishTitle'), L('Du er Brunost-millionær!', 'You are a Brunost millionaire!', 'Je bent Brunost-miljonair!'));
+          set(q('v6dIntro'), L('Gratulerer! Nettoformue: ', 'Congratulations! Net worth: ', 'Gefeliciteerd! Nettovermogen: ') + fmt(f.net) + '.');
+          const stats = [
+            ['days', L('Dager', 'Days', 'Dagen'), fmtNum(f.days)],
+            ['drives', L('Kjøreturer', 'Drives', 'Ritten'), fmtNum(f.drives)],
+            ['ladies', L('Damer plukket opp', 'Ladies picked up', 'Dames opgepikt'), fmtNum(f.ladies)],
+            ['bestTrade', L('Beste handel', 'Best trade', 'Beste handel'), fmt(f.bestTrade)],
+            ['bestCasino', L('Største casinogevinst', 'Biggest casino win', 'Grootste casinowinst'), fmt(f.bestCasino)]
+          ];
+          const box = q('v6dStats');
+          if (!box.children.length) {
+            for (const [key] of stats) {
+              const item = document.createElement('div');
+              item.dataset.stat = key;
+              item.innerHTML = '<strong></strong><span></span>';
+              box.appendChild(item);
+            }
+          }
+          for (const [key, label, value] of stats) {
+            const item = box.querySelector('[data-stat="' + key + '"]');
+            set(item.querySelector('strong'), value);
+            set(item.querySelector('span'), label);
+          }
+          set(q('v6dTopTitle'), '🏆 ' + L('Lokal toppliste', 'Local top list', 'Lokale toplijst'));
+          set(q('v6dTopSub'), L('Færrest dager', 'Fewest days', 'Minste dagen'));
+          const top = readTop();
+          const list = q('v6dTopList');
+          list.replaceChildren();
+          top.forEach(entry => {
+            const li = document.createElement('li');
+            if (entry.id === f.id) li.className = 'current';
+            const days = document.createElement('strong');
+            days.textContent = dayLabel(entry.days);
+            const mode = document.createElement('span');
+            mode.textContent = entry.mode === '30' ? L('30 dager', '30 days', '30 dagen') : L('Uendelig', 'Infinite', 'Eindeloos');
+            if (entry.id === f.id) mode.textContent += ' · ' + L('denne runden', 'this game', 'dit spel');
+            li.append(days, mode);
+            list.appendChild(li);
+          });
+          const note = q('v6dTopNote');
+          const outside = !top.some(x => x.id === f.id);
+          note.hidden = !outside;
+          set(note, outside ? L('Denne runden kom ikke med på topp 5.', 'This game did not make the top 5.', 'Dit spel haalde de top 5 niet.') : '');
+          set(q('v6dContinue'), L('Fortsett å spille', 'Continue playing', 'Verder spelen'));
+          set(q('v6dNew'), L('Nytt spill', 'New game', 'Nieuw spel'));
+        }
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.round(innerWidth * dpr);
+          canvas.height = Math.round(innerHeight * dpr);
+          canvas.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        function burst(initial) {
+          const w = innerWidth, h = innerHeight;
+          const wide = w >= 900;
+          const x = wide ? (Math.random() < .5 ? w * (.06 + Math.random() * .16) : w * (.78 + Math.random() * .16)) : w * (.16 + Math.random() * .68);
+          const y = wide ? h * (.15 + Math.random() * .7) : h * (burstCount % 2 === 0 ? .085 : .915);
+          const colors = ['#fde047', '#fb7185', '#67e8f9', '#a3e635', '#c084fc', '#fb923c'];
+          const color = colors[burstCount % colors.length];
+          const count = w < 600 ? 64 : 90;
+          for (let i = 0; i < count; i++) {
+            const a = Math.PI * 2 * i / count;
+            const speed = 150 + Math.random() * (w < 600 ? 240 : 380);
+            const age = initial ? .32 : .12;
+            particles.push({x:x + Math.cos(a)*speed*age, y:y + Math.sin(a)*speed*age, vx:Math.cos(a)*speed, vy:Math.sin(a)*speed, life:1, color:i % 3 === 0 ? '#fff7cc' : color, size:1.5 + Math.random()*1.8});
+          }
+          if (particles.length > 900) particles.splice(0, particles.length - 900);
+          burstCount++;
+        }
+        function animate(ts) {
+          if (overlay.hidden) return;
+          const dt = lastFrame ? Math.min(.05, (ts-lastFrame)/1000) : .016;
+          lastFrame = ts;
+          if (ts - lastBurst > 340) { burst(false); lastBurst = ts; }
+          const ctx = canvas.getContext('2d');
+          ctx.clearRect(0, 0, innerWidth, innerHeight);
+          for (const p of particles) {
+            p.vy += 45 * dt;
+            p.vx *= .975; p.vy *= .975;
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.life -= dt / 2.3;
+            ctx.globalAlpha = Math.min(1, Math.max(0, p.life * 1.5));
+            ctx.shadowBlur = 8;
+            ctx.shadowColor = p.color;
+            ctx.strokeStyle = p.color;
+            ctx.lineWidth = p.size + .6;
+            ctx.beginPath();
+            ctx.moveTo(p.x - p.vx*.055, p.y - p.vy*.055);
+            ctx.lineTo(p.x, p.y);
+            ctx.stroke();
+          }
+          ctx.globalAlpha = 1;
+          ctx.shadowBlur = 0;
+          particles = particles.filter(p => p.life > 0);
+          raf = requestAnimationFrame(animate);
+        }
+        function startFireworks() {
+          resize();
+          particles = [];
+          burst(true); burst(true); burst(true);
+          // Draw an initial frame immediately, including reduced-motion static fireworks.
+          const ctx = canvas.getContext('2d');
+          for (const p of particles) {
+            ctx.fillStyle = p.color;
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI*2); ctx.fill();
+          }
+          lastFrame = 0;
+          lastBurst = performance.now();
+          cancelAnimationFrame(raf);
+          if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) raf = requestAnimationFrame(animate);
+        }
+
+        function showFinish() {
+          if (!overlay.hidden) return;
+          previousFocus = document.activeElement;
+          openState = state;
+          hideMilestone();
+          if (window.__v6dPauseDrive) window.__v6dPauseDrive();
+          renderFinish();
+          overlay.hidden = false;
+          document.body.classList.add('v6d-finish-open');
+          startFireworks();
+          fanfare();
+          try { if (!navigator.userActivation || navigator.userActivation.hasBeenActive) vibrate([30, 40, 30, 40, 80]); } catch (e) {}
+          q('v6dContinue').focus({preventScroll:true});
+        }
+        function hideFinish() {
+          overlay.hidden = true;
+          openState = null;
+          cancelAnimationFrame(raf);
+          raf = 0;
+          particles = [];
+          canvas.getContext('2d').clearRect(0, 0, innerWidth, innerHeight);
+          document.body.classList.remove('v6d-finish-open');
+        }
+        function leaveDriving() {
+          const fs = document.getElementById('bmwFsOverlay');
+          if (fs && fs.classList.contains('open') && window.__v6dCloseDrive) window.__v6dCloseDrive();
+        }
+        q('v6dContinue').addEventListener('click', () => {
+          if (overlay.hidden) return;
+          const d = data();
+          d.continued = true;
+          state.mode = 'inf';
+          state.maxDays = Infinity;
+          state.gameOver = false;
+          el('modeSelect').value = 'inf';
+          hideFinish();
+          if (previousFocus && previousFocus !== document.body && previousFocus.isConnected) {
+            try { previousFocus.focus({preventScroll:true}); } catch (e) {}
+          }
+          save(); render();
+        });
+        q('v6dNew').addEventListener('click', () => {
+          if (overlay.hidden) return;
+          const d = data();
+          const originalMode = d.finish && d.finish.mode;
+          hideFinish();
+          leaveDriving();
+          if (originalMode === '30' || originalMode === 'inf') el('modeSelect').value = originalMode;
+          el('difficultySelect').value = state.difficulty;
+          startNewGame();
+          switchTab('market');
+          window.scrollTo(0, 0);
+          sync();
+        });
+        window.addEventListener('keydown', e => {
+          if (overlay.hidden) return;
+          if (e.key === 'Tab') {
+            e.preventDefault();
+            const first = q('v6dContinue'), second = q('v6dNew');
+            (document.activeElement === first ? second : first).focus();
+          }
+          if (!['Tab', 'Enter', ' '].includes(e.key) || !overlay.contains(e.target)) e.preventDefault();
+          e.stopImmediatePropagation();
+        }, true);
+        window.addEventListener('keyup', e => {
+          if (!overlay.hidden) e.stopImmediatePropagation();
+        }, true);
+        window.addEventListener('resize', () => { if (!overlay.hidden) resize(); });
+
+        function endHTML() {
+          if (!state || state.mode !== '30') return '';
+          const n = worth(), p = percent(n);
+          const title = L('Hovedmål: Bli Brunost-millionær', 'Main goal: Become a Brunost millionaire', 'Hoofddoel: Word Brunost-miljonair');
+          const progress = L('Mål: ', 'Goal: ', 'Doel: ') + fmt(TARGET) + ' · ' + p + ' %';
+          const detail = n >= TARGET
+            ? L('Du nådde millionen!', 'You reached the million!', 'Je hebt het miljoen bereikt!')
+            : L('Du manglet ', 'You were ', 'Je kwam ') + fmt(TARGET - n) + L(' for å nå millionen.', ' short of the million.', ' tekort voor het miljoen.');
+          return '<div id="v6dEndProgress" data-v6d><strong>' + title + '</strong><p>' + progress + '</p><div class="v6d-track"><div style="width:' + p + '%"></div></div><p>' + L('Nettoformue: ', 'Net worth: ', 'Nettovermogen: ') + fmt(n) + '</p><p>' + detail + '</p></div>';
+        }
+
+        function preventEnd() {
+          if (!ready || !state || state.gameOver || state.mode !== '30') return false;
+          if (!(state.day > 30)) return false;
+          const d = state.v6d;
+          if (worth() < TARGET && !(d && d.won)) return false;
+          evaluate();
+          // The player won before the round ended. Keep the round alive until they choose.
+          state.day = 30;
+          save(); render();
+          return true;
+        }
+
+        function sync() {
+          if (!ready || !state || inSync) return;
+          inSync = true;
+          try {
+            const changed = evaluate();
+            if (changed) save();
+            if (!overlay.hidden && openState !== state) hideFinish();
+            const n = worth(), p = percent(n);
+            set(q('v6dGoalText'), L('Mål: ', 'Goal: ', 'Doel: ') + fmt(TARGET) + ' · ' + p + ' %');
+            const title = L('Bli Brunost-millionær', 'Become a Brunost millionaire', 'Word Brunost-miljonair');
+            if (goal.title !== title) goal.title = title;
+            q('v6dFill').style.width = p + '%';
+            const track = goal.querySelector('.v6d-track');
+            track.setAttribute('aria-valuenow', String(p));
+            track.setAttribute('aria-label', title);
+            goal.classList.toggle('done', !!(state.v6d && state.v6d.won));
+            renderMilestone();
+            if (state.gameOver && currentMilestone) hideMilestone();
+            const end = document.getElementById('v6dEndProgress');
+            if (end && state.mode === '30') {
+              const html = endHTML();
+              if (end.outerHTML !== html) end.outerHTML = html;
+            }
+            if (state.v6d && state.v6d.won && !state.v6d.continued && !state.gameOver) {
+              if (overlay.hidden && !blocked()) showFinish();
+            }
+          } catch (e) {
+            console.error('v6d millionaire goal', e);
+          } finally {
+            inSync = false;
+          }
+        }
+
+        const prevRender = render;
+        render = function () {
+          try { return prevRender.apply(this, arguments); }
+          finally { sync(); }
+        };
+        const prevSave = save;
+        save = function () {
+          try { return prevSave.apply(this, arguments); }
+          finally { sync(); }
+        };
+        const prevNew = startNewGame;
+        startNewGame = function () {
+          if (!overlay.hidden) hideFinish();
+          hideMilestone();
+          const r = prevNew.apply(this, arguments);
+          sync();
+          return r;
+        };
+        I18N_HOOKS.push(() => {
+          if (!ready) return;
+          if (!overlay.hidden) renderFinish();
+          sync();
+        });
+
+        window.__v6d = {
+          record,
+          beforeSave: () => { try { evaluate(); } catch (e) { console.error('v6d save', e); } },
+          endHTML,
+          preventEnd,
+          sync,
+          info: () => ({net:worth(), percent:percent(worth()), soundCount, burstCount, particles:particles.length, top:readTop(), open:!overlay.hidden}),
+          endTest: () => { state.day = 31; checkEndCondition(); }
+        };
+        setTimeout(() => { ready = true; sync(); }, 0);
+        setInterval(() => { if (!document.hidden) sync(); }, 250);
       })();
 
       try { v6Migrate(); if (state && !state.v6Jackpot) state.v6Jackpot = 25000; } catch (e) {}
