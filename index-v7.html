@@ -1179,15 +1179,19 @@ html[data-v7-card] body #tab-casino .fc-card.back span{display:none}
  #bmwFsOverlay .bmw-fs-controls .bmw-ctrl-dir{min-height:82px!important}
 }
 html[data-v7-chip100] body.v6 #tab-casino .fc-chip.fc-chip-100{background:transparent var(--v7-chip100) center/100% 100% no-repeat;box-shadow:none;border-radius:50%;color:#111827}
-html[data-v7-chip100] body.v6 #tab-casino .fc-chip.fc-chip-100 span{inset:12px 14px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000}
+html[data-v7-chip100] body.v6 #tab-casino .fc-chip.fc-chip-100 span{inset:10px 3px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000;white-space:nowrap;font-size:11px;line-height:1;letter-spacing:-.02em}
 html[data-v7-chip500] body.v6 #tab-casino .fc-chip.fc-chip-500{background:transparent var(--v7-chip500) center/100% 100% no-repeat;box-shadow:none;border-radius:50%;color:#111827}
-html[data-v7-chip500] body.v6 #tab-casino .fc-chip.fc-chip-500 span{inset:12px 14px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000}
+html[data-v7-chip500] body.v6 #tab-casino .fc-chip.fc-chip-500 span{inset:10px 3px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000;white-space:nowrap;font-size:11px;line-height:1;letter-spacing:-.02em}
 html[data-v7-chip1000] body.v6 #tab-casino .fc-chip.fc-chip-1000{background:transparent var(--v7-chip1000) center/100% 100% no-repeat;box-shadow:none;border-radius:50%;color:#111827}
-html[data-v7-chip1000] body.v6 #tab-casino .fc-chip.fc-chip-1000 span{inset:12px 14px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000}
+html[data-v7-chip1000] body.v6 #tab-casino .fc-chip.fc-chip-1000 span{inset:10px 2px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000;white-space:nowrap;font-size:9px;line-height:1;letter-spacing:-.04em}
 html[data-v7-chip5000] body.v6 #tab-casino .fc-chip.fc-chip-5000{background:transparent var(--v7-chip5000) center/100% 100% no-repeat;box-shadow:none;border-radius:50%;color:#111827}
-html[data-v7-chip5000] body.v6 #tab-casino .fc-chip.fc-chip-5000 span{inset:12px 14px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000}
+html[data-v7-chip5000] body.v6 #tab-casino .fc-chip.fc-chip-5000 span{inset:10px 2px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000;white-space:nowrap;font-size:9px;line-height:1;letter-spacing:-.04em}
 html[data-v7-chipall] body.v6 #tab-casino .fc-chip.fc-chip-all{background:transparent var(--v7-chipall) center/100% 100% no-repeat;box-shadow:none;border-radius:50%;color:#111827}
-html[data-v7-chipall] body.v6 #tab-casino .fc-chip.fc-chip-all span{inset:12px 14px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000}
+html[data-v7-chipall] body.v6 #tab-casino .fc-chip.fc-chip-all span{inset:10px 2px;background:transparent;border:0;color:#111827;text-shadow:0 1px 0 rgba(255,255,255,.8);font-weight:1000;white-space:nowrap;font-size:8px;line-height:1;letter-spacing:-.03em}
+@media (max-width:560px){
+  html[data-v7-chipall] body.v6 #tab-casino .fc-chip.fc-chip-all{width:58px;height:52px}
+  #fcPane-rl{scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
+}
 
 /* Keep product pictures above the buy/sell buttons. */
 body.v6 #v5GoodsPanel #goodsList > div.good.v7-has-good,
@@ -9326,7 +9330,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     fcTab = name;
     document.querySelectorAll('.fc-tab').forEach(b => b.classList.toggle('active', b.getAttribute('data-fc-tab') === name));
     ['slots', 'bj', 'rl'].forEach(k => { const p = el('fcPane-' + k); if (p) p.classList.toggle('active', k === name); });
-    if (name === 'rl') fcDrawWheel();
+    if (name === 'rl') {
+      fcDrawWheel();
+      const pane = el('fcPane-rl');
+      if (pane && pane.scrollIntoView) {
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        try { pane.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); }
+        catch (e) { pane.scrollIntoView(true); }
+      }
+    }
   }
 
   function fcBind() {
