@@ -1082,6 +1082,7 @@ html:has(body.v6d){scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
 #v6dGoal .v6d-track i{position:absolute;top:0;bottom:0;width:1px;background:rgba(17,24,39,.7)}
 #v6dGoal.done #v6dFill{background:linear-gradient(90deg,#16a34a,#86efac)}
 body.v6c.v6d:not(:has(#bmwFsOverlay.open)) #toast{top:calc(60px + env(safe-area-inset-top,0px))!important}
+body.v6c.v6d:has(#tab-casino.active) #toast{top:auto!important;bottom:calc(86px + env(safe-area-inset-bottom,0px))!important}
 body.v6c.v6d:not(:has(#bmwFsOverlay.open)) .v5-banner{top:calc(60px + env(safe-area-inset-top,0px))}
 @media(max-width:360px){#v6dGoal{gap:6px;padding-left:8px;padding-right:8px;font-size:10px}}
 #v6dMilestone{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(360px,calc(100vw - 32px));z-index:11000;padding:10px 14px;border-radius:14px;background:linear-gradient(135deg,#422006,#713f12);border:1px solid #fde047;box-shadow:0 8px 28px rgba(0,0,0,.5);color:#fffbeb;text-align:center;pointer-events:none;animation:v6dPop .35s ease-out}
@@ -1302,6 +1303,44 @@ html[data-casino-v2] #fcRlStatus{
   background:var(--cv2-status) center/100% 100% no-repeat;border-color:transparent;
 }
 html[data-casino-v2] .v6b-stacks.v7-has-chipset{width:120px}
+html[data-casino-v2] #fcCasino > .v6b-casino-decor{display:none}
+.fc-lucky-row{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0 2px;color:#ecfdf5;font-weight:800;font-size:.86rem}
+.fc-lucky-row select{font:inherit;font-weight:900;border-radius:8px;border:1px solid #f5c451;background:#0b1020;color:#fde68a;padding:6px 10px;min-height:40px}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait{
+  display:block;overflow:visible;width:100%;margin:8px 0;
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-zero,
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-numgrid,
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-outgrid{width:100%}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-zero{width:100%;min-height:48px}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-numgrid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px;
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .cv2-outgrid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px;
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet{
+  position:relative;left:auto;top:auto;width:100%;height:auto;
+  min-height:44px;padding:6px 4px;border:1px solid rgba(253,230,138,.45);border-radius:10px;
+  background:rgba(2,6,23,.42);color:#f8fafc;box-shadow:none;
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.red{background:linear-gradient(180deg,#b91c1c,#7f1d1d)}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.black{background:linear-gradient(180deg,#1f2937,#030712)}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.green{background:linear-gradient(180deg,#15803d,#14532d)}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet span{
+  position:static;width:auto;height:auto;overflow:visible;clip:auto;
+  font-weight:900;font-size:.92rem;line-height:1.1;
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.has-bet,
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.cv2-outside.has-bet{
+  background-image:none;box-shadow:0 0 0 2px #fde68a,0 0 12px rgba(253,224,71,.4);
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-bet.is-winner{
+  background-image:none;box-shadow:0 0 0 2px #86efac,0 0 14px rgba(74,222,128,.45);
+}
+html[data-casino-v2] #fcRlBets.cv2-board.cv2-portrait .fc-placed{
+  position:static;transform:none;left:auto;bottom:auto;margin-top:2px;
+}
 @media (max-width:560px){
   html[data-casino-v2] body.v6 #tab-casino .fc-chip,
   html[data-casino-v2] body.v6 #tab-casino .fc-chip.fc-chip-all{width:56px;height:56px}
@@ -9634,7 +9673,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   let fcTab = 'slots';
   let fcChip = 500;
   const fcBj = { phase: 'bet', deck: [], player: [], dealer: [], bet: 0, doubled: false, result: '', delta: 0, hideHole: true };
-  const fcRl = { bets: {}, spinning: false, angle: 0, ballAngle: 0, ballR: 0, result: null, history: [], msg: '', raf: 0, t0: 0, spinFrom: 0, spinTo: 0, ballFrom: 0, ballTo: 0, lastTick: -1 };
+  const fcRl = { bets: {}, spinning: false, angle: 0, ballAngle: -Math.PI / 2, ballR: 0, result: null, history: [], msg: '', raf: 0, t0: 0, spinFrom: 0, spinTo: 0, ballFrom: 0, ballTo: 0, lastTick: -1 };
 
   function fcNo(key, p) { const v = I18N_DATA.no[key]; return typeof v === 'string' ? String(v).replace(/\{(\w+)\}/g, (m, k) => (p && p[k] != null) ? p[k] : m) : key; }
   function fcNum(n) { return Math.round(n).toLocaleString('no-NO'); }
@@ -9670,10 +9709,48 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   }
 
   const FC_V2_CELLS = {"0":[28,26,78,216],"1":[106,170,72.83,72],"2":[106,98,72.83,72],"3":[106,26,72.83,72],"4":[178.83,170,72.83,72],"5":[178.83,98,72.83,72],"6":[178.83,26,72.83,72],"7":[251.67,170,72.83,72],"8":[251.67,98,72.83,72],"9":[251.67,26,72.83,72],"10":[324.5,170,72.83,72],"11":[324.5,98,72.83,72],"12":[324.5,26,72.83,72],"13":[397.33,170,72.83,72],"14":[397.33,98,72.83,72],"15":[397.33,26,72.83,72],"16":[470.17,170,72.83,72],"17":[470.17,98,72.83,72],"18":[470.17,26,72.83,72],"19":[543,170,72.83,72],"20":[543,98,72.83,72],"21":[543,26,72.83,72],"22":[615.83,170,72.83,72],"23":[615.83,98,72.83,72],"24":[615.83,26,72.83,72],"25":[688.67,170,72.83,72],"26":[688.67,98,72.83,72],"27":[688.67,26,72.83,72],"28":[761.5,170,72.83,72],"29":[761.5,98,72.83,72],"30":[761.5,26,72.83,72],"31":[834.33,170,72.83,72],"32":[834.33,98,72.83,72],"33":[834.33,26,72.83,72],"34":[907.17,170,72.83,72],"35":[907.17,98,72.83,72],"36":[907.17,26,72.83,72],"low":[28,256,230.5,68],"even":[268.5,256,230.5,68],"odd":[509,256,230.5,68],"high":[749.5,256,230.5,68],"red":[28,334,471,68],"black":[509,334,471,68],"zero":[28,412,471,68],"straight":[509,412,471,68]};
+  function fcEnsureLucky() {
+    let lucky = el('fcLucky');
+    const bets = el('fcRlBets');
+    if (lucky && bets && bets.contains(lucky)) {
+      const row = document.createElement('div');
+      row.className = 'fc-lucky-row';
+      bets.insertAdjacentElement('afterend', row);
+      row.appendChild(lucky.closest('label') || lucky);
+      lucky = el('fcLucky');
+    }
+    if (!lucky && bets) {
+      const row = document.createElement('div');
+      row.className = 'fc-lucky-row';
+      const lang = document.documentElement.lang || 'no';
+      const label = lang === 'en' ? 'Lucky number' : lang === 'nl' ? 'Geluksgetal' : 'Lykketall';
+      row.innerHTML = '<label>' + label + ' <select id="fcLucky" aria-label="' + label + '"></select></label><b class="fc-placed" data-fc-placed="straight"></b>';
+      bets.insertAdjacentElement('afterend', row);
+      lucky = el('fcLucky');
+    }
+    if (lucky && !lucky.options.length) {
+      let o = '';
+      for (let i = 1; i <= 36; i++) o += '<option value="' + i + '">' + i + '</option>';
+      lucky.innerHTML = o;
+      lucky.value = '7';
+    }
+    const row = lucky && lucky.closest('.fc-lucky-row');
+    if (row) {
+      const lang = document.documentElement.lang || 'no';
+      const label = lang === 'en' ? 'Lucky number' : lang === 'nl' ? 'Geluksgetal' : 'Lykketall';
+      const lab = row.querySelector('label');
+      if (lab && lab.firstChild && lab.firstChild.nodeType === 3) lab.firstChild.nodeValue = label + ' ';
+      if (lucky) lucky.setAttribute('aria-label', label);
+    }
+    return lucky;
+  }
+  function fcBoardPortrait() {
+    return (window.innerWidth || 390) < 760;
+  }
   function fcV2Board() {
     const box = el('fcRlBets');
     if (!box || !document.documentElement.hasAttribute('data-casino-v2')) return;
-    const W = 1008, H = 510;
+    fcEnsureLucky();
     const lang = (document.documentElement.lang || 'no');
     const names = {
       no: { red: 'Rød 2×', black: 'Svart 2×', even: 'Partall 2×', odd: 'Oddetall 2×', low: '1–18 2×', high: '19–36 2×', zero: 'Grønn 0 — 36×', straight: 'Lykketall 1–36 — 36×' },
@@ -9681,6 +9758,26 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       nl: { red: 'Rood 2×', black: 'Zwart 2×', even: 'Even 2×', odd: 'Oneven 2×', low: '1–18 2×', high: '19–36 2×', zero: 'Groen 0 — 36×', straight: 'Geluksgetal 1–36 — 36×' }
     };
     const lab = names[lang] || names.no;
+    box.classList.add('cv2-board');
+    if (fcBoardPortrait()) {
+      box.classList.add('cv2-portrait');
+      let html = '<button type="button" class="fc-bet green cv2-zero" data-fc-bet="n0" data-fc-num="0" aria-label="0"><span>0</span><b class="fc-placed" data-fc-placed="n0"></b></button>';
+      html += '<div class="cv2-numgrid">';
+      for (let n = 1; n <= 36; n++) {
+        const red = FC_RED.has(n) ? ' red' : ' black';
+        html += '<button type="button" class="fc-bet' + red + '" data-fc-bet="n' + n + '" data-fc-num="' + n + '" aria-label="' + n + '"><span>' + n + '</span><b class="fc-placed" data-fc-placed="n' + n + '"></b></button>';
+      }
+      html += '</div><div class="cv2-outgrid">';
+      ['low', 'even', 'odd', 'high', 'red', 'black', 'zero', 'straight'].forEach(key => {
+        const tone = key === 'red' ? ' red' : key === 'black' ? ' black' : (key === 'zero' ? ' green' : '');
+        html += '<button type="button" class="fc-bet cv2-outside' + tone + '" data-fc-bet="' + key + '" aria-label="' + lab[key] + '"><span>' + lab[key] + '</span><b class="fc-placed" data-fc-placed="' + key + '"></b></button>';
+      });
+      html += '</div>';
+      box.innerHTML = html;
+      return;
+    }
+    box.classList.remove('cv2-portrait');
+    const W = 1008, H = 510;
     let html = '<div class="cv2-board-inner">';
     for (const key of Object.keys(FC_V2_CELLS)) {
       const c = FC_V2_CELLS[key];
@@ -9695,9 +9792,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       html += '<button type="button" class="fc-bet' + outside + red + green + black + '" data-fc-bet="' + bet + '"' + (num ? ' data-fc-num="' + key + '"' : '') + ' aria-label="' + label + '" style="left:' + (c[0] / W * 100) + '%;top:' + (c[1] / H * 100) + '%;width:' + (c[2] / W * 100) + '%;height:' + (c[3] / H * 100) + '%"><span>' + label + '</span><b class="fc-placed" data-fc-placed="' + placed + '"></b></button>';
     }
     html += '</div>';
-    const hint = lang === 'en' ? 'Swipe sideways to see the whole table.' : lang === 'nl' ? 'Veeg opzij om de hele tafel te zien.' : 'Sveip sidelengs for å se hele bordet.';
-    box.classList.add('cv2-board');
-    box.innerHTML = '<p class="cv2-scroll-hint">' + hint + '</p>' + html;
+    box.innerHTML = html;
   }
 
   function fcBuild() {
@@ -9749,8 +9844,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
             '<button type="button" class="fc-bet" data-fc-bet="low"><span>1–18 2×</span><b class="fc-placed" data-fc-placed="low"></b></button>' +
             '<button type="button" class="fc-bet" data-fc-bet="high"><span>19–36 2×</span><b class="fc-placed" data-fc-placed="high"></b></button>' +
             '<button type="button" class="fc-bet green" data-fc-bet="zero"><span>Grønn 0 — 36×</span><b class="fc-placed" data-fc-placed="zero"></b></button>' +
-            '<label class="fc-bet lucky"><span>Lykketall 1–36 — 36×</span><select id="fcLucky" aria-label="Lykketall"></select><b class="fc-placed" data-fc-placed="straight"></b></label>' +
           '</div>' +
+          '<div class="fc-lucky-row"><label>Lykketall <select id="fcLucky" aria-label="Lykketall"></select></label><b class="fc-placed" data-fc-placed="straight"></b></div>' +
           '<div class="fc-actions">' +
             '<button type="button" class="fc-btn" id="fcRlLuckyBtn">Sett på lykketall</button>' +
             '<button type="button" class="fc-btn ghost" id="fcRlClear">Fjern innsatser</button>' +
@@ -9802,6 +9897,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       fcRenderRl();
       fcDrawWheel();
     };
+    if (!window.__fcBoardResizeBound) {
+      window.__fcBoardResizeBound = true;
+      let boardResizeTimer = 0;
+      window.addEventListener('resize', function () {
+        clearTimeout(boardResizeTimer);
+        boardResizeTimer = setTimeout(function () {
+          if (typeof window.__fcCasinoV2Refresh === 'function') window.__fcCasinoV2Refresh();
+        }, 120);
+      });
+    }
   }
 
   function fcShowTab(name) {
@@ -9984,7 +10089,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     if (amt <= 0) { setText('fcRlStatus', 'Sett en innsats større enn 0.'); return; }
     if (fcRlTotalBet() + amt > state.cash) { setText('fcRlStatus', 'Du har ikke så mye kontanter.'); fcSnd('slotLose'); return; }
     let key = kind;
-    if (kind === 'straight') key = 'n' + (Number(el('fcLucky').value) || 7);
+    if (kind === 'straight') {
+      const lucky = (typeof fcEnsureLucky === 'function' ? fcEnsureLucky() : el('fcLucky'));
+      key = 'n' + ((lucky && Number(lucky.value)) || 7);
+    }
     fcRl.bets[key] = (fcRl.bets[key] || 0) + amt;
     fcSnd('chip');
     fcRenderRl();
